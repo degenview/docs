@@ -52,6 +52,10 @@ Binance, OKX, Kraken, Bybit, Gate.io and MEXC stream live candles. Coinbase, OKX
 
 Until keys are saved, the **Stocks** section says **Set up Alpaca before adding a stock chart.** and offers **Open Settings**.
 
+## SEC EDGAR for company data
+
+Earnings, statements and filings of US companies come from the SEC. See [US stock events & financials](/markets/us-stocks).
+
 ## CoinMarketCap key (optional)
 
 **Settings ▸ CoinMarketCap** works in **Public API mode** without a key. A key only raises rate limits. **Test Connection** checks it.
