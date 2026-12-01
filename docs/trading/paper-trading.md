@@ -20,6 +20,12 @@ The account menu also has **Export Trading Data…**, **Reset Account…** (a fr
 
 ![The Paper Trading panel](/images/trading/paper-panel.png)
 
+::: info Newer builds
+Paper trading converts no currencies. A market trades only in an account of the currency it is priced in: `BTC-EUR` needs a EUR account, `USD_JPY` a JPY account. USD, USDT and USDC accounts all trade markets priced in dollars or a dollar stablecoin. Markets priced in anything else, such as CHF, TRY or BTC, cannot be paper traded; the order ticket says why.
+
+Earlier builds booked every price as dollars. After updating, working orders in a market that does not match its account are canceled, and such positions are removed at no profit or loss. Both are listed in the **Journal**. Fills, closed trades and the balance stay as they were; **Reset Account…** starts over.
+:::
+
 ## Place an order
 
 Orders work on any market chart except CoinMarketCap indices. Nothing is placed until you confirm in the ticket.
