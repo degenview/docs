@@ -134,6 +134,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .VPNavBar .divider-line { background-color: transparent; }
 .VPNavBar.has-sidebar .content { background: transparent; }
 .VPNavBarTitle .title { font-family: var(--dv-font-display); font-size: 1.7rem; font-weight: 800; line-height: 1; letter-spacing: 0.03em; }
+.VPNavBarTitle .logo { height: 1.25rem; width: 2.5rem; margin-right: 0.625rem; }
 .VPNavBarMenuLink, .VPNavBarMenuGroup .button {
   margin-inline: 2px; padding: 0 0.875rem; height: 36px; align-self: center; line-height: 36px;
   border-radius: 8px; font-size: 0.875rem; font-weight: 500; color: color-mix(in srgb, var(--dv-fg) 75%, transparent);
