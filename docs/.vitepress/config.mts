@@ -38,6 +38,8 @@ export default defineConfig({
   },
   themeConfig: {
     siteTitle: 'DegenView',
+    // Decorative: the title beside it names the site.
+    logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: '' },
     // Same links as the marketing header (the GitHub, Reddit and Discord icons are the social links below).
     nav: [
       { text: 'Features', link: 'https://degenview.app/#features', noIcon: true },
