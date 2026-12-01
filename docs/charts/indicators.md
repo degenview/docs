@@ -59,6 +59,8 @@ Each indicator on a chart is a chip in the header. Hover a chip to show its cont
 - **Settings** opens the options. Only EMA and Pine scripts have it; for EMA you pick the period.
 - The cross removes it.
 
+In builds after 0.6.0-rc.39, click an indicator's name to select it and double-click it to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
+
 When there are more than three chips, the rest fold into a **+N** pill that opens a list. On a narrow chart all chips fold into one count pill.
 
 ## Panes

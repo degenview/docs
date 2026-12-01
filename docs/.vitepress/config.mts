@@ -45,6 +45,7 @@ export default defineConfig({
           { text: 'Adding charts', link: '/markets/adding-charts' },
           { text: 'Changing a chart\'s symbol', link: '/markets/symbol-search' },
           { text: 'Watchlists', link: '/markets/watchlists' },
+          { text: 'US stock events & financials', link: '/markets/us-stocks' },
           { text: 'Data sources & API keys', link: '/markets/data-sources' },
         ],
       },

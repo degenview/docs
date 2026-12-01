@@ -24,7 +24,7 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 | Work per bar | 20 million operations |
 | Function call depth | 64 |
 
-Candles come in 1H, 1D, 1W, 1M, 3M and 1Y sizes. There are no minute timeframes.
+Scripts run on the [timeframe](/markets/adding-charts#timeframe) of the chart. Not every data source offers every length.
 
 ## What returns na or is approximate
 
@@ -38,6 +38,22 @@ When a script uses a data feed DegenView does not have, it gets `na` and a warni
 ::: info Newer builds
 If a script fails while running, it stops and keeps the bars it already drew. Warnings also appear for strategy settings that are ignored.
 :::
+
+## Changes after 0.6.0-rc.39
+
+::: info Newer builds
+These bring results closer to TradingView, so a saved script, alert or backtest may behave differently.
+:::
+
+- Dividing by zero gives an infinity, and `math.sqrt(-1)` and similar give `na`. Dividing by a constant zero is a compile error.
+- Decimal numbers that differ only by rounding noise compare as equal.
+- A decimal history offset such as `close[1.5]` reads `close[1]`.
+- A collection inside another collection, or a reserved word used as a name, is a compile error.
+- With lookahead on, `request.security` shows the finished higher-timeframe bar from its first chart bar.
+- `request.security` reads candles for the whole chart where the exchange can serve a time range, and honours `calc_bars_count`.
+- An input declared inside an `if` or `switch` block now has its value instead of `na`.
+- Warnings now flag calls such as `ta.sma` placed where a bar can skip them.
+- An overlay declared with `scale = scale.none` gets a hidden scale of its own, so it no longer flattens the candles.
 
 ## If a script from TradingView does not work
 

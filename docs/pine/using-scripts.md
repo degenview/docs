@@ -25,6 +25,7 @@ Each script on a chart gets a chip in the chart legend. Its menu has:
 | **Hide** / **Show** | Hides or shows the script on this chart. |
 | **Settings…** | Opens the inputs and style popover. |
 | **Pine logs** | Opens the script's log messages on the chart. |
+| **Reset points…** | For scripts with time or price inputs: click them on the chart again. |
 | **Remove** | Takes the script off this chart. |
 
 In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** (in front of or behind the candles), **Add Another Copy**, **Move Up** and **Move Down**.
@@ -36,6 +37,18 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 ![The Inputs page of a script's popover](/images/pine/popover-inputs.png)
 
 ![The Style page, with one plot's width, colour and visibility](/images/pine/popover-style.png)
+
+## Set inputs by clicking the chart
+
+::: info Newer builds
+Setting inputs on the chart arrives after 0.6.0-rc.39.
+:::
+
+Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.
+
+To change them later, click the script's name in the legend and drag its markers, or choose **Reset points…** from its menu.
+
+Undo also reverts changing a script's settings, hiding, reordering or removing it.
 
 ## Pine logs
 

@@ -23,7 +23,7 @@ The toolbar runs across the top of every chart tab.
 
 From the left:
 
-- **1H, 1D, 1W, 1M, 3M, 1Y** set the candle size for every chart in the tab. See [Adding charts](/markets/adding-charts#timeframe).
+- The **timeframe** button, showing the current one such as **1D**, sets the candle size for every chart in the tab. Your [favorite timeframes](/markets/adding-charts#favorite-timeframes) sit beside it.
 - The **chart-type** button opens the [chart type](/charts/chart-types) menu.
 - **Indicators** opens the [indicator picker](/charts/indicators).
 - **Replay** starts and stops [historical replay](/trading/replay). While a replay is open it is lit.
@@ -55,6 +55,12 @@ A chart shows at least 20 bars, so zooming in stops there. Zooming around the po
 Hold ⌘ (Ctrl on Windows and Linux) and scroll to zoom on the candle you are looking at. Without the key, the wheel always zooms toward the newest bars.
 :::
 
+::: info Newer builds
+Panning further right, until only two candles are left on screen, arrives after 0.6.0-rc.39.
+:::
+
+When you scroll back, the price axis and script panes fit what is on screen.
+
 ## Navigation buttons
 
 Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**, **Scroll to the left**, **Scroll to the right** and **Reset chart view**. Like the time axis, they zoom around the newest bar. The scroll buttons stop at the newest bar; only dragging goes on into empty space. Show or hide them with the **Navigation** row in **Chart settings ▸ Canvas ▸ Buttons** (**Always visible**, **Visible on mouse over** or **Never visible**). They show on mouse over by default. Hiding them does not disable the wheel, the pinch or the trackpad.
@@ -68,6 +74,8 @@ New live bars move the view only if the newest bar is on screen. If you are look
 ## Crosshair
 
 The pointer draws a crosshair. In a tab with several charts it also shows as a vertical line at the same horizontal position on each. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
+
+Hovering an indicator pane shows the vertical line and its time across the chart (builds after 0.6.0-rc.39).
 
 ::: info Newer builds
 **Zoom in tool.** Click the magnifier on the left tool strip, under the ruler, then drag a rectangle on the chart to zoom to it on both axes. A drag under 8 points tall zooms time only, and Esc cancels. While the chart has a zoom to go back from, a **Zoom out** tile appears under it and steps back up to 8 zooms. Both are undo steps (⌘Z, or Ctrl+Z on Windows and Linux).

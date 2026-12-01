@@ -37,7 +37,20 @@ To point an existing chart at another market, use the symbol button at the left 
 
 ## Timeframe
 
-The timeframe buttons in the toolbar (**1H, 1D, 1W, 1M, 3M, 1Y**) apply to every chart in that tab. There are no minute timeframes.
+The timeframe button in the toolbar applies to every chart in that tab. Click it to open the picker:
+
+- Choose a length under **Seconds**, **Minutes**, **Hours** or **Days and up**.
+- Or type any other, such as `22m`, `3h` or `2D`, and press Return. Shift+Return also pins it to the picker.
+
+Not every data source can draw every length. The picker warns when the charts on the tab cannot.
+
+### Favorite timeframes
+
+::: info Newer builds
+Favorite timeframes arrive after 0.6.0-rc.39.
+:::
+
+Click the star on a timeframe to get a button for it next to the timeframe button. Click the star again to remove it. In a narrow window, favorite buttons are the first to be left out.
 
 ## Next steps
 
