@@ -39,7 +39,7 @@ The exchanges do not announce every liquidation, so the totals are a floor, and 
 
 - **Binance** sends at most the latest liquidation of each market per second. In a cascade the others in that second never arrive.
 - **Bybit** has no feed for every market, so DegenView follows its 60 busiest markets. A liquidation in a smaller market is not counted. The list is fetched when the panel opens.
-- Only USDT and USDC perpetuals are counted, as dollars (price times size). Coin-margined contracts are left out, and so are exchanges other than Binance and Bybit.
+- Only USDT and USDC perpetuals are counted, as dollars (price times size). Coin-margined contracts are left out, and so are exchanges other than Binance and Bybit. Bitvavo trades no futures, so it has no liquidations.
 - A liquidation order that has not filled anything yet is not a liquidation, and is ignored.
 
 The figures are what the two exchanges announce. They are not checked against a third-party aggregator, so expect them to differ from the numbers a site such as Coinglass shows.
@@ -48,11 +48,11 @@ The figures are what the two exchanges announce. They are not checked against a 
 
 Every trade has a taker: the side that hit the order book, a buyer lifting an offer or a seller hitting a bid. **Net flow** is what the takers bought minus what they sold, in dollars. Positive, in green, means buyers were the aggressors. Negative, in red, means sellers were. It tells you who was in a hurry, not who was right.
 
-Taker flow follows the focused chart. Open it with BTCUSDT focused and it shows Bitcoin; focus ETHUSDT and it switches to Ethereum, starting from an empty record. A chart from another crypto exchange counts too: Coinbase's `BTC-USD` and Kraken's `XBT/USD` are both Bitcoin. A stock, a prediction market or a CoinMarketCap chart has no flow, and the panel says **No flow for this market**.
+Taker flow follows the focused chart. Open it with BTCUSDT focused and it shows Bitcoin; focus ETHUSDT and it switches to Ethereum, starting from an empty record. A chart from another crypto exchange counts too: Coinbase's `BTC-USD`, Kraken's `XBT/USD` and Bitvavo's `BTC-EUR` are all Bitcoin. A stock, a prediction market or a CoinMarketCap chart has no flow, and the panel says **No flow for this market**.
 
 ![The Taker flow mode for BTC a few minutes after opening: net flow for three spans, a bar per minute with the minutes before the panel opened left empty, and each venue's flow](/images/charts/taker-flow-panel.png)
 
-For the asset, DegenView follows four markets, all quoted in USDT:
+For the asset, DegenView follows four markets quoted in USDT, and in builds after 0.6.0-rc.40 also its euro market on Bitvavo:
 
 | Venue | Market |
 | --- | --- |
@@ -60,14 +60,17 @@ For the asset, DegenView follows four markets, all quoted in USDT:
 | **Binance perp** | the USDⓈ-M perpetual |
 | **Bybit spot** | `{ASSET}USDT` |
 | **Bybit perp** | the linear perpetual |
+| **Bitvavo spot** | `{ASSET}-EUR`, converted to dollars |
+
+Bitvavo's euros are converted at the daily reference rate, the one portfolios use. Until the rate has been fetched, Bitvavo is left out and the totals are marked partial.
 
 The panel shows, from the top:
 
-- The **net flow** over the **Last minute**, **5 minutes** and **Hour**, all four venues added up. The bar under each is the split between buying (green) and selling (red). Hover it for the dollars bought and sold.
+- The **net flow** over the **Last minute**, **5 minutes** and **Hour**, all venues added up. The bar under each is the split between buying (green) and selling (red). Hover it for the dollars bought and sold.
 - **Net flow a minute, last 30 minutes**: a bar for each minute, the newest at the right, up when takers bought more than they sold and down when they sold more. Hover a bar for that minute's net, bought and sold.
 - A table with each **venue**'s net over **1m**, **5m** and **1h**. Hover a row for what that venue's takers bought and sold in the hour.
 
-Until the first trade arrives the panel says **Waiting for {asset} trades**. A market a venue does not list stays empty there, and the venue shows a dash. Many perpetuals use another name, for example `1000PEPEUSDT` for PEPE, so their flow may only come from the venues that list `PEPEUSDT`. Bybit is not served in some countries: if it cannot be reached its two rows stay empty and the totals are marked partial, as below.
+Until the first trade arrives the panel says **Waiting for {asset} trades**. A market a venue does not list stays empty there, and the venue shows a dash; where the venue says it does not list it (Bybit and Bitvavo do, in builds after 0.6.0-rc.40), the totals are not marked partial for it. Many perpetuals use another name, for example `1000PEPEUSDT` for PEPE, so their flow may only come from the venues that list `PEPEUSDT`. Bybit is not served in some countries: if it cannot be reached its two rows stay empty and the totals are marked partial, as below.
 
 Taker flow follows one asset at a time, because the exchanges have no feed of every market's trades. Two windows showing two different assets each keep their own record.
 
@@ -88,7 +91,7 @@ A drop in a connection leaves the same marks: the totals that include the gap re
 | You see | Why |
 | --- | --- |
 | **Waiting for liquidations** | None has been announced since you opened the panel. Liquidations come in bursts, so a calm market can stay silent for minutes. |
-| **No flow for this market** | The focused chart is not a crypto market, or has no `{ASSET}USDT` market on the four venues. |
+| **No flow for this market** | The focused chart is not a crypto market, or no venue the panel follows trades it. |
 | **Waiting for {asset} trades** | No venue has traded since you opened the panel. A thinly traded market can take a while. |
 | One venue shows dashes | That venue does not list the market or could not be reached. |
 
