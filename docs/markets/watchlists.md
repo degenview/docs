@@ -47,6 +47,21 @@ The magnifier button filters the list by name (**Filter symbols**).
 
 In builds after 0.6.0-rc.39 the details panel shows the market's logo and the day's volume against its 30-day average. For a US stock it also shows [company figures](/markets/us-stocks#in-the-watchlist).
 
+## Pre-market and post-market prices
+
+::: info Newer builds
+Pre-market and post-market prices arrive after 0.6.0-rc.40.
+:::
+
+While the US stock market's regular session is shut, a stock has two prices:
+
+- **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, violet after the close.
+- The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
+
+Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. Candles still cover the regular session only.
+
+The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
+
 ## Import format
 
 Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A Binance perpetual is written `BINANCE:BTCUSDT.P` (builds after 0.6.0-rc.37). A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, GATEIO, MEXC, COINGECKO, DEXSCREENER, ALPACA, POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
