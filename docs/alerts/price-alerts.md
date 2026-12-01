@@ -17,12 +17,16 @@ The sheet opens with these choices:
 | --- | --- |
 | **Alert me when the price** | **Above**, **Below**, **Rises**, **Falls** |
 | **Target price** | The level, or a percentage for Rises and Falls |
-| **Currency** | USD, EUR, GBP, JPY or CHF |
+| **Currency** | The market's own (the default), or a conversion to USD, EUR, GBP, JPY or CHF |
 | **How often** | **Once** or **Every time** |
 | Note | Optional text |
 | **Send to webhooks** | Optional, see [Delivery and webhooks](/alerts/delivery) |
 
 ![The price alert editor](/images/alerts/alert-editor.png)
+
+::: info Newer builds
+An alert is in the market's own currency unless you pick another: euros on `BTC-EUR`, yen on `USD_JPY`. Picking another currency converts the price with the current exchange rate before comparing it. Conversion is offered only for markets quoted in dollars (or a dollar stablecoin), EUR, GBP, JPY or CHF.
+:::
 
 **Rises** and **Falls** work from the current price: "rises 10%" means 10% above the price when you open the sheet. They need a fresh price. If the same alert already exists, the sheet warns you before saving a second one.
 
