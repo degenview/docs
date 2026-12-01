@@ -13,7 +13,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Bybit** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
 | **Gate.io** | Crypto | Spot markets, no key. Live candle updates. History reaches back about 8,900 candles of the timeframe. Not served in some countries. |
 | **MEXC** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Its tokenised stocks and commodities are left out of search. |
-| **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates, except on 1W and 1M. Older history loads as you scroll back. Has an [order book](/charts/order-book). Builds after 0.6.0-rc.40. |
+| **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates, except on 1W and 1M. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). Builds after 0.6.0-rc.40. |
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
