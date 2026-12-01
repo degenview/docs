@@ -39,7 +39,7 @@ The exchanges do not announce every liquidation, so the totals are a floor, and 
 
 - **Binance** sends at most the latest liquidation of each market per second. In a cascade the others in that second never arrive.
 - **Bybit** has no feed for every market, so DegenView follows its 60 busiest markets. A liquidation in a smaller market is not counted. The list is fetched when the panel opens.
-- Only USDT and USDC perpetuals are counted, as dollars (price times size). Coin-margined contracts are left out, and so are exchanges other than Binance and Bybit.
+- Only USDT and USDC perpetuals are counted, as dollars (price times size). Coin-margined contracts are left out, and so are exchanges other than Binance and Bybit. Bitvavo trades no futures, so it has no liquidations.
 - A liquidation order that has not filled anything yet is not a liquidation, and is ignored.
 
 The figures are what the two exchanges announce. They are not checked against a third-party aggregator, so expect them to differ from the numbers a site such as Coinglass shows.
@@ -48,7 +48,7 @@ The figures are what the two exchanges announce. They are not checked against a 
 
 Every trade has a taker: the side that hit the order book, a buyer lifting an offer or a seller hitting a bid. **Net flow** is what the takers bought minus what they sold, in dollars. Positive, in green, means buyers were the aggressors. Negative, in red, means sellers were. It tells you who was in a hurry, not who was right.
 
-Taker flow follows the focused chart. Open it with BTCUSDT focused and it shows Bitcoin; focus ETHUSDT and it switches to Ethereum, starting from an empty record. A chart from another crypto exchange counts too: Coinbase's `BTC-USD` and Kraken's `XBT/USD` are both Bitcoin. A stock, a prediction market or a CoinMarketCap chart has no flow, and the panel says **No flow for this market**.
+Taker flow follows the focused chart. Open it with BTCUSDT focused and it shows Bitcoin; focus ETHUSDT and it switches to Ethereum, starting from an empty record. A chart from another crypto exchange counts too: Coinbase's `BTC-USD`, Kraken's `XBT/USD` and Bitvavo's `BTC-EUR` are all Bitcoin. Bitvavo's own trades are in euros and are not added in. A stock, a prediction market or a CoinMarketCap chart has no flow, and the panel says **No flow for this market**.
 
 ![The Taker flow mode for BTC a few minutes after opening: net flow for three spans, a bar per minute with the minutes before the panel opened left empty, and each venue's flow](/images/charts/taker-flow-panel.png)
 

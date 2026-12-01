@@ -12,7 +12,7 @@ It reads the exchange's public socket. It needs no key and no account, and nothi
 
 Click the flame in the toolbar (**Show Market Flow**), then **Book** at the top of the panel. Close it with the cross in the panel's header, or the flame again.
 
-The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance** and **Bybit** have a book; on any other chart the panel says **No order book**.
+The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance**, **Bybit** and **Bitvavo** (builds after 0.6.0-rc.40) have a book; on any other chart the panel says **No order book**.
 
 A spot chart shows the spot book. A [Binance perpetual](/markets/data-sources#binance-perpetual-futures) chart, such as `BTCUSDT.P`, shows the futures book (builds after 0.6.0-rc.37). The line at the bottom of the panel names which: **Binance spot** or **Binance perp**.
 
@@ -32,7 +32,7 @@ Each row is a price. Asks (offers to sell) are above the spread, highest at the 
 | **Ask** | The size waiting to sell at the price, with a red bar. |
 | **Traded** | What traded at the price since you opened the panel: green for buyers, red for sellers. |
 
-Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Hover a row to see what its sizes are worth in dollars. The bars are scaled to the largest size among the rows on screen.
+Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Large sizes are shortened to K, M and B. Hover a row to see what its sizes are worth, in the currency the market is priced in: euros on a Bitvavo `BTC-EUR` chart (builds after 0.6.0-rc.40; earlier ones always write dollars). The bars are scaled to the largest size among the rows on screen.
 
 The **Spread** row between the asks and the bids gives the gap between the best ask and the best bid.
 
@@ -62,15 +62,15 @@ The **Traded** column adds up the trades at each price since the panel opened on
 
 Under the ladder are the latest trades, newest first, with the time, the side of the taker, the price and the size. The taker is the side that hit the book: **Buy** is a buyer lifting an ask, **Sell** a seller hitting a bid.
 
-The size menu (**≥ $10K**, **≥ $100K** or **≥ $1M**) highlights large trades: a trade worth at least that much is set in bold and tinted with its side's colour. It hides nothing.
+The size menu (**≥ $10K**, **≥ $100K** or **≥ $1M**, in the market's currency, such as **≥ €10K**) highlights large trades: a trade worth at least that much is set in bold and tinted with its side's colour. It hides nothing.
 
 ## When the panel stays empty
 
 | You see | Why |
 | --- | --- |
-| **No order book** | The focused chart is not on Binance or Bybit, or is not a market. |
-| **Connecting to Binance** (or Bybit) | The book has not arrived yet. It usually takes a second or two. |
-| **Reconnecting to Binance** (or Bybit) | The connection dropped. The book is left out rather than shown out of date, and is back as soon as the connection is. |
+| **No order book** | The focused chart is not on Binance, Bybit or Bitvavo, or is not a market. |
+| **Connecting to Binance** (or Bybit, Bitvavo) | The book has not arrived yet. It usually takes a second or two. |
+| **Reconnecting to Binance** (or Bybit, Bitvavo) | The connection dropped. The book is left out rather than shown out of date, and is back as soon as the connection is. |
 | **Binance spot does not list BTCXYZ** (or **Binance perp**) | The exchange has no such market. |
 | **Waiting for trades** | Nothing has traded since you opened the panel. |
 
