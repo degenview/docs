@@ -1,6 +1,10 @@
 import { defineConfig } from 'vitepress'
 
 // Served at docs.degenview.app, so base is root.
+const SITE = 'https://docs.degenview.app'
+// The same 1200x630 card degenview.app and flatpak.degenview.app share.
+const CARD = `${SITE}/og.png`
+
 export default defineConfig({
   base: '/',
   title: 'DegenView Docs',
@@ -14,7 +18,24 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/icon-192.png', type: 'image/png', sizes: '192x192' }],
     ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'theme-color', content: '#000000' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'DegenView Docs' }],
+    ['meta', { property: 'og:image', content: CARD }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'DegenView: free, open source TradingView alternative' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:image', content: CARD }],
   ],
+  // What a shared link says is the page's own title, description and address.
+  transformHead({ pageData, title, description }) {
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: `${SITE}/${path}` }],
+    ]
+  },
   themeConfig: {
     siteTitle: 'DegenView',
     // Same links as the marketing header (the GitHub, Reddit and Discord icons are the social links below).
