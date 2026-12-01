@@ -19,6 +19,8 @@ Event markers, the Financials window and the stock summary arrive after 0.6.0-rc
 | **S** | The day the shares first traded split |
 | **E** | The day a company's results became public |
 
+![AAPL chart with earnings and dividend markers and an open earnings popover](/images/markets/stock-events.png)
+
 Point at a marker for a short preview. Click it to keep it open; buttons there lead into the Financials window. Press Esc or click elsewhere to close it.
 
 Each chart can switch markers off in **Chart settings ▸ Events**. During [replay](/trading/replay), nothing later than the newest bar shown is marked.
@@ -29,11 +31,15 @@ There are no upcoming earnings dates and no analyst estimates, so an **E** does 
 
 Open it with **Financials…** in the chart's right-click menu, from a marker, or from the watchlist panel. It has these pages: **Overview**, **Statements** (income statement, balance sheet and cash flow), **Statistics** (ratios), **Earnings**, **Dividends** and **Filings**.
 
+![The Statements page of the Financials window for AAPL](/images/markets/financials.png)
+
 A figure that was not reported shows as a dash, never as zero. The SEC's figures can trail a company's filings by weeks or longer; the window then says how far they reach.
 
 ## In the watchlist
 
 With a US stock selected, the panel under the [watchlist](/markets/watchlists) shows key figures, quarterly earnings per share, dividends and statement charts. Drag the panel taller or scroll it to see the rest.
+
+![Watchlist sidebar with AAPL key figures and quarterly earnings per share](/images/markets/stock-watchlist.png)
 
 ## Stock candles
 

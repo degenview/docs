@@ -46,7 +46,11 @@ Setting inputs on the chart arrives after 0.6.0-rc.39.
 
 Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.
 
+![A script asking for its anchor time on the chart](/images/pine/pick-inputs.png)
+
 To change them later, click the script's name in the legend and drag its markers, or choose **Reset points…** from its menu.
+
+![A selected script with draggable markers for its level and time](/images/pine/script-points.png)
 
 Undo also reverts changing a script's settings, hiding, reordering or removing it.
 

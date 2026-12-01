@@ -44,6 +44,8 @@ The timeframe button in the toolbar applies to every chart in that tab. Click it
 
 Not every data source can draw every length. The picker warns when the charts on the tab cannot.
 
+![The timeframe picker with 1h and 4h starred and shown in the toolbar](/images/markets/timeframe-picker.png)
+
 ### Favorite timeframes
 
 ::: info Newer builds
