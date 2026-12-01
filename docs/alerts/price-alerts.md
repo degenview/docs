@@ -25,7 +25,7 @@ The sheet opens with these choices:
 ![The price alert editor](/images/alerts/alert-editor.png)
 
 ::: info Newer builds
-An alert is in the market's own currency unless you pick another: euros on `BTC-EUR`, yen on `USD_JPY`. Picking another currency converts the price with the current exchange rate before comparing it. Conversion is offered only for markets quoted in dollars (or a dollar stablecoin), EUR, GBP, JPY or CHF. Alerts saved by earlier versions on other markets keep their level, now labelled with the market's currency.
+An alert is in the market's own currency unless you pick another: euros on `BTC-EUR`, yen on `USD_JPY`. Picking another currency converts the price with the current exchange rate before comparing it. Conversion is offered only for markets quoted in dollars (or a dollar stablecoin), EUR, GBP, JPY or CHF.
 :::
 
 **Rises** and **Falls** work from the current price: "rises 10%" means 10% above the price when you open the sheet. They need a fresh price. If the same alert already exists, the sheet warns you before saving a second one.
