@@ -17,7 +17,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
-| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Not an official feed, so Yahoo may slow or refuse requests. |
+| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Only US stocks and ETFs: other exchanges (`.L`, `.DE`) and currencies are refused. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
