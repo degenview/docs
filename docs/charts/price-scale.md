@@ -37,7 +37,7 @@ Both pictures use made-up example candles.
 
 **Chart settings ▸ Appearance ▸ Price axis** also sets how prices are written:
 
-- **Decimal places**: **Auto** or a fixed number from 0 to 12. Auto picks a precision from the price: none from 1,000 up, two from 1, and two significant digits below 1.
+- **Decimal places**: **Auto** or a fixed number from 0 to 12. Auto picks a precision from the price: none from 1,000 up, two from 1, and two significant digits below 1. Forex markets are the exception: **Auto** writes them with the places they are quoted in, such as `1.08372` (builds after 0.6.0-rc.42; see [Forex](/markets/forex#prices)).
 - **Small prices**: for prices below 0.001, either **Count the zeros** (0.0₅278, where the small number counts the zeros after the point) or **Write out the zeros** (0.00000278).
 
 The change applies to the axis, the crosshair and the readouts, and a preview shows sample prices as you edit. Dragging and double-clicking the axis are covered in [Charts & navigation](/charts/charts).

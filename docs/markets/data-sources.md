@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Only stock charts need free Alpaca keys, and CoinMarketCap keys are optional. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stock charts need free Alpaca keys, forex charts need a Tiingo token or an Oanda account, and CoinMarketCap keys are optional. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -17,11 +17,13 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
+| **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). Builds after 0.6.0-rc.42. |
+| **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account. See [Forex](/markets/forex#oanda). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo), DEXScreener and Alpaca. CoinGecko has none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo), DEXScreener, Alpaca and Oanda. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Binance perpetual futures
 
@@ -41,7 +43,7 @@ What is different from spot:
 
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coinbase, OKX, Kraken, Bybit, Gate.io and Bitvavo also stream prices to [watchlists](/markets/watchlists). Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coinbase, OKX, Kraken, Bybit, Gate.io and Bitvavo also stream prices to [watchlists](/markets/watchlists). Tiingo (builds after 0.6.0-rc.42) streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks
 
@@ -52,6 +54,10 @@ Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coin
 ![The Alpaca settings page](/images/settings/alpaca.png)
 
 Until keys are saved, the **Stocks** section says **Set up Alpaca before adding a stock chart.** and offers **Open Settings**.
+
+## Set up forex
+
+Tiingo needs a free token, and Oanda needs an account. See [Forex, metals & index CFDs](/markets/forex).
 
 ## SEC EDGAR for company data
 
@@ -64,7 +70,7 @@ Earnings, statements and filings of US companies come from the SEC. See [US stoc
 ![The CoinMarketCap settings page](/images/settings/cmc.png)
 
 ::: info Where keys are stored
-On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY` and `DEGENVIEW_CMC_API_KEY` before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
+On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` (Tiingo: builds after 0.6.0-rc.42) before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
 :::
 
 ## Next steps

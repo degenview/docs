@@ -63,5 +63,6 @@ The header shows Equity, Balance, Realized P&L, Available, Margin used and Margi
 - Orders fill at the chart's own last price, not at a bid or ask. Real fills can differ.
 - Orders only fill while DegenView is open and a chart for that market is showing. They never fill while the app is quit or the Mac is asleep.
 - Old prices are ignored, and US stocks do not fill outside the regular session (9:30 to 16:00 Eastern, weekdays).
+- On [Tiingo](/markets/forex) pairs (builds after 0.6.0-rc.42), orders use the live price, not the chart's saved candles, and do not fill over the weekend.
 - You cannot start new orders during [replay](/trading/replay).
 - Export needs a file dialog, which Windows does not have yet.
