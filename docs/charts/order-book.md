@@ -14,7 +14,7 @@ Click the flame in the toolbar (**Show Market Flow**), then **Book** at the top 
 
 The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance**, **Bybit** and **Bitvavo** (builds after 0.6.0-rc.40) have a book; on any other chart the panel says **No order book**.
 
-A spot chart shows the spot book. A [Binance perpetual](/markets/data-sources#binance-perpetual-futures) chart, such as `BTCUSDT.P`, shows the futures book (builds after 0.6.0-rc.37). The line at the bottom of the panel names which: **Binance spot** or **Binance perp**.
+A spot chart shows the spot book. A [perpetual](/markets/data-sources#perpetual-futures) chart, such as `BTCUSDT.P`, shows the futures book (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42). The line at the bottom of the panel names which, for example **Binance spot** or **Bybit perp**.
 
 The panel only listens while it is drawn. Switch the chart to another market and the book starts over for the new one. Close the panel, or leave the tab, and the socket closes within a few seconds.
 
