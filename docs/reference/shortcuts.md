@@ -18,6 +18,10 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Undo | ⌘Z | Ctrl+Z |
 | Redo | ⇧⌘Z | Ctrl+Y or Ctrl+Shift+Z |
 
+::: info Newer builds
+On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front into full screen. The same key, or **View ▸ Exit Full Screen**, takes it out again.
+:::
+
 ## Charts and drawings
 
 | Action | macOS | Windows and Linux |
