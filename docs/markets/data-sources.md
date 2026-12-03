@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Only stock charts need free Alpaca keys, and CoinMarketCap keys are optional. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -17,11 +17,16 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
+| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Only US stocks and ETFs: other exchanges (`.L`, `.DE`) and currencies are refused. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo), DEXScreener and Alpaca. CoinGecko has none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+::: info Newer builds
+Yahoo Finance as a stock source arrives after 0.6.0-rc.41. Earlier builds need Alpaca keys for stocks.
+:::
+
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo), DEXScreener, Alpaca and Yahoo Finance. CoinGecko has none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Binance perpetual futures
 
@@ -43,7 +48,9 @@ What is different from spot:
 
 Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coinbase, OKX, Kraken, Bybit, Gate.io and Bitvavo also stream prices to [watchlists](/markets/watchlists). Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
-## Set up Alpaca for stocks
+## Set up Alpaca for stocks (optional)
+
+Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
 
 1. Open **Settings ▸ Alpaca**. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
 2. Paste **API Key ID** and **Secret Key**, then click **Save**. The badge changes to **Keys saved**.
@@ -51,7 +58,7 @@ Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coin
 
 ![The Alpaca settings page](/images/settings/alpaca.png)
 
-Until keys are saved, the **Stocks** section says **Set up Alpaca before adding a stock chart.** and offers **Open Settings**.
+Without keys, Alpaca's results in the **Stocks** section say **Set up Alpaca before adding a stock chart.** and offers **Open Settings**.
 
 ## SEC EDGAR for company data
 
