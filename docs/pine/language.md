@@ -29,9 +29,21 @@ indicator("VIX")
 plot(request.security("YAHOO:^VIX", "D", close))
 ```
 
-This works with US indices such as `^VIX`, `^GSPC` (S&P 500), `^IXIC` and `^NDX` (Nasdaq), `^DJI` (Dow) and `^RUT` (Russell 2000). Treasury yields such as `^TNX` and indices outside the US do not work. An index cannot be charted, added to a watchlist or traded.
+These indices work:
 
-Below daily, only 09:30 to 16:00 New York is read, so the VIX's early hours are left out.
+- S&P: `^GSPC`, `^SPX`, `^OEX`, `^MID`
+- Nasdaq: `^IXIC`, `^NDX`, `^SOX`
+- Dow Jones: `^DJI`, `^DJT`, `^DJU`
+- Russell: `^RUT`, `^RUI`, `^RUA`
+- NYSE and others: `^NYA`, `^XAX`, `^DWCF`
+- Cboe: `^VIX`, `^VIX1D`, `^VIX9D`, `^VIX3M`, `^VIX6M`, `^VVIX`, `^VXN`, `^SKEW`, `^GVZ`, `^OVX`
+
+Treasury yields such as `^TNX` and indices outside the US do not work. An index cannot be charted, added to a watchlist or traded.
+
+- The Cboe indices are published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day their daily value arrives then, not at 16:00.
+- Below daily, only 09:30 to 16:00 New York is read, so the VIX's early hours and last quarter hour are left out.
+- Some Cboe indices have a daily value only.
+- Do not use `volume` of an index. The VIX reports zero, and several indices repeat another's figure: `^RUT` shows the S&P 500's, `^NDX` the Nasdaq Composite's.
 
 ## Limits
 
