@@ -30,7 +30,7 @@ The buttons at the end of a row show or hide, lock and delete. A lock or a struc
 | Select a range | Click the first, then Shift-click the last |
 | Select a whole group | Click the group |
 
-Right-click the selection for **Create a group of drawings**, **Duplicate**, **Copy**, **Lock**, **Hide** and **Delete**. Locked drawings are not deleted. Delete and Backspace work too.
+Right-click the selection for **Create a group of drawings**, **Duplicate**, **Copy**, **Lock**, **Hide** and **Delete**. Delete and Backspace work too. If some of the drawings are locked, DegenView asks about them (see [Deleting locked drawings](#deleting-locked-drawings)).
 
 ![The menu for several selected drawings](/images/drawings/object-tree-menu.png){width=320}
 
@@ -40,7 +40,7 @@ Right-click the selection for **Create a group of drawings**, **Duplicate**, **C
 2. Click the folder button at the top of the tree.
 3. Double-click the new group to give it a name.
 
-Groups can hold other groups.
+Groups can hold other groups. They are listed folded: click the arrow beside a group to open it. A group you just made is already open.
 
 ![A selected group, highlighted on the chart](/images/drawings/object-tree-groups.png)
 
@@ -52,9 +52,19 @@ Groups can hold other groups.
 | Fold or unfold | Click the arrow beside the group |
 | Hide or lock everything in it | Use the group's eye or lock |
 | Rename | Double-click it |
-| Delete it with its drawings | Use its trash button; locked drawings stay |
+| Delete it with its drawings | Use its trash button |
 
 A group with nothing left in it disappears. ⌘Z (Ctrl+Z) undoes any of these changes.
+
+## Deleting locked drawings
+
+When you delete a group, or several drawings, and some are locked, DegenView asks whether to remove those too:
+
+- **Yes, remove them** deletes everything.
+- **No, keep them** deletes only the unlocked drawings.
+- Closing the question deletes nothing.
+
+**Don't show again** remembers your answer, and DegenView stops asking. A single locked drawing is never deleted on its own: unlock it first. ⌘Z (Ctrl+Z) brings deleted drawings back.
 
 ## Name a drawing
 
