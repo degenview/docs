@@ -108,7 +108,7 @@ A Tiingo price may come from the saved history, so [watchlists](/markets/watchli
 
 | Status | Meaning |
 | --- | --- |
-| **Stale** | The market has traded for more than 5 minutes since the price. This also applies over the weekend, to a price from before the close. |
+| **Stale** | While the market is open, the price is more than 5 minutes old. Over the weekend, the market traded for more than 5 minutes after the price, so it is not the close. |
 | **Market closed** | It is the weekend (Friday 17:00 to Sunday 17:00 New York) and the price is the close: no more than 5 minutes of trading older than it. |
 
 Price alerts and [paper trading](/trading/paper-trading) do not act on a Stale Tiingo price. While the live socket is not connected, a price alert on a Tiingo pair is therefore only checked shortly after a download.
