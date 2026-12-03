@@ -59,6 +59,6 @@ Alerts and orders say **Not available during replay** while a replay runs. Right
 
 ## Object tree
 
-**Object tree** opens a panel on the right listing the symbol, indicators, scripts and drawings, topmost first. Click a drawing to select it, double-click to open its settings, and use the row buttons to hide, lock or delete.
+**Object tree** opens a panel on the right listing the symbol, indicators, scripts and drawings, topmost first. Click a drawing to select it, double-click to open its settings, and use the row buttons to hide, lock or delete. To select several or group them, see [Organizing drawings](/drawings/object-tree).
 
 ![Object tree docked at the right](/images/charts/object-tree.png)

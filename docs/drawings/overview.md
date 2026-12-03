@@ -103,12 +103,11 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 
 ### Object tree
 
-Right-click an empty part of the chart and choose **Object tree**. It lists the chart's symbol, indicators and scripts, then its drawings, topmost first. A filter field narrows the list. Click to select, double-click for settings, and use the row buttons to hide, lock or delete.
+Right-click an empty part of the chart and choose **Object tree**. It lists the chart's symbol, indicators and scripts, then its drawings, topmost first. A filter field narrows the list. Click to select, double-click for settings, and use the row buttons to hide, lock or delete. To name drawings, group them and change several at once, see [Organizing drawings](/drawings/object-tree).
 
 ## Limits
 
 - Drawings live on the main price pane only, not in indicator panes.
-- There are no groups.
 - Drawings follow the price, so they stay put on any [price scale](/charts/price-scale) mode.
 - Drawings are saved with the layout and sync with [iCloud Sync](/settings/icloud-sync).
 - A drawing made by a newer version of DegenView is kept but not drawn.

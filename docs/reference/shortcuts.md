@@ -29,6 +29,7 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Crossline | ⌥C | Alt+C |
 | Fib retracement | ⌥F | Alt+F |
 | Hide or show all drawings | ⌃⌥H | Ctrl+Alt+H |
+| Open or close the Object tree (newer builds) | ⌥O | Alt+O |
 | Copy selected drawings | ⌘C | Ctrl+C |
 | Paste drawings | ⌘V | Ctrl+V |
 | Duplicate selected drawings | ⌘D | Ctrl+D |

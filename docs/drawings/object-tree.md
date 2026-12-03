@@ -1,0 +1,69 @@
+# Organizing drawings
+
+The **Object tree** lists everything on a chart: its symbol, compared markets, indicators, scripts and drawings, topmost first. Use it to name drawings, put them in groups and change many at once.
+
+::: info Newer builds
+Groups, selecting several drawings, names, the toolbar button and the shortcut are not in the last release.
+:::
+
+![Drawings in nested groups in the Object tree](/images/charts/object-tree.png)
+
+## Open it
+
+- Click the layers button at the right end of the toolbar, or press ⌥O (Alt+O on Windows and Linux).
+- Or right-click an empty part of the chart and choose **Object tree**.
+
+The tree shows the chart you are working on and follows you to another one.
+
+## Read a row
+
+The icon says which tool drew it, so the row says what sets it apart: the name you gave it, else its text, else its prices. A vertical line shows its date and time (UTC, as on its axis). The filter field also finds drawings by tool name, such as "ray".
+
+The buttons at the end of a row show or hide, lock and delete. A lock or a struck-out eye stays visible.
+
+## Select several
+
+| To | Do |
+|---|---|
+| Select one drawing | Click it |
+| Add or remove one | ⌘-click (Ctrl-click) |
+| Select a range | Click the first, then Shift-click the last |
+| Select a whole group | Click the group |
+
+Right-click the selection for **Create a group of drawings**, **Duplicate**, **Copy**, **Lock**, **Hide** and **Delete**. Locked drawings are not deleted. Delete and Backspace work too.
+
+![The menu for several selected drawings](/images/drawings/object-tree-menu.png){width=320}
+
+## Group drawings
+
+1. Select the drawings, or groups, that belong together.
+2. Click the folder button at the top of the tree.
+3. Double-click the new group to give it a name.
+
+Groups can hold other groups.
+
+![A selected group, highlighted on the chart](/images/drawings/object-tree-groups.png)
+
+| To | Do |
+|---|---|
+| Put something in a group | Drag it onto the group's name |
+| Take it out | Drag it between rows outside the group |
+| Move several together | Drag one of the selected rows |
+| Fold or unfold | Click the arrow beside the group |
+| Hide or lock everything in it | Use the group's eye or lock |
+| Rename | Double-click it |
+| Delete it with its drawings | Use its trash button; locked drawings stay |
+
+A group with nothing left in it disappears. ⌘Z (Ctrl+Z) undoes any of these changes.
+
+## Name a drawing
+
+Right-click it and choose **Rename**. Clearing the name goes back to its text or prices.
+
+## From TradingView
+
+**Import from TradingView** (in the layout menu and on a new tab) brings over the groups in TradingView's Object tree, nested as they were, and the names you gave drawings. TradingView must have shown the layout on this computer recently.
+
+## On other computers
+
+With [iCloud Sync](/settings/icloud-sync), a computer running an older version keeps named or grouped drawings but does not draw them until it is updated.

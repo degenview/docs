@@ -92,6 +92,7 @@ export default defineConfig({
         text: 'Drawing tools',
         items: [
           { text: 'Drawing basics', link: '/drawings/overview' },
+          { text: 'Organizing drawings', link: '/drawings/object-tree' },
           { text: 'Lines, Fibonacci & Gann', link: '/drawings/lines-fibonacci' },
           { text: 'Patterns, forecasting & measuring', link: '/drawings/patterns-forecasting' },
           { text: 'Text, notes & images', link: '/drawings/text-notes' },
