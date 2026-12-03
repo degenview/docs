@@ -33,7 +33,8 @@ Turn **Sync timeframe** off to watch one tab at several timeframes, for example 
 - With a portfolio card selected no chart would change, so the timeframe buttons are greyed.
 - Each chart's timeframe is saved with the layout.
 - Switching **Sync timeframe** back on puts every chart on the selected chart's timeframe.
-- In [replay](/trading/replay), the chart you started on is stepped bar by bar. The others show only the bars that are over by that point.
+- In [replay](/trading/replay), the chart you started on is stepped bar by bar. The others show only the bars that are over by that point. A short-timeframe chart fetches older candles if the replay starts before the ones it has, and says so when its market has none that far back.
+- Versions of the app without this switch put every chart back on one timeframe when they save. The newer version on the same computer restores them.
 
 Position and zoom linking work across timeframes, because charts are matched by time. With **Sync zoom level** on, zooming a long-timeframe chart asks a short one to show the same long stretch; switch zoom off if you want each chart to keep its own.
 
