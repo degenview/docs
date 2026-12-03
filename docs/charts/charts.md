@@ -9,7 +9,12 @@ The top of each card is its header, left to right:
 - A grip to drag the card to a new place.
 - The source logo, the market name and the last price. Click any of them to open **Chart settings**.
 - Indicator chips. See [Indicators](/charts/indicators).
-- On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots), a bell for [price alerts](/alerts/price-alerts), and the percent change across the bars you see now. Prediction-market and CoinMarketCap charts have no bell.
+- Beside the market name or the price, the change in percent across the bars you see.
+- On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots) and a bell for [price alerts](/alerts/price-alerts). Prediction-market and CoinMarketCap charts have no bell.
+
+::: info Newer builds
+The change follows the title, like `+7.60 (+2.94%)`: how far one bar closed from the close before it. It reads the last bar, or the bar under the pointer while you hover, and takes that bar's colour; on line and area charts it is green when the price rose and red when it fell. On a narrow card it moves under the title, beside the price. Prediction-market and CoinMarketCap charts show the percent alone, for the leading outcome where there are several. The last release shows the change across the bars you see instead.
+:::
 
 The chart type and the indicator picker are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
 
