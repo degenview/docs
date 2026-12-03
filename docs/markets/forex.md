@@ -58,6 +58,8 @@ Forex prices are written with the places the market is quoted in, on the price a
 | Market | Decimal places |
 | --- | --- |
 | Most currency pairs, silver, copper | 5 (`1.08372`) |
+| Yen priced in dollars (`JPYUSD`) | 7 |
+| Mexican peso priced in dollars (`MXNUSD`) | 6 |
 | Yen and forint pairs, gold, platinum, palladium, oil | 3 |
 | Index CFDs | 1 |
 
@@ -72,7 +74,7 @@ Tiingo's free plan allows **50 requests an hour, 1,000 a day and 1 GB a month**.
 What gets downloaded:
 
 - **A new pair** takes one or two requests for its most recent history.
-- **Coming back later**, a chart asks for the days it missed, at most once every 30 minutes per pair. A watchlist, which only needs a price, waits until 2 hours of trading are missing.
+- **Coming back later**, a chart asks for the days it missed, at most once every 30 minutes per pair. A watchlist, which only needs a price, waits until 2 hours of trading are missing, or 5 minutes while the market is closed, so that the price shown over the weekend is the close. No chart of the pair needs to be open.
 - **Scrolling back** downloads older history, about 200 days per request, back to January 2020. A script that needs a long daily history does the same.
 
 What the limits mean for you:
@@ -102,12 +104,12 @@ Under **Price history**, **Settings ▸ Tiingo** shows how much space the saved 
 
 ## Stale and Market closed
 
-A Tiingo price may come from the saved history, so [watchlists](/markets/watchlists) judge it by the time of the price itself:
+A Tiingo price may come from the saved history, so [watchlists](/markets/watchlists) judge it by the time of the price itself. Its age counts only the time the market was open:
 
 | Status | Meaning |
 | --- | --- |
-| **Stale** | The market is open and the price is more than 5 minutes old. |
-| **Market closed** | The weekend, from Friday 17:00 to Sunday 17:00 New York. The last price is the close. |
+| **Stale** | The market has traded for more than 5 minutes since the price. This also applies over the weekend, to a price from before the close. |
+| **Market closed** | It is the weekend (Friday 17:00 to Sunday 17:00 New York) and the price is the close: no more than 5 minutes of trading older than it. |
 
 Price alerts and [paper trading](/trading/paper-trading) do not act on a Stale Tiingo price. While the live socket is not connected, a price alert on a Tiingo pair is therefore only checked shortly after a download.
 
