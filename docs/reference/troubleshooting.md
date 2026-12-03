@@ -18,6 +18,10 @@ A few exchanges refuse requests from some countries, and the chart shows a warni
 
 US stocks and ETFs need free Alpaca API keys. Open **Settings ▸ Alpaca**, enter your **API Key ID** and **Secret Key**, and click **Save**. Without keys, the stocks tab says **Set up Alpaca before adding a stock chart.** See [Data sources](/markets/data-sources).
 
+## A forex chart is empty or stops short
+
+Tiingo needs a token in **Settings ▸ Tiingo**, and its free plan allows only so many requests. A chart with saved history still draws it when a download fails, without a warning. Wait for the limit to free up, or click **Test Connection** after fixing the token or the network. There are no charts shorter than 30m. See [Forex](/markets/forex#history-kept-on-your-computer). (Tiingo: builds after 0.6.0-rc.42.)
+
 ## My price alert did not fire
 
 Check that the alert is **Active**, not **Paused**, and that **Price Alert Delivery** is on in **Settings ▸ Notifications**. An alert fires when the price crosses your level, not when it already sits beyond it. DegenView can only check while it is running, except on macOS with the background agent. See [Delivery](/alerts/delivery) and [Price alerts](/alerts/price-alerts).
@@ -28,7 +32,7 @@ Editing a script pauses its alerts until you re-arm them. Open the Alerts window
 
 ## My API keys are not saved on Windows
 
-DegenView keeps keys in Windows Credential Manager. If Settings says a key could not be saved, check that you are signed in to a normal Windows account and that the secret is under 2560 bytes, the most Credential Manager keeps per item. A key that was saved shows under Control Panel ▸ Credential Manager ▸ Windows Credentials. As a fallback, set Alpaca and CoinMarketCap keys as environment variables. See [Platforms](/reference/platforms).
+DegenView keeps keys in Windows Credential Manager. If Settings says a key could not be saved, check that you are signed in to a normal Windows account and that the secret is under 2560 bytes, the most Credential Manager keeps per item. A key that was saved shows under Control Panel ▸ Credential Manager ▸ Windows Credentials. As a fallback, set Alpaca, CoinMarketCap or Tiingo keys as environment variables. See [Platforms](/reference/platforms).
 
 ## I cannot add alerts or orders during replay
 

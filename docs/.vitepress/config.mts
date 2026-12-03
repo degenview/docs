@@ -69,6 +69,7 @@ export default defineConfig({
           { text: 'Changing a chart\'s symbol', link: '/markets/symbol-search' },
           { text: 'Watchlists', link: '/markets/watchlists' },
           { text: 'US stock events & financials', link: '/markets/us-stocks' },
+          { text: 'Forex, metals & index CFDs', link: '/markets/forex' },
           { text: 'Data sources & API keys', link: '/markets/data-sources' },
         ],
       },

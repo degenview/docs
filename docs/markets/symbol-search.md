@@ -26,7 +26,7 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42.)
 
-- **All, Stocks, Crypto, Watchlists**: the tabs narrow the results. **All** searches crypto and stocks together. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists**: the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
@@ -55,7 +55,7 @@ The **Watchlists** tab shows your own lists:
 | Return | Replace the chart's market with the highlighted one |
 | ⇧Return | Add the highlighted market as a new chart |
 | ⌥Return (Alt+Enter) | Draw the highlighted market over the chart as a [comparison](/charts/compare) and close |
-| Tab | Switch between All, Stocks, Crypto and Watchlists |
+| Tab | Switch between the tabs |
 | Esc, or a click outside the sheet | Close |
 
 ::: info Names changed

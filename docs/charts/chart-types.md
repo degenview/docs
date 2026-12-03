@@ -37,7 +37,7 @@ Open **Chart settings ▸ Appearance** to change colours and options.
 
 ## When a type is unavailable
 
-- **Volume Candles** is greyed out on CoinGecko. Hover it to read **This source reports no volume**.
+- **Volume Candles** is greyed out on CoinGecko and on Tiingo (builds after 0.6.0-rc.42). Hover it to read **This source reports no volume**.
 - Prediction markets and CoinMarketCap are drawn as a line. The chart-type button is greyed out for them, and **Appearance** offers only the line colours.
 - A saved type a market cannot show falls back to candles.
 

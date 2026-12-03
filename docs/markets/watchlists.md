@@ -64,11 +64,13 @@ The extended price comes from the consolidated US feed and is 15 minutes late. I
 
 ## Import format
 
-Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` (builds after 0.6.0-rc.37) or `BYBIT:BTCUSDT.P` (after 0.6.0-rc.42). A Bitvavo market is written `BITVAVO:BTC-EUR` (builds after 0.6.0-rc.40). A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, GATEIO, MEXC, BITVAVO, COINGECKO, DEXSCREENER, ALPACA, YAHOO, POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
+Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` (builds after 0.6.0-rc.37) or `BYBIT:BTCUSDT.P` (after 0.6.0-rc.42). A Bitvavo market is written `BITVAVO:BTC-EUR` (builds after 0.6.0-rc.40). Forex is written `OANDA:EUR_USD`, or `TIINGO:EURUSD` (builds after 0.6.0-rc.42). A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, GATEIO, MEXC, BITVAVO, COINGECKO, DEXSCREENER, ALPACA, YAHOO, OANDA, TIINGO, POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
 
 ## Prices
 
-Prices load only for rows you can see, so a closed sidebar or hidden tab does no work. A row that cannot refresh is marked stale instead of showing zero. Stock quotes come from Yahoo Finance, or from Alpaca with your keys. CoinMarketCap rows have no quotes.
+Prices load only for rows you can see, so a closed sidebar or hidden tab does no work. A row that cannot refresh is marked stale instead of showing zero. Stock quotes come from Yahoo Finance, or from Alpaca with your keys, and forex quotes need your Tiingo token or Oanda account. CoinMarketCap rows have no quotes.
+
+A Tiingo row (builds after 0.6.0-rc.42) shows its change over 24 hours. For when it reads **Stale** or **Market closed**, see [Forex](/markets/forex#stale-and-market-closed).
 
 ::: info Windows
 **Open File…** in the import sheet and **Export to File…** need a file dialog, which Windows builds do not have yet. You can still paste symbols into the import box, and **Copy as Text** works. See [Platforms](/reference/platforms).
