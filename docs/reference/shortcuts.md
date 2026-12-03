@@ -19,7 +19,7 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Redo | ⇧⌘Z | Ctrl+Y or Ctrl+Shift+Z |
 
 ::: info Newer builds
-On macOS, press ⌃⌘F to enter or exit full screen in the active tab window.
+On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front into full screen. The same key, or **View ▸ Exit Full Screen**, takes it out again.
 :::
 
 ## Charts and drawings
