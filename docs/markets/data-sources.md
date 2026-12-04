@@ -60,12 +60,13 @@ DegenView charts Hyperliquid's own perpetuals, its spot pairs, and the markets o
 - `xyz:SP500` or `xyz:XYZ100`: a perpetual listed by another team, here trade.xyz's S&P 500 and Nasdaq 100. Search for `s&p 500` or `nasdaq` finds them.
 - `PURR/USDC` or `HYPE/USDC`: a spot pair. Hyperliquid numbers most pairs (`HYPE/USDC` is `@107`); DegenView shows the pair's name.
 
-Search labels each perpetual **Perpetual**. Prices are in dollars, and watchlists stream them.
+Search finds another team's market by its full name too (`xyz:SP500`) and then lists that one alone, since two teams can list the same ticker. Search labels each perpetual **Perpetual**. Prices are in dollars, and watchlists stream them.
 
 What to know:
 
 - History reaches back about 5,000 candles of the timeframe: about three and a half days on 1m.
 - There is no order book, liquidations or taker flow for Hyperliquid.
+- Hyperliquid limits live connections per internet address. With many tabs open on different timeframes, some charts may stop streaming and refresh every few seconds instead.
 - Funding rate and leverage are not shown, and a perpetual cannot be added to a portfolio as an asset.
 - A numbered pair added from a [watchlist import](/markets/watchlists#import-format) rather than from search is shown by its number.
 - Importing from TradingView does not match Hyperliquid symbols.
