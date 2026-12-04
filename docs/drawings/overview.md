@@ -27,6 +27,7 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 | **Zoom in** | Drag a rectangle to zoom to it. See [Charts & navigation](/charts/charts). |
 | **Magnet** | Cycles Off, Weak and Strong. Strong snaps to the open, high, low or close of the nearest bar. Weak snaps only when you are within 20 pixels. Hold ⌘ (Ctrl on Windows and Linux) to flip it for one placement. It does not affect brush strokes or moving a whole drawing. |
 | **Keep drawing** | On by default: the tool stays armed after each drawing. Turn it off to return to the crosshair each time. |
+| **Sync new drawings** | The globe. Sets how drawings you make from now on are [shared between charts](#sync-drawings-between-charts): click to cycle **in layout**, **globally** and **no sync**. |
 | **Lock all drawings** | Locks every drawing on the chart. |
 | **Hide all drawings** | Hides every drawing. This is not saved, so drawings reappear after a restart. |
 
@@ -87,7 +88,7 @@ The **Settings** button, or a double-click, opens the properties dialog. Its tab
 
 ![The properties dialog of a trend line](/images/drawings/properties.png)
 
-Right-click a drawing for its menu: **Settings…**, **Copy**, **Duplicate**, **Copy style**, **Paste style**, **Lock**, **Hide**, the four order commands (**Bring forward** to **Send to back**), vertex commands where they apply, and **Delete**.
+Right-click a drawing for its menu: **Settings…**, **Copy**, **Duplicate**, **Copy style**, **Paste style**, **Lock**, **Hide**, the three [sync modes](#sync-drawings-between-charts), the four order commands (**Bring forward** to **Send to back**), vertex commands where they apply, and **Delete**.
 
 ![The drawing context menu](/images/drawings/context-menu.png)
 
@@ -98,8 +99,37 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 ### Copy, paste and undo
 
 - ⌘C and ⌘V (Ctrl+C and Ctrl+V on Windows and Linux) copy and paste drawings, up to 500 at a time. ⌘D duplicates.
+- Pasting works as in TradingView, wherever the pointer is. On another chart of the same market the drawing keeps its times and prices. On the chart you copied from it lands a little higher. On another market it keeps its place on screen.
+- A copy stays locked, hidden and synced as the original is.
+
+::: info Newer builds
+Pasting this way is newer than the last release.
+:::
 - Delete or Backspace deletes the selection.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
+
+## Sync drawings between charts
+
+Each drawing has one of three modes, as in TradingView:
+
+| Mode | The drawing shows on |
+| --- | --- |
+| **No sync** | The chart you drew it on, while that chart shows the market. |
+| **Sync in layout** | Every chart of the same market in the [layout](/workspace/layouts). |
+| **Sync globally** | Every chart of the same market, in every tab and layout, and on your other Macs with [iCloud Sync](/settings/icloud-sync). |
+
+The market includes the exchange: BTCUSDT on Binance and on Bybit are two markets, and so are spot and perpetual.
+
+- New drawings are **Sync in layout** unless you change that with the globe in the tool strip.
+- To change one drawing, right-click it, on the chart or in the Object tree, and pick a mode. The Object tree marks synced drawings.
+- Switching a drawing to **No sync** leaves it on the chart where you did it.
+- A group has one mode. Changing one drawing of a group changes them all.
+- Changes to a synced drawing are saved at once, even in a layout with Autosave off.
+- Removing a synced drawing removes it from every chart. **Remove all drawings** says how many that is.
+
+::: info Newer builds
+Sync modes are newer than the last release. Older versions of DegenView do not show synced drawings.
+:::
 
 ### Object tree
 
