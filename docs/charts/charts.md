@@ -7,7 +7,7 @@ Every chart is a card in your tab. This page covers what is on a card and how to
 The top of each card is its header, left to right:
 
 - A grip to drag the card to a new place.
-- The source logo, the market name and the last price. Click any of them to open **Chart settings**.
+- The source logo and the market name. Click either to open **Chart settings**. The last release also shows the last price under the name; newer builds leave it to the price axis.
 - Beside the market name or the price, the change in percent across the bars you see.
 - On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots) and a bell for [price alerts](/alerts/price-alerts). Prediction-market and CoinMarketCap charts have no bell.
 

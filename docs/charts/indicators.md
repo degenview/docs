@@ -11,7 +11,7 @@ Five are native to the chart:
 | **Volume** (**Vol** on the chart) | Turnover per candle, as bars along the bottom. Only for markets that report volume. |
 | **RSI** | Momentum from 0 to 100 in its own pane, with guides at 30 and 70. |
 | **EMA** | An exponential moving average of the closes, on the price scale. Periods 9, 20, 50, 100 or 200 (20 by default). |
-| **Bollinger Bands** (**BB** on the chart) | A 20-period average with bands two standard deviations either side. |
+| **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
 
 Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
