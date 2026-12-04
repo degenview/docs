@@ -44,8 +44,9 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Save chart picture | ⌥⌘S | Ctrl+Alt+S |
 | Copy chart picture | ⇧⌘S | Ctrl+Shift+S |
 | Copy chart picture link | ⌥S | Alt+S |
+| Reset chart view (newer builds) | ⌥R | Alt+R |
 
-Charts have no keyboard shortcuts for panning or zooming, but the pointer has one modifier:
+Charts have no keyboard shortcuts for panning or zooming (only the reset above), but the pointer has one modifier:
 
 | Action | macOS | Windows and Linux |
 |---|---|---|

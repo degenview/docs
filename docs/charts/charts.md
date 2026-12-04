@@ -54,7 +54,11 @@ Chart type, **Indicators** and **Chart settings** act on the focused chart, the 
 | Double-click the time axis | Jumps to the newest bars at default spacing. |
 | Esc during a drag | Puts the view back where the drag started. |
 
-A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for moving around.
+A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for panning or zooming.
+
+::: info Newer builds
+⌥R (Alt+R on Windows and Linux) resets the chart view of the focused chart: the newest candles at the normal spacing, with the price scale fitted again. Right-click the plot and choose **Reset chart view** for the same.
+:::
 
 ::: tip Zoom on one gesture
 Hold ⌘ (Ctrl on Windows and Linux) and scroll to zoom on the candle you are looking at. Without the key, the wheel always zooms toward the newest bars.
