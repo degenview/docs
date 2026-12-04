@@ -7,8 +7,7 @@ Every chart is a card in your tab. This page covers what is on a card and how to
 The top of each card is its header, left to right:
 
 - A grip to drag the card to a new place.
-- The source logo, the market name and the last price. Click any of them to open **Chart settings**.
-- Indicator chips. See [Indicators](/charts/indicators).
+- The source logo and the market name. Click either to open **Chart settings**. The last release also shows the last price under the name; newer builds leave it to the price axis.
 - Beside the market name or the price, the change in percent across the bars you see.
 - On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots) and a bell for [price alerts](/alerts/price-alerts). Prediction-market and CoinMarketCap charts have no bell.
 
@@ -18,7 +17,7 @@ The change follows the title, like `+7.60 (+2.94%)`: how far one bar closed from
 
 The chart type and the indicator picker are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
 
-Under the header is the plot, with the price axis on the right and the time axis at the bottom. A box of open, high, low and close values shows at the top left of the plot while you hover. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
+Under the header is the plot, with the price axis on the right and the time axis at the bottom. Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). In newer builds a line of open, high, low and close values stands above them, for the bar under the pointer or else the last one; the last release shows these values in a box while you hover. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
 
 ## The toolbar
 

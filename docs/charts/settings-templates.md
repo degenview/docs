@@ -4,12 +4,13 @@ Chart settings control how one chart looks. A chart template saves that look so 
 
 ## Chart settings
 
-Click a chart's market name, logo or price, or choose **Settings…** from the right-click menu. Changes apply as you make them. The sheet has five tabs:
+Click a chart's market name, logo or price, or choose **Settings…** from the right-click menu. Changes apply as you make them. The sheet has these tabs:
 
 | Tab | What is there |
 | --- | --- |
 | **Indicators** | The five built-in indicators. See [Indicators](/charts/indicators). |
 | **Scripts** | Pine scripts on this chart. See [Using scripts on charts](/pine/using-scripts). |
+| **Status line** | In newer builds: what is written above the chart and in the [indicator legend](/charts/indicators#the-legend): **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. |
 | **Compare** | Other markets drawn on this chart. See [Comparing markets](/charts/compare). |
 | **Appearance** | Chart type and its settings, price axis format, and colours. |
 | **Canvas** | The page the chart is drawn on. |
@@ -22,7 +23,7 @@ The footer has **Remove Chart**, which asks you to confirm, and **Done**.
 
 ![Canvas tab](/images/charts/settings-canvas.png)
 
-The **Canvas** tab sets the **Background** (one colour or a gradient), vertical and horizontal grid lines, **Pane separators** (the line you drag to [resize a pane](/charts/indicators#resize-a-pane)), **Crosshair** (colour, thickness 1 to 4, style), **Watermark** (**Hidden**, **Symbol** or **Replay mode**), **OHLC values**, scale text and lines, **Buttons** (**Navigation** and **Pane**) and **Margins**. **Reset Canvas to Defaults** restores it all, except candle colours and the chart type.
+The **Canvas** tab sets the **Background** (one colour or a gradient), vertical and horizontal grid lines, **Pane separators** (the line you drag to [resize a pane](/charts/indicators#resize-a-pane)), **Crosshair** (colour, thickness 1 to 4, style), **Watermark** (**Hidden**, **Symbol** or **Replay mode**), **OHLC values** (in newer builds this is **Chart values**, on the **Status line** tab), scale text and lines, **Buttons** (**Navigation** and **Pane**) and **Margins**. **Reset Canvas to Defaults** restores it all, except candle colours and the chart type.
 
 ## Chart templates
 
