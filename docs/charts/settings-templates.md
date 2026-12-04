@@ -40,6 +40,7 @@ Under **When applying**, choose **Apply appearance and canvas** or **Apply color
 
 Right-click the empty plot for:
 
+- **Reset chart view** (⌥R, or Alt+R; newer builds)
 - **Copy price**, **Paste**, and **Add alert on** the symbol at that price
 - Order tickets at that price. They only open the paper ticket and send nothing. See [Paper trading](/trading/paper-trading).
 - **Lock vertical cursor line by time**

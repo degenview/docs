@@ -54,7 +54,11 @@ Chart type, **Indicators** and **Chart settings** act on the focused chart, the 
 | Double-click the time axis | Jumps to the newest bars at default spacing. |
 | Esc during a drag | Puts the view back where the drag started. |
 
-A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for moving around.
+A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for panning or zooming.
+
+::: info Newer builds
+⌥R (Alt+R on Windows and Linux) resets the chart view of the focused chart: the newest candles at the normal spacing, with the price scale fitted again. Right-click the plot and choose **Reset chart view** for the same.
+:::
 
 ::: tip Zoom on one gesture
 Hold ⌘ (Ctrl on Windows and Linux) and scroll to zoom on the candle you are looking at. Without the key, the wheel always zooms toward the newest bars.
@@ -72,7 +76,7 @@ Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**
 
 ## Older history
 
-Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Gate.io, MEXC, Bitvavo, Alpaca, Oanda and Tiingo Oanda and Tiingo do this. reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid (builds after 0.6.0-rc.43) about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
+Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, Gate.io, MEXC, Bitvavo, Hyperliquid, Alpaca, Oanda and Tiingo do this. Tiingo (builds after 0.6.0-rc.42) reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid (builds after 0.6.0-rc.43) about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 
