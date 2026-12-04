@@ -39,7 +39,7 @@ Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free
 
 ## The detail panel
 
-The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it.
+The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it. Hyperliquid spot pairs and the markets other teams list there (builds after 0.6.0-rc.43) show no such list and appear in none, because anyone can list them under any name.
 
 ![Stock results with the market state and price on the right](/images/markets/symbol-picker-stocks.png)
 
