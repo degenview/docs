@@ -16,9 +16,9 @@ Pick whichever is nearest:
 If you edit and save a script later, charts already running it do not change, and nothing tells you they are out of date. Remove the script from the chart and add it again to pick up the new version.
 :::
 
-## The script chip
+## The script on the chart
 
-Each script on a chart gets a chip in the chart legend. Its menu has:
+Each script on a chart gets a row in the [legend](/charts/indicators#the-legend) (a chip in the header in the last release). Its menu, behind **More** on the row, has:
 
 | Item | What it does |
 | --- | --- |
@@ -56,7 +56,7 @@ Undo also reverts changing a script's settings, hiding, reordering or removing i
 
 ## Pine logs
 
-If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its chip to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab in [Pine Studio](/pine/writing-scripts). It keeps the last 10,000 historical messages and 50,000 live ones.
+If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its menu to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab in [Pine Studio](/pine/writing-scripts). It keeps the last 10,000 historical messages and 50,000 live ones.
 
 ![The Logs view with search and level filters](/images/pine/logs.png)
 
