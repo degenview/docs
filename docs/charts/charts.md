@@ -28,7 +28,7 @@ The toolbar runs across the top of every chart tab.
 
 From the left:
 
-- The **timeframe** button, showing the current one such as **1D**, sets the candle size for every chart in the tab. Your [favorite timeframes](/markets/adding-charts#favorite-timeframes) sit beside it.
+- The **timeframe** button, showing the current one such as **1D**, sets the candle size for every chart in the tab, or for the selected chart alone while [Sync timeframe](/charts/linked-charts#different-timeframes) is off (newer builds). Your [favorite timeframes](/markets/adding-charts#favorite-timeframes) sit beside it.
 - The **chart-type** button opens the [chart type](/charts/chart-types) menu.
 - **Indicators** opens the [indicator picker](/charts/indicators).
 - **Replay** starts and stops [historical replay](/trading/replay). While a replay is open it is lit.
