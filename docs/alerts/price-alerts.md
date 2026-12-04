@@ -41,7 +41,7 @@ An alert fires when the price **crosses** the level, from the far side to the ne
 - **Once** fires, then waits in the **Triggered** tab until you re-enable it.
 - **Every time** re-arms after the price crosses back, and fires on the next crossing.
 - Each new price update is checked once against each alert.
-- A market published late ([delayed prices](/markets/symbol-search#delayed-prices), newer builds) alerts late: the time in the history and in a webhook is when the alert fired, not when the price traded. An alert in a converted currency uses today's exchange rate on that older price.
+- A market published late ([delayed prices](/markets/symbol-search#delayed-prices), newer builds) alerts late: the history, and `{{timenow}}` in a webhook, give when the alert fired, not when the price traded.
 
 An alert can only fire while DegenView is watching the market. A crossing that happens while the app is closed and no [background agent](/alerts/delivery) is running is not reported afterwards.
 
