@@ -83,6 +83,22 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 - The watchlist and search show the market as open during those hours.
 - **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
 
+## Delayed prices
+
+::: info Newer builds
+Delay marks arrive after 0.6.0-rc.43.
+:::
+
+Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX`. DegenView marks them:
+
+- the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
+- [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
+- the search preview shows **D** beside the price.
+
+![The Russell 2000 on a chart and in the watchlist, marked as 15 minutes delayed](/images/markets/delayed-index.png)
+
+The marks are hidden during [replay](/trading/replay). [Price alerts](/alerts/price-alerts) and [script alerts](/alerts/script-alerts) on these indices fire when the late price arrives, so about 15 minutes after the market traded it. A [paper account](/trading/paper-trading) fills an order at the late price. Other markets carry no mark. That includes [Alpaca](/markets/us-stocks), whose label already names its feed.
+
 ## The detail panel
 
 The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it.
