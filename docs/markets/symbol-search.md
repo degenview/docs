@@ -81,7 +81,7 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 - Intraday candles are counted from 03:15, and again from 09:30. On a 1-hour chart the 09:15 candle therefore ends at 09:30.
 - There are no candles on exchange holidays.
 - The watchlist and search show the market as open during those hours.
-- **Session statistics** on intraday candles still look at 09:30 to 16:00 only.
+- **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
 
 ## The detail panel
 
