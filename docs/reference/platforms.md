@@ -15,7 +15,7 @@ DegenView runs on macOS, Windows and Linux, and on Linux also as a Flatpak. Most
 | iCloud Sync | Some builds | No | No | No |
 | Self-update | Yes, from Applications | Yes, if the folder is yours | Yes, if the folder is yours | No |
 
-Windows and Linux builds exist for both Intel/AMD and ARM processors. The Windows builds are not signed by a developer certificate, so SmartScreen may show a warning the first time. Self-update on Windows and Linux has so far only been tested in automated tests, not in a real session. See [Installation](/getting-started/installation).
+The macOS build is for Apple Silicon only. Windows and Linux builds exist for both Intel/AMD and ARM processors. The Windows builds are not signed by a developer certificate, so SmartScreen may show a warning the first time. Self-update on Windows and Linux has so far only been tested in automated tests, not in a real session. See [Installation](/getting-started/installation).
 
 ## Windows notes
 

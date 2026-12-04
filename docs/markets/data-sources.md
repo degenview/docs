@@ -11,9 +11,11 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **OKX** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. |
 | **Kraken** | Crypto | Spot markets, no key. Live candle updates. Keeps only its newest 720 candles per timeframe (12 hours of 1m, 30 days of 1h, 2 years of 1D) and allows one request every few seconds, so there is little history to scroll back to and it refreshes slowly between live updates. |
 | **Bybit** | Crypto | Spot markets and, in builds after 0.6.0-rc.42, [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
+| **Bitget** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. There are no 2h candles from Bitget itself; DegenView builds them from shorter ones. Its tokenised stocks on the spot market (names such as `rAAPL`) are left out of search. Not served in some countries. Builds after 0.6.0-rc.43. |
 | **Gate.io** | Crypto | Spot markets, no key. Live candle updates. History reaches back about 8,900 candles of the timeframe. Not served in some countries. |
 | **MEXC** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Its tokenised stocks and commodities are left out of search. |
 | **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates, except on 1W and 1M. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). Builds after 0.6.0-rc.40. |
+| **Hyperliquid** | Crypto | [Perpetual futures and spot pairs](#hyperliquid), no key. Live candle updates, except on 1W and 1M. Keeps only about the newest 5,000 candles of a timeframe. Builds after 0.6.0-rc.43. |
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
@@ -28,28 +30,51 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 Yahoo Finance as a stock source arrives after 0.6.0-rc.41. Earlier builds need Alpaca keys for stocks.
 :::
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo), DEXScreener, Alpaca, Yahoo Finance and Oanda. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance and Oanda. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
 ::: info Newer builds
-Binance perpetual futures arrive after 0.6.0-rc.37, Bybit's after 0.6.0-rc.42.
+Binance perpetual futures arrive after 0.6.0-rc.37, Bybit's after 0.6.0-rc.42, Bitget's after 0.6.0-rc.43.
 :::
 
-Binance and Bybit list a perpetual next to many spot pairs (USDⓈ-M on Binance, USDT-settled on Bybit). Its price differs from spot, so DegenView treats it as a market of its own, written with `.P` at the end: `BTCUSDT` is spot, `BTCUSDT.P` is the perpetual. Search for `btc` and each perpetual sits right under its exchange's spot pair, labelled **Perpetual**.
+Binance, Bybit and Bitget list a perpetual next to many spot pairs (USDⓈ-M on Binance, USDT-settled on Bybit and Bitget). Its price differs from spot, so DegenView treats it as a market of its own, written with `.P` at the end: `BTCUSDT` is spot, `BTCUSDT.P` is the perpetual. Search for `btc` and each perpetual sits right under its exchange's spot pair, labelled **Perpetual**.
 
-A perpetual chart has history, live candles and its own [order book](/charts/order-book). You can put it in a [watchlist](/markets/watchlists), set price alerts on it and draw it over a spot chart with [Compare](/charts/compare).
+A perpetual chart has history and live candles, and on Binance and Bybit its own [order book](/charts/order-book). You can put it in a [watchlist](/markets/watchlists), set price alerts on it and draw it over a spot chart with [Compare](/charts/compare).
 
 What is different from spot:
 
 - On Binance there are no **1s** candles, or other lengths made from seconds.
 - Watchlist prices of a Bybit perpetual refresh every few seconds instead of streaming.
 - It cannot be added to a portfolio as an asset.
-- Funding rate, mark price and leverage are not shown. Coin-margined and dated futures are not listed, nor are Bybit's USDC perpetuals.
+- Funding rate, mark price and leverage are not shown. Coin-margined and dated futures are not listed, nor are Bybit's and Bitget's USDC perpetuals.
+
+## Hyperliquid
+
+::: info Newer builds
+Hyperliquid arrives after 0.6.0-rc.43.
+:::
+
+DegenView charts Hyperliquid's own perpetuals, its spot pairs, and the markets other teams list there. Names are written as Hyperliquid writes them, capitals and small letters included:
+
+- `BTC` or `kPEPE`: a perpetual. `kPEPE` trades 1,000 PEPE at a time.
+- `xyz:SP500` or `xyz:XYZ100`: a perpetual listed by another team, here trade.xyz's S&P 500 and Nasdaq 100. Search for `s&p 500` or `nasdaq` finds them.
+- `PURR/USDC` or `HYPE/USDC`: a spot pair. Hyperliquid numbers most pairs (`HYPE/USDC` is `@107`); DegenView shows the pair's name.
+
+Search finds another team's market by its full name too (`xyz:SP500`) and then lists that one alone, since two teams can list the same ticker. Search labels each perpetual **Perpetual**. Prices are in dollars, and watchlists stream them.
+
+What to know:
+
+- History reaches back about 5,000 candles of the timeframe: about three and a half days on 1m.
+- There is no order book, liquidations or taker flow for Hyperliquid.
+- Hyperliquid limits live connections per internet address. With many tabs open on different timeframes, some charts may stop streaming and refresh every few seconds instead.
+- Funding rate and leverage are not shown, and a perpetual cannot be added to a portfolio as an asset.
+- A numbered pair added from a [watchlist import](/markets/watchlists#import-format) rather than from search is shown by its number.
+- Importing from TradingView does not match Hyperliquid symbols.
 
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Gate.io, MEXC and Bitvavo stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Gate.io and Bitvavo also stream prices to [watchlists](/markets/watchlists). Tiingo (builds after 0.6.0-rc.42) streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo (builds after 0.6.0-rc.42) streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 

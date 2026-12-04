@@ -7,13 +7,17 @@ Every chart is a card in your tab. This page covers what is on a card and how to
 The top of each card is its header, left to right:
 
 - A grip to drag the card to a new place.
-- The source logo, the market name and the last price. Click any of them to open **Chart settings**.
-- Indicator chips. See [Indicators](/charts/indicators).
-- On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots), a bell for [price alerts](/alerts/price-alerts), and the percent change across the bars you see now. Prediction-market and CoinMarketCap charts have no bell.
+- The source logo and the market name. Click either to open **Chart settings**. The last release also shows the last price under the name; newer builds leave it to the price axis.
+- Beside the market name or the price, the change in percent across the bars you see.
+- On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots) and a bell for [price alerts](/alerts/price-alerts). Prediction-market and CoinMarketCap charts have no bell.
+
+::: info Newer builds
+The change follows the title, like `+7.60 (+2.94%)`: how far one bar closed from the close before it. It reads the last bar, or the bar under the pointer while you hover, and takes that bar's colour; on line and area charts it is green when the price rose and red when it fell. On a narrow card it moves under the title, beside the price. Prediction-market and CoinMarketCap charts show the percent alone, for the leading outcome where there are several. The last release shows the change across the bars you see instead.
+:::
 
 The chart type and the indicator picker are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
 
-Under the header is the plot, with the price axis on the right and the time axis at the bottom. A box of open, high, low and close values shows at the top left of the plot while you hover. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
+Under the header is the plot, with the price axis on the right and the time axis at the bottom. Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). In newer builds a line of open, high, low and close values stands above them, for the bar under the pointer or else the last one; the last release shows these values in a box while you hover. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
 
 ## The toolbar
 
@@ -23,7 +27,7 @@ The toolbar runs across the top of every chart tab.
 
 From the left:
 
-- The **timeframe** button, showing the current one such as **1D**, sets the candle size for every chart in the tab. Your [favorite timeframes](/markets/adding-charts#favorite-timeframes) sit beside it.
+- The **timeframe** button, showing the current one such as **1D**, sets the candle size for every chart in the tab, or for the selected chart alone while [Sync timeframe](/charts/linked-charts#different-timeframes) is off (newer builds). Your [favorite timeframes](/markets/adding-charts#favorite-timeframes) sit beside it.
 - The **chart-type** button opens the [chart type](/charts/chart-types) menu.
 - **Indicators** opens the [indicator picker](/charts/indicators).
 - **Replay** starts and stops [historical replay](/trading/replay). While a replay is open it is lit.
@@ -49,7 +53,11 @@ Chart type, **Indicators** and **Chart settings** act on the focused chart, the 
 | Double-click the time axis | Jumps to the newest bars at default spacing. |
 | Esc during a drag | Puts the view back where the drag started. |
 
-A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for moving around.
+A chart shows at least 20 bars, so zooming in stops there. Zooming around the pointer also moves the right edge of the chart. In [linked charts](/charts/linked-charts) that syncs position, the other charts follow it. There are no keyboard shortcuts for panning or zooming.
+
+::: info Newer builds
+⌥R (Alt+R on Windows and Linux) resets the chart view of the focused chart: the newest candles at the normal spacing, with the price scale fitted again. Right-click the plot and choose **Reset chart view** for the same.
+:::
 
 ::: tip Zoom on one gesture
 Hold ⌘ (Ctrl on Windows and Linux) and scroll to zoom on the candle you are looking at. Without the key, the wheel always zooms toward the newest bars.
@@ -67,7 +75,7 @@ Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**
 
 ## Older history
 
-Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Gate.io, MEXC, Bitvavo, Alpaca, Oanda and Tiingo do this. Tiingo (builds after 0.6.0-rc.42) reaches back to January 2020. Gate.io reaches back about 8,900 candles, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
+Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, Gate.io, MEXC, Bitvavo, Hyperliquid, Alpaca, Oanda and Tiingo do this. Tiingo (builds after 0.6.0-rc.42) reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid (builds after 0.6.0-rc.43) about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 

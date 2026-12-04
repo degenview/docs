@@ -24,7 +24,7 @@ Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mea
 
 Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) comes first, from every exchange that lists it, so you can pick Binance's `BTCUSDT` or Coinbase's `BTC-USD` at a glance. Markets that merely include the asset in another currency, such as `BTCTRY`, follow below them, and unrelated names come last.
 
-A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42.)
+A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42, Bitget after 0.6.0-rc.43.)
 
 - **All, Stocks, Crypto, Forex, Watchlists** (and, in newer builds, [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
@@ -102,7 +102,7 @@ A chart hides its marks during [replay](/trading/replay). [Price alerts](/alerts
 
 ## The detail panel
 
-The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it.
+The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it. Hyperliquid spot pairs and the markets other teams list there (builds after 0.6.0-rc.43) show no such list and appear in none, because anyone can list them under any name.
 
 ![Stock results with the market state and price on the right](/images/markets/symbol-picker-stocks.png)
 
