@@ -26,16 +26,51 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42.)
 
-- **All, Stocks, Crypto, Forex, Watchlists**: the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and, in newer builds, [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs only. See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and in newer builds [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
+
+## Indices
+
+::: info Newer builds
+Index charts and the **Indices** tab arrive after 0.6.0-rc.43.
+:::
+
+The **Indices** tab lists these US indices from Yahoo Finance before you type anything. No key is needed.
+
+| Symbol | Index | Volume |
+| --- | --- | --- |
+| `^GSPC` | S&P 500 | yes |
+| `^NDX` | Nasdaq 100 | below daily only |
+| `^IXIC` | Nasdaq Composite | yes |
+| `^DJI` | Dow Jones Industrial Average | yes |
+| `^RUT` | Russell 2000 | no |
+| `^NYA` | NYSE Composite | no |
+| `^SOX` | PHLX Semiconductor | no |
+| `^OEX` | S&P 100 | no |
+| `^MID` | S&P MidCap 400 | no |
+| `^SP600` | S&P SmallCap 600 | below daily only |
+
+![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
+
+Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
+
+An index is a number, not something you own:
+
+- Its price has no currency sign, and a [price alert](/alerts/price-alerts) on it is set in **Points**.
+- It cannot be added to a [portfolio](/portfolio/transactions).
+- It has no company events, financials or pre and post market price.
+- Where there is no volume, **Volume Bars** and **Volume candles** are unavailable.
+- Candles cover 09:30 to 16:00 New York. `^VIX`, Treasury yields and indices outside the US cannot be charted.
+
+A watchlist imports one as `YAHOO:^GSPC`.
 
 ## The detail panel
 

@@ -33,6 +33,10 @@ The **Transactions** section lists every row. Search by asset, notes or source, 
 
 Use a row's menu for **Edit**, **Duplicate** or **Delete**. Duplicate opens a copy you can adjust. Deleting asks you to confirm, then recalculates holdings, cost basis and history.
 
+::: info Newer builds
+A portfolio holds assets, so indices and perpetual futures are refused, in imports too. A perpetual imported by an earlier build stays, but can no longer be edited.
+:::
+
 ## Import and export
 
 Open **Import or Export** in the header.

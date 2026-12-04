@@ -38,7 +38,7 @@ These indices work:
 - NYSE and others: `^NYA`, `^XAX`, `^DWCF`
 - Cboe: `^VIX`, `^VIX1D`, `^VIX9D`, `^VIX3M`, `^VIX6M`, `^VVIX`, `^VXN`, `^SKEW`, `^GVZ`, `^OVX`
 
-Treasury yields such as `^TNX` and indices outside the US do not work. An index cannot be charted, added to a watchlist or traded.
+Treasury yields such as `^TNX` and indices outside the US do not work. [Ten of them](/markets/symbol-search#indices) can also be charted and added to a watchlist (builds after 0.6.0-rc.43); the others are for scripts only.
 
 - The Cboe indices are published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day their daily value arrives then, not at 16:00.
 - Below daily, only 09:30 to 16:00 New York is read, so the VIX's early hours and last quarter hour are left out.
