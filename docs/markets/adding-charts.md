@@ -5,7 +5,7 @@ A chart follows one market: a crypto pair, a US stock, a forex pair, a predictio
 ## How to add a chart
 
 1. Click **Add Chart** at the top right of a tab. On an empty tab (**Start a new chart**) you can also click the big search box.
-2. Pick a section: **Crypto**, **Stocks**, **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
+2. Pick a section: **Crypto**, **Stocks**, **Indices** (newer builds), **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
 3. Type in the search box, or click one of the suggestions shown while it is empty.
 4. Select a result, then click **Add**. Return selects the first result, and Return again adds it. Double-clicking a result adds it straight away.
 
