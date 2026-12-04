@@ -93,7 +93,8 @@ Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OE
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
-- the search preview shows **D** beside the price.
+- the search preview shows **D** beside the price;
+- the price alert sheet says **15 min delayed** where it says **Live** for other markets, and the alerts list shows **D**.
 
 ![The Russell 2000 on a chart and in the watchlist, marked as 15 minutes delayed](/images/markets/delayed-index.png)
 
