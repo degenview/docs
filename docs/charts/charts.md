@@ -81,7 +81,11 @@ New live bars move the view only if the newest bar is on screen. If you are look
 
 ## Crosshair
 
-The pointer draws a crosshair. In a tab with several charts it also shows as a vertical line at the same horizontal position on each. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
+The pointer draws a crosshair. In a tab with several charts the others show its vertical line too, as [Linked charts](./linked-charts.md#the-shared-crosshair) describes. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
+
+::: info Newer builds
+The vertical line jumps from candle to candle and stands in the middle of each, in the empty space past the newest candle too. The horizontal line follows the pointer freely.
+:::
 
 Hovering an indicator pane shows the vertical line and its time across the chart (builds after 0.6.0-rc.39).
 
