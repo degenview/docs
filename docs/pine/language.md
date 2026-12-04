@@ -18,7 +18,7 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 ## US indices
 
 ::: info Newer builds
-Reading US indices arrives after 0.6.0-rc.42.
+Reading US indices arrives after 0.6.0-rc.43.
 :::
 
 A script can read a US index from Yahoo Finance as `YAHOO:` and Yahoo's symbol, for example the VIX:
@@ -29,21 +29,11 @@ indicator("VIX")
 plot(request.security("YAHOO:^VIX", "D", close))
 ```
 
-These indices work:
+These are the [same eleven indices you can chart](/markets/symbol-search#indices): `^GSPC`, `^NDX`, `^IXIC`, `^DJI`, `^RUT`, `^NYA`, `^SOX`, `^OEX`, `^MID`, `^SP600` and `^VIX`. Other indices, Treasury yields such as `^TNX` and indices outside the US do not work.
 
-- S&P: `^GSPC`, `^SPX`, `^OEX`, `^MID`
-- Nasdaq: `^IXIC`, `^NDX`, `^SOX`
-- Dow Jones: `^DJI`, `^DJT`, `^DJU`
-- Russell: `^RUT`, `^RUI`, `^RUA`
-- NYSE and others: `^NYA`, `^XAX`, `^DWCF`
-- Cboe: `^VIX`, `^VIX1D`, `^VIX9D`, `^VIX3M`, `^VIX6M`, `^VVIX`, `^VXN`, `^SKEW`, `^GVZ`, `^OVX`
-
-Treasury yields such as `^TNX` and indices outside the US do not work. [Eleven of them](/markets/symbol-search#indices) can also be charted and added to a watchlist (builds after 0.6.0-rc.43); the others are for scripts only.
-
-- The Cboe indices are published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day their daily value arrives then, not at 16:00.
-- Below daily, only 09:30 to 16:00 New York is read for these indices, except the VIX: it is read over [its whole day](/markets/symbol-search#vix-hours). On a VIX chart, `syminfo.timezone` is `America/Chicago` and `session.ismarket` covers those hours.
-- Some Cboe indices have a daily value only.
-- Do not use `volume` of an index. The VIX reports zero, and several indices repeat another's figure: `^RUT` shows the S&P 500's, `^NDX` the Nasdaq Composite's.
+- The VIX is published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day its daily value arrives then, not at 16:00.
+- Below daily, 09:30 to 16:00 New York is read, except for the VIX: it is read over [its whole day](/markets/symbol-search#vix-hours). On a VIX chart, `syminfo.timezone` is `America/Chicago` and `session.ismarket` covers those hours.
+- `volume` is zero where an index has none. The [table of indices](/markets/symbol-search#indices) says which have it, and whether only below daily.
 
 ## Limits
 
