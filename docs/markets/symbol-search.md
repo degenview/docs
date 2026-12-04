@@ -26,16 +26,79 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42, Bitget after 0.6.0-rc.43.)
 
-- **All, Stocks, Crypto, Forex, Watchlists**: the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and, in newer builds, [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs only. See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and in newer builds [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
+
+## Indices
+
+::: info Newer builds
+Index charts and the **Indices** tab arrive after 0.6.0-rc.43.
+:::
+
+The **Indices** tab lists these US indices from Yahoo Finance before you type anything. No key is needed.
+
+| Symbol | Index | Volume |
+| --- | --- | --- |
+| `^GSPC` | S&P 500 | yes |
+| `^NDX` | Nasdaq 100 | below daily only |
+| `^IXIC` | Nasdaq Composite | yes |
+| `^DJI` | Dow Jones Industrial Average | yes |
+| `^RUT` | Russell 2000 | no |
+| `^NYA` | NYSE Composite | no |
+| `^SOX` | PHLX Semiconductor | no |
+| `^OEX` | S&P 100 | no |
+| `^MID` | S&P MidCap 400 | no |
+| `^SP600` | S&P SmallCap 600 | below daily only |
+| `^VIX` | Cboe Volatility Index, [on its own hours](#vix-hours) | no |
+
+![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
+
+Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
+
+An index is a number, not something you own:
+
+- Its price has no currency sign, and a [price alert](/alerts/price-alerts) on it is set in **Points**.
+- It cannot be added to a [portfolio](/portfolio/transactions).
+- It has no company events, financials or pre and post market price.
+- Where there is no volume, **Volume Bars** and **Volume candles** are unavailable.
+- Candles cover 09:30 to 16:00 New York, except for the VIX. Other Cboe indices such as `^VIX9D` and `^VXN`, Treasury yields and indices outside the US cannot be charted.
+
+A watchlist imports one as `YAHOO:^GSPC`.
+
+### VIX hours
+
+The VIX is calculated for longer than stocks trade, so its chart is cut differently:
+
+- Candles run from 03:15 to 16:15 New York, and to 13:15 on a half day.
+- Intraday candles are counted from 03:15, and again from 09:30. On a 1-hour chart the 09:15 candle therefore ends at 09:30.
+- There are no candles on exchange holidays.
+- The watchlist and search show the market as open during those hours.
+- **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
+
+## Delayed prices
+
+::: info Newer builds
+Delay marks arrive after 0.6.0-rc.43.
+:::
+
+Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX`. DegenView marks them:
+
+- the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
+- [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
+- the search preview shows **D** beside the price;
+- the price alert sheet says **15 min delayed** where it says **Live** for other markets, and the alerts list shows **D**.
+
+![The Russell 2000 on a chart and in the watchlist, marked as 15 minutes delayed](/images/markets/delayed-index.png)
+
+A chart hides its marks during [replay](/trading/replay). [Price alerts](/alerts/price-alerts) and [script alerts](/alerts/script-alerts) on these indices fire when the late price arrives, so about 15 minutes after the market traded it. A [paper account](/trading/paper-trading) fills an order at the late price. Other markets carry no mark. That includes [Alpaca](/markets/us-stocks), whose label already names its feed.
 
 ## The detail panel
 

@@ -15,6 +15,26 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 - `alert()` and `alertcondition()`. See [Script alerts](/alerts/script-alerts).
 - `log.info()`, `log.warning()` and `log.error()`.
 
+## US indices
+
+::: info Newer builds
+Reading US indices arrives after 0.6.0-rc.43.
+:::
+
+A script can read a US index from Yahoo Finance as `YAHOO:` and Yahoo's symbol, for example the VIX:
+
+```pine
+//@version=6
+indicator("VIX")
+plot(request.security("YAHOO:^VIX", "D", close))
+```
+
+These are the [same eleven indices you can chart](/markets/symbol-search#indices): `^GSPC`, `^NDX`, `^IXIC`, `^DJI`, `^RUT`, `^NYA`, `^SOX`, `^OEX`, `^MID`, `^SP600` and `^VIX`. Other indices, Treasury yields such as `^TNX` and indices outside the US do not work.
+
+- The VIX is published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day its daily value arrives then, not at 16:00.
+- Below daily, 09:30 to 16:00 New York is read, except for the VIX: it is read over [its whole day](/markets/symbol-search#vix-hours). On a VIX chart, `syminfo.timezone` is `America/Chicago` and `session.ismarket` covers those hours.
+- `volume` is zero where an index has none. The [table of indices](/markets/symbol-search#indices) says which have it, and whether only below daily.
+
 ## Limits
 
 | Limit | Value |

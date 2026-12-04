@@ -5,7 +5,7 @@ A chart follows one market: a crypto pair, a US stock, a forex pair, a predictio
 ## How to add a chart
 
 1. Click **Add Chart** at the top right of a tab. On an empty tab (**Start a new chart**) you can also click the big search box.
-2. Pick a section: **Crypto**, **Stocks**, **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
+2. Pick a section: **Crypto**, **Stocks**, **Indices** (newer builds), **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
 3. Type in the search box, or click one of the suggestions shown while it is empty.
 4. Select a result, then click **Add**. Return selects the first result, and Return again adds it. Double-clicking a result adds it straight away.
 
@@ -23,6 +23,7 @@ Markets you picked before show up under **Recent**. Use **Clear**, or right-clic
 | --- | --- |
 | **Crypto** | Pairs and on-chain tokens. No key needed. |
 | **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys: see [Data sources](/markets/data-sources). |
+| **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. Newer builds. |
 | **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). |
 | **Predictions** | Polymarket and Kalshi. Use the provider dropdown to switch. |
 | **CoinMarketCap** | Four market-wide charts: Altcoin Season and Fear & Greed, each as a history chart or a current gauge. |
