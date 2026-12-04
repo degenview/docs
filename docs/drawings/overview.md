@@ -126,6 +126,7 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 - A group has one mode. Changing one drawing of a group changes them all.
 - Changes to a synced drawing are saved at once, even in a layout with Autosave off.
 - Removing a synced drawing removes it from every chart. **Remove all drawings** says how many that is.
+- AI clients connected over [MCP](/mcp/setup) see each drawing's mode. Drawings they add take your mode for new drawings, and the [approval](/mcp/permissions#approvals) to delete says when synced drawings are among them.
 
 ::: info Newer builds
 Sync modes are newer than the last release. Older versions of DegenView do not show synced drawings.
