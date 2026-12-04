@@ -69,7 +69,7 @@ Hover a row for its buttons:
 
 Click a row to select the indicator and double-click it to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
 
-The small arrow under the rows folds the whole legend away, on every pane. Folded, it shows how many indicators there are.
+The small arrow under the price chart's rows folds the whole legend away, on every pane. Folded, it shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow, and the panes' rows stay visible.
 
 Right-click a row to choose what is written: **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. The same switches are on the **Status line** tab of the chart settings.
 
