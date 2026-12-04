@@ -38,10 +38,10 @@ These indices work:
 - NYSE and others: `^NYA`, `^XAX`, `^DWCF`
 - Cboe: `^VIX`, `^VIX1D`, `^VIX9D`, `^VIX3M`, `^VIX6M`, `^VVIX`, `^VXN`, `^SKEW`, `^GVZ`, `^OVX`
 
-Treasury yields such as `^TNX` and indices outside the US do not work. [Ten of them](/markets/symbol-search#indices) can also be charted and added to a watchlist (builds after 0.6.0-rc.43); the others are for scripts only.
+Treasury yields such as `^TNX` and indices outside the US do not work. [Eleven of them](/markets/symbol-search#indices) can also be charted and added to a watchlist (builds after 0.6.0-rc.43); the others are for scripts only.
 
 - The Cboe indices are published until 16:15 New York (13:15 on a half day), so on a chart shorter than a day their daily value arrives then, not at 16:00.
-- Below daily, only 09:30 to 16:00 New York is read, so the VIX's early hours and last quarter hour are left out.
+- Below daily, only 09:30 to 16:00 New York is read for these indices, except the VIX: it is read over [its whole day](/markets/symbol-search#vix-hours). On a VIX chart, `syminfo.timezone` is `America/Chicago` and `session.ismarket` covers those hours.
 - Some Cboe indices have a daily value only.
 - Do not use `volume` of an index. The VIX reports zero, and several indices repeat another's figure: `^RUT` shows the S&P 500's, `^NDX` the Nasdaq Composite's.
 

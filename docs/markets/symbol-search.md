@@ -57,6 +57,7 @@ The **Indices** tab lists these US indices from Yahoo Finance before you type an
 | `^OEX` | S&P 100 | no |
 | `^MID` | S&P MidCap 400 | no |
 | `^SP600` | S&P SmallCap 600 | below daily only |
+| `^VIX` | Cboe Volatility Index, [on its own hours](#vix-hours) | no |
 
 ![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
 
@@ -68,9 +69,19 @@ An index is a number, not something you own:
 - It cannot be added to a [portfolio](/portfolio/transactions).
 - It has no company events, financials or pre and post market price.
 - Where there is no volume, **Volume Bars** and **Volume candles** are unavailable.
-- Candles cover 09:30 to 16:00 New York. `^VIX`, Treasury yields and indices outside the US cannot be charted.
+- Candles cover 09:30 to 16:00 New York, except for the VIX. Other Cboe indices such as `^VIX9D` and `^VXN`, Treasury yields and indices outside the US cannot be charted.
 
 A watchlist imports one as `YAHOO:^GSPC`.
+
+### VIX hours
+
+The VIX is calculated for longer than stocks trade, so its chart is cut differently:
+
+- Candles run from 03:15 to 16:15 New York, and to 13:15 on a half day.
+- Intraday candles are counted from 03:15, and again from 09:30. On a 1-hour chart the 09:15 candle therefore ends at 09:30.
+- There are no candles on exchange holidays.
+- The watchlist and search show the market as open during those hours.
+- **Session statistics** on intraday candles still look at 09:30 to 16:00 only.
 
 ## The detail panel
 
