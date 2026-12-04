@@ -4,9 +4,9 @@ Download DegenView from the [download page](https://degenview.app/download/) or 
 
 ## macOS
 
-Works on Apple Silicon and Intel Macs with macOS 14 or newer.
+Works on Apple Silicon Macs with macOS 14 or newer. Releases after 0.6.0-rc.42 have no build for Intel Macs.
 
-1. Download the `.dmg` for your chip (`arm64` for Apple Silicon, `x64` for Intel). A `.zip` is also available.
+1. Download the `arm64` `.dmg`. A `.zip` is also available.
 2. Open the disk image and drag **DegenView** to **Applications**.
 3. Open it from **Applications**.
 
