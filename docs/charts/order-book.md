@@ -1,9 +1,5 @@
 # Order book
 
-::: info Newer builds
-The order book arrives after 0.6.0-rc.32.
-:::
-
 The order book shows the resting orders of the focused chart's market, price by price, and the trades that hit them as they happen. It is the **Book** mode of the market flow panel, next to [Liquidations and Taker flow](/charts/liquidations-taker-flow). It is read-only: nothing in it places an order.
 
 It reads the exchange's public socket. It needs no key and no account, and nothing is saved.
@@ -12,9 +8,9 @@ It reads the exchange's public socket. It needs no key and no account, and nothi
 
 Click the flame in the toolbar (**Show Market Flow**), then **Book** at the top of the panel. Close it with the cross in the panel's header, or the flame again.
 
-The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance**, **Bybit** and **Bitvavo** (builds after 0.6.0-rc.40) have a book; on any other chart the panel says **No order book**.
+The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance**, **Bybit** and **Bitvavo** have a book; on any other chart the panel says **No order book**.
 
-A spot chart shows the spot book. A [perpetual](/markets/data-sources#perpetual-futures) chart, such as `BTCUSDT.P`, shows the futures book (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42). The line at the bottom of the panel names which, for example **Binance spot** or **Bybit perp**.
+A spot chart shows the spot book. A [perpetual](/markets/data-sources#perpetual-futures) chart, such as `BTCUSDT.P`, shows the futures book. The line at the bottom of the panel names which, for example **Binance spot** or **Bybit perp**.
 
 The panel only listens while it is drawn. Switch the chart to another market and the book starts over for the new one. Close the panel, or leave the tab, and the socket closes within a few seconds.
 
@@ -32,7 +28,7 @@ Each row is a price. Asks (offers to sell) are above the spread, highest at the 
 | **Ask** | The size waiting to sell at the price, with a red bar. |
 | **Traded** | What traded at the price since you opened the panel: green for buyers, red for sellers. |
 
-Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Large sizes are shortened to K, M and B. Hover a row to see what its sizes are worth, in the currency the market is priced in: euros on a Bitvavo `BTC-EUR` chart (builds after 0.6.0-rc.40; earlier ones always write dollars). The bars are scaled to the largest size among the rows on screen.
+Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Large sizes are shortened to K, M and B. Hover a row to see what its sizes are worth, in the currency the market is priced in: euros on a Bitvavo `BTC-EUR` chart. The bars are scaled to the largest size among the rows on screen.
 
 The **Spread** row between the asks and the bids gives the gap between the best ask and the best bid.
 

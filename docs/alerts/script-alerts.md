@@ -26,7 +26,7 @@ The sheet says where the alert will run, for example "Fires on live bars of BTCU
 - The chart must still show the same symbol and timeframe, and its live data must be flowing.
 - The script must be unchanged since you created the alert.
 
-On a market published late ([delayed prices](/markets/symbol-search#delayed-prices), newer builds), a bar closes that much later. `timenow` is still the real time.
+On a market published late ([delayed prices](/markets/symbol-search#delayed-prices)), a bar closes that much later. `timenow` is still the real time.
 
 Script alerts are evaluated only by the app while it is open. The background agent never runs them, so quitting DegenView stops them. Price alerts are different: see [Delivery and webhooks](/alerts/delivery).
 

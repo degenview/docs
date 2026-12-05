@@ -42,7 +42,7 @@ Content lives in `docs/`, one folder per area. The sidebar is in `docs/.vitepres
 
 ## Writing
 
-The docs are for end users: say what a feature is in a sentence or two, then how to use it. Use the exact labels from the app in **bold**, keep pages short, and say plainly where macOS, Windows and Linux differ. Mark features that are newer than the last release with `::: info Newer builds`.
+The docs are for end users: say what a feature is in a sentence or two, then how to use it. Use the exact labels from the app in **bold**, keep pages short, and say plainly where macOS, Windows and Linux differ. Docs describe the latest version only: no version numbers or "newer builds" notes (see [AGENTS.md](AGENTS.md)).
 
 ## Screenshots
 

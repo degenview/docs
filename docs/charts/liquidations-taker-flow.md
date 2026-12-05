@@ -1,9 +1,5 @@
 # Liquidations and taker flow
 
-::: info Newer builds
-The market flow panel arrives after 0.6.0-rc.31.
-:::
-
 The market flow panel shows two things the candles do not: who is being forced out of their positions, and who is pushing the price. It docks at the right of a chart tab and has three modes, switched at the top of the panel:
 
 - **Liquidations** shows how much was force-liquidated across the market, and a tape of the latest ones.
@@ -52,7 +48,7 @@ Taker flow follows the focused chart. Open it with BTCUSDT focused and it shows 
 
 ![The Taker flow mode for BTC a few minutes after opening: net flow for three spans, a bar per minute with the minutes before the panel opened left empty, and each venue's flow](/images/charts/taker-flow-panel.png)
 
-For the asset, DegenView follows four markets quoted in USDT, and in builds after 0.6.0-rc.40 also its euro market on Bitvavo:
+For the asset, DegenView follows four markets quoted in USDT, and also its euro market on Bitvavo:
 
 | Venue | Market |
 | --- | --- |
@@ -70,7 +66,7 @@ The panel shows, from the top:
 - **Net flow a minute, last 30 minutes**: a bar for each minute, the newest at the right, up when takers bought more than they sold and down when they sold more. Hover a bar for that minute's net, bought and sold.
 - A table with each **venue**'s net over **1m**, **5m** and **1h**. Hover a row for what that venue's takers bought and sold in the hour.
 
-Until the first trade arrives the panel says **Waiting for {asset} trades**. A market a venue does not list stays empty there, and the venue shows a dash; where the venue says it does not list it (Bybit and Bitvavo do, in builds after 0.6.0-rc.40), the totals are not marked partial for it. Many perpetuals use another name, for example `1000PEPEUSDT` for PEPE, so their flow may only come from the venues that list `PEPEUSDT`. Bybit is not served in some countries: if it cannot be reached its two rows stay empty and the totals are marked partial, as below.
+Until the first trade arrives the panel says **Waiting for {asset} trades**. A market a venue does not list stays empty there, and the venue shows a dash; where the venue says it does not list it (Bybit and Bitvavo do), the totals are not marked partial for it. Many perpetuals use another name, for example `1000PEPEUSDT` for PEPE, so their flow may only come from the venues that list `PEPEUSDT`. Bybit is not served in some countries: if it cannot be reached its two rows stay empty and the totals are marked partial, as below.
 
 Taker flow follows one asset at a time, because the exchanges have no feed of every market's trades. Two windows showing two different assets each keep their own record.
 

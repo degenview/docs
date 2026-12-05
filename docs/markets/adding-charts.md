@@ -5,7 +5,7 @@ A chart follows one market: a crypto pair, a US stock, a forex pair, a predictio
 ## How to add a chart
 
 1. Click **Add Chart** at the top right of a tab. On an empty tab (**Start a new chart**) you can also click the big search box.
-2. Pick a section: **Crypto**, **Stocks**, **Indices** (newer builds), **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
+2. Pick a section: **Crypto**, **Stocks**, **Indices**, **Forex**, **Predictions**, **CoinMarketCap** or **Portfolio**.
 3. Type in the search box, or click one of the suggestions shown while it is empty.
 4. Select a result, then click **Add**. Return selects the first result, and Return again adds it. Double-clicking a result adds it straight away.
 
@@ -23,7 +23,7 @@ Markets you picked before show up under **Recent**. Use **Clear**, or right-clic
 | --- | --- |
 | **Crypto** | Pairs and on-chain tokens. No key needed. |
 | **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys: see [Data sources](/markets/data-sources). |
-| **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. Newer builds. |
+| **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. |
 | **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). |
 | **Predictions** | Polymarket and Kalshi. Use the provider dropdown to switch. |
 | **CoinMarketCap** | Four market-wide charts: Altcoin Season and Fear & Greed, each as a history chart or a current gauge. |
@@ -49,10 +49,6 @@ Not every data source can draw every length. The picker warns when the charts on
 ![The timeframe picker with 1h and 4h starred and shown in the toolbar](/images/markets/timeframe-picker.png)
 
 ### Favorite timeframes
-
-::: info Newer builds
-Favorite timeframes arrive after 0.6.0-rc.39.
-:::
 
 Click the star on a timeframe to get a button for it next to the timeframe button. Click the star again to remove it. In a narrow window, favorite buttons are the first to be left out.
 

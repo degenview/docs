@@ -1,9 +1,5 @@
 # Changing a chart's symbol
 
-::: info Newer builds
-The symbol button and the symbol picker arrive after 0.6.0-rc.17.
-:::
-
 The symbol button at the top left of the toolbar shows the market of the chart you are working on, named the way its exchange names it: `BTCUSDT` on Binance, `BTC-USD` on Coinbase, `AAPL` for a stock. Click it to swap that chart to another market without adding a new one.
 
 ![The toolbar with the symbol button at its left end](/images/markets/toolbar-symbol.png)
@@ -24,24 +20,20 @@ Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mea
 
 Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) comes first, from every exchange that lists it, so you can pick Binance's `BTCUSDT` or Coinbase's `BTC-USD` at a glance. Markets that merely include the asset in another currency, such as `BTCTRY`, follow below them, and unrelated names come last.
 
-A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**. (Binance in builds after 0.6.0-rc.37, Bybit after 0.6.0-rc.42, Bitget after 0.6.0-rc.43.)
+A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and, in newer builds, [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and in newer builds [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
 ## Indices
-
-::: info Newer builds
-Index charts and the **Indices** tab arrive after 0.6.0-rc.43.
-:::
 
 The **Indices** tab lists these US indices from Yahoo Finance before you type anything. No key is needed.
 
@@ -85,10 +77,6 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 
 ## Delayed prices
 
-::: info Newer builds
-Delay marks arrive after 0.6.0-rc.43.
-:::
-
 Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX`. DegenView marks them:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
@@ -102,7 +90,7 @@ A chart hides its marks during [replay](/trading/replay). [Price alerts](/alerts
 
 ## The detail panel
 
-The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it. Hyperliquid spot pairs and the markets other teams list there (builds after 0.6.0-rc.43) show no such list and appear in none, because anyone can list them under any name.
+The panel on the right (it hides in a narrow window) shows the highlighted market's last price and change, whether it is trading, and where it is listed. **Also trades as** lists the same asset's dollar markets on other exchanges. Click one to switch the chart straight to it. Hyperliquid spot pairs and the markets other teams list there show no such list and appear in none, because anyone can list them under any name.
 
 ![Stock results with the market state and price on the right](/images/markets/symbol-picker-stocks.png)
 
@@ -120,9 +108,5 @@ The **Watchlists** tab shows your own lists:
 | ⌥Return (Alt+Enter) | Draw the highlighted market over the chart as a [comparison](/charts/compare) and close |
 | Tab | Switch between the tabs |
 | Esc, or a click outside the sheet | Close |
-
-::: info Names changed
-Charts and search results used to show pairs with a slash (`BTC/USDT`). They now show the exchange's own name (`BTCUSDT`). Saved charts and alerts keep working; a watchlist row keeps the name it was saved with until you re-add it.
-:::
 
 To add prediction markets, CoinMarketCap charts or portfolio cards, use [Add Chart](/markets/adding-charts).

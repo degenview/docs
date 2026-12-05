@@ -38,6 +38,8 @@ Adding, changing or removing a drawing that is not synced also shows **(unsaved)
 
 A new tab shows **Start a new chart**: a search box and sections for **Suggestions**, **Favorites**, **Recent** and **Saved Layouts**. Click a card to add that market, or a saved layout to open it. **Favorites** and **Recent** show at most eight cards each.
 
+The line across the top of the page moves. Click the pause button in the page's top right corner to stop it, and the play button to start it again. The app remembers your choice on this computer. Pausing uses much less CPU on a computer without graphics acceleration, such as many virtual machines.
+
 ## Arrange charts in columns
 
 Charts sit in columns, two by default. Each new chart goes to the shorter column.
