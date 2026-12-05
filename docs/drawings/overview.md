@@ -34,6 +34,23 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 **Zoom in** and **Zoom out** are in builds after v0.6.0-rc.14. **Zoom out** appears under **Zoom in** once there is a zoom to go back from.
 :::
 
+## Measuring with Shift
+
+::: info Newer builds
+Measuring with Shift is newer than the last release, so it may be missing from your build.
+:::
+
+You can measure without picking the **Ruler**. With the pointer on **Cross**, **Dot** or **Arrow**, do either of these on an empty part of the chart:
+
+- Hold Shift and drag from the first point to the second, then let go.
+- Shift-click the first point, move the pointer, and click the second. You can let go of Shift after the first click.
+
+You see the same box as with the **Ruler**: percent and price change, bars and time. The points follow the **Magnet**. The measurement is temporary: it is not saved, not an undo step and not listed in the Object tree, though a picture of the chart shows it.
+
+To remove it, click the chart, drag the chart, press Esc or right-click. Shift-click an empty spot to start the next one. It also goes when you pick another tool, change the market or timeframe, or click another chart.
+
+Over a drawing, Shift works as before: a click selects several drawings.
+
 ## Favorite tools
 
 Star the tools you use most and keep them one click away. Every row in the six menus has a star at its right end. Click it to add the tool to your favorites, and click it again to remove it. The menu stays open, and the star does not pick the tool.

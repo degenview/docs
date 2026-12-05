@@ -46,12 +46,13 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Copy chart picture link | ⌥S | Alt+S |
 | Reset chart view (newer builds) | ⌥R | Alt+R |
 
-Charts have no keyboard shortcuts for panning or zooming (only the reset above), but the pointer has one modifier:
+Charts have no keyboard shortcuts for panning or zooming (only the reset above), but the pointer has modifiers:
 
 | Action | macOS | Windows and Linux |
 |---|---|---|
 | Zoom around the pointer | ⌘ + scroll, or pinch on a trackpad | Ctrl + scroll, or pinch on a trackpad |
 | Zoom toward the newest bars | Scroll | Scroll |
+| [Measure](/drawings/overview#measuring-with-shift) (newer builds) | Shift + drag, or Shift + click | Shift + drag, or Shift + click |
 
 See [Charts and navigation](/charts/charts).
 
