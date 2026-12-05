@@ -73,6 +73,10 @@ How you place a drawing depends on how many points it needs.
 
 Hold Shift to keep a Rectangle or Ellipse square, and to keep Fib circles round.
 
+::: info Newer builds
+A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve. Strokes you drew before keep their shape.
+:::
+
 Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): **⌥T** trend line, **⌥H** horizontal line, **⌥J** horizontal ray, **⌥V** vertical line, **⌥C** crossline, **⌥F** Fib retracement. The shortcut shows in the menu row. ⌃⌥H (Ctrl+Alt+H on Windows and Linux) hides or shows all drawings. See [Keyboard shortcuts](/reference/shortcuts).
 
 ## Select and edit
