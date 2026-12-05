@@ -27,7 +27,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote's `USDT` markets. CoinGecko, Tiingo and the rest of biquote have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -75,6 +75,7 @@ What to know:
 - History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
 - Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
 - Charts refresh on a timer; there is no live stream.
+- Volume on its `USDT` markets is the amount traded, in USDT. On every other market it counts how often the price changed, not how much was traded.
 - Its charts have no countdown to the bar's close, since biquote publishes no market hours.
 - A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old.
 - A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
