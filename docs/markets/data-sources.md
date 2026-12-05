@@ -72,6 +72,7 @@ biquote is in builds newer than the last release.
 What to know:
 
 - Its prices are indicative: collected from third parties, not an exchange's, and they can differ from other sources.
+- Its candles do not all line up with TradingView's: a currency, metal or index day ends at midnight UTC, not 5 pm New York, 4h candles start on UTC hours, share candles include early trading, and some days are missing from share history.
 - History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
 - Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
 - Charts refresh on a timer; there is no live stream.
