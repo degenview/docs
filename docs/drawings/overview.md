@@ -31,9 +31,20 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 | **Lock all drawings** | Locks every drawing on the chart. |
 | **Hide all drawings** | Hides every drawing. This is not saved, so drawings reappear after a restart. |
 
-::: info Newer builds
-**Zoom in** and **Zoom out** are in builds after v0.6.0-rc.14. **Zoom out** appears under **Zoom in** once there is a zoom to go back from.
-:::
+**Zoom out** appears under **Zoom in** once there is a zoom to go back from.
+
+## Measuring with Shift
+
+You can measure without picking the **Ruler**. With the pointer on **Cross**, **Dot** or **Arrow**, do either of these on an empty part of the chart:
+
+- Hold Shift and drag from the first point to the second, then let go.
+- Shift-click the first point, move the pointer, and click the second. You can let go of Shift after the first click.
+
+You see the same box as with the **Ruler**: percent and price change, bars and time. The points follow the **Magnet**. The measurement is temporary: it is not saved, not an undo step and not listed in the Object tree, though a picture of the chart shows it.
+
+To remove it, click the chart, drag the chart, press Esc or right-click. Shift-click an empty spot to start the next one. It also goes when you pick another tool, change the market or timeframe, or click another chart.
+
+Over a drawing, Shift works as before: a click selects several drawings.
 
 ## Favorite tools
 
@@ -53,10 +64,6 @@ The first star you add makes a small bar appear over the chart, with one button 
 
 Favorites are the same in every tab and window. They sync with [iCloud Sync](/settings/icloud-sync) as part of your preferences, but the bar's position and whether it is hidden stay on each Mac. The Crosshair, Ruler and Zoom in have no menu row, so they have no star.
 
-::: info Newer builds
-Favorite tools are newer than the last release candidate, so they may be missing from your build.
-:::
-
 ## How to draw
 
 1. Pick a tool from a menu. Hover a tile for about a quarter of a second to see its name.
@@ -73,6 +80,8 @@ How you place a drawing depends on how many points it needs.
 | Brush and Highlighter | Press, drag, release. |
 
 Hold Shift to keep a Rectangle or Ellipse square, and to keep Fib circles round.
+
+A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve.
 
 Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): **⌥T** trend line, **⌥H** horizontal line, **⌥J** horizontal ray, **⌥V** vertical line, **⌥C** crossline, **⌥F** Fib retracement. The shortcut shows in the menu row. ⌃⌥H (Ctrl+Alt+H on Windows and Linux) hides or shows all drawings. See [Keyboard shortcuts](/reference/shortcuts).
 
@@ -102,9 +111,6 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 - Pasting works as in TradingView, wherever the pointer is. On another chart of the same market the drawing keeps its times and prices. On the chart you copied from it lands a little higher. On another market it keeps its place on screen.
 - A copy stays locked, hidden and synced as the original is.
 
-::: info Newer builds
-Pasting this way is newer than the last release.
-:::
 - Delete or Backspace deletes the selection.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
 
@@ -120,7 +126,7 @@ Each drawing has one of three modes, as in TradingView:
 
 The market includes the exchange: BTCUSDT on Binance and on Bybit are two markets, and so are spot and perpetual.
 
-- New drawings are **Sync in layout** unless you change that with the globe in the tool strip.
+- New drawings are **Sync in layout** unless you change that with the globe in the tool strip. The choice, like the magnet, holds in every open tab and window.
 - To change one drawing, right-click it, on the chart or in the Object tree, and pick a mode. The Object tree marks synced drawings.
 - Switching a drawing to **No sync** leaves it on the chart where you did it.
 - A group has one mode. Changing one drawing of a group changes them all.
@@ -128,10 +134,6 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 - [Import from TradingView](/drawings/object-tree) keeps the mode each drawing had there. Globally synced drawings you imported before are not added a second time.
 - Removing a synced drawing removes it from every chart. **Remove all drawings** says how many that is.
 - AI clients connected over [MCP](/mcp/setup) see each drawing's mode. Drawings they add take your mode for new drawings, and the [approval](/mcp/permissions#approvals) to delete says when synced drawings are among them.
-
-::: info Newer builds
-Sync modes are newer than the last release. Older versions of DegenView do not show synced drawings.
-:::
 
 ### Object tree
 
@@ -142,4 +144,3 @@ Right-click an empty part of the chart and choose **Object tree**. It lists the 
 - Drawings live on the main price pane only, not in indicator panes.
 - Drawings follow the price, so they stay put on any [price scale](/charts/price-scale) mode.
 - Drawings are saved with the layout and sync with [iCloud Sync](/settings/icloud-sync).
-- A drawing made by a newer version of DegenView is kept but not drawn.

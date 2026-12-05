@@ -46,6 +46,6 @@ A fresh setup allows reading chart data only. To let an assistant do more, raise
 - Treat the token like a password. Anyone who has it can do what its permissions allow.
 - On Windows, and on Linux without a Secret Service, DegenView warns that saved credentials cannot be protected against edits to its database.
 
-::: info Newer builds
-The approval step, activity log and remote connections are newer than the last release candidate. Remote connections are unverified from other machines.
+::: info Remote connections are unverified
+They have not been tried from another machine.
 :::

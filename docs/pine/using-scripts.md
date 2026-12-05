@@ -18,7 +18,7 @@ If you edit and save a script later, charts already running it do not change, an
 
 ## The script on the chart
 
-Each script on a chart gets a row in the [legend](/charts/indicators#the-legend) (a chip in the header in the last release). Its menu, behind **More** on the row, has:
+Each script on a chart gets a row in the [legend](/charts/indicators#the-legend). Its menu, behind **More** on the row, has:
 
 | Item | What it does |
 | --- | --- |
@@ -39,10 +39,6 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 ![The Style page, with one plot's width, colour and visibility](/images/pine/popover-style.png)
 
 ## Set inputs by clicking the chart
-
-::: info Newer builds
-Setting inputs on the chart arrives after 0.6.0-rc.39.
-:::
 
 Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.
 

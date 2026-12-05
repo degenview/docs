@@ -2,10 +2,6 @@
 
 For US stocks and ETFs charted through Alpaca, DegenView can mark company events on the chart and show a company's financial statements.
 
-::: info Newer builds
-Event markers, the Financials window and the stock summary arrive after 0.6.0-rc.39.
-:::
-
 ## What you need
 
 - [Alpaca keys](/markets/data-sources#set-up-alpaca-for-stocks), for dividends, splits and prices.
@@ -46,4 +42,4 @@ With a US stock selected, the panel under the [watchlist](/markets/watchlists) s
 - Candles are adjusted for splits only, not for dividends.
 - On US half days, nothing after the 1 p.m. close is drawn or counted.
 - Before the market opens, the day change is measured from the last close.
-- Times before the first or after the last candle skip nights and weekends. A drawing placed out there by an older version may sit on another bar.
+- Times before the first or after the last candle skip nights and weekends.
