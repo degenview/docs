@@ -125,6 +125,7 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 - Switching a drawing to **No sync** leaves it on the chart where you did it.
 - A group has one mode. Changing one drawing of a group changes them all.
 - Changes to a synced drawing are saved at once, even in a layout with Autosave off.
+- [Import from TradingView](/drawings/object-tree) keeps the mode each drawing had there. Globally synced drawings you imported before are not added a second time.
 - Removing a synced drawing removes it from every chart. **Remove all drawings** says how many that is.
 - AI clients connected over [MCP](/mcp/setup) see each drawing's mode. Drawings they add take your mode for new drawings, and the [approval](/mcp/permissions#approvals) to delete says when synced drawings are among them.
 
