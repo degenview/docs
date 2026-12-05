@@ -2,10 +2,6 @@
 
 The **Object tree** lists everything on a chart: its symbol, compared markets, indicators, scripts and drawings, topmost first. Use it to name drawings, put them in groups and change many at once.
 
-::: info Newer builds
-Groups, selecting several drawings, names, the toolbar button and the shortcut are not in the last release.
-:::
-
 ![Drawings in nested groups in the Object tree](/images/charts/object-tree.png)
 
 ## Open it
@@ -75,5 +71,3 @@ Right-click it and choose **Rename**. Clearing the name goes back to its text or
 **Import from TradingView** (in the layout menu and on a new tab) brings over the groups in TradingView's Object tree, nested as they were, and the names you gave drawings. TradingView must have shown the layout on this computer recently.
 
 ## On other computers
-
-With [iCloud Sync](/settings/icloud-sync), a computer running an older version keeps named or grouped drawings but does not draw them until it is updated.

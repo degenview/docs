@@ -8,7 +8,7 @@ Open a new tab with `⌘T` (Ctrl+T on Windows and Linux), click the search box, 
 
 ![The empty tab page with a search box and suggestions](/images/getting-started/empty-tab.png)
 
-Add a few more charts. Each tab holds a grid of charts, on one timeframe unless you [unlink them](/charts/linked-charts#different-timeframes) (newer builds). See [Adding charts](/markets/adding-charts).
+Add a few more charts. Each tab holds a grid of charts, on one timeframe unless you [unlink them](/charts/linked-charts#different-timeframes). See [Adding charts](/markets/adding-charts).
 
 ## 2. Pick a timeframe and chart type
 

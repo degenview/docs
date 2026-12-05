@@ -30,15 +30,9 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 | **Lock all drawings** | Locks every drawing on the chart. |
 | **Hide all drawings** | Hides every drawing. This is not saved, so drawings reappear after a restart. |
 
-::: info Newer builds
-**Zoom in** and **Zoom out** are in builds after v0.6.0-rc.14. **Zoom out** appears under **Zoom in** once there is a zoom to go back from.
-:::
+**Zoom out** appears under **Zoom in** once there is a zoom to go back from.
 
 ## Measuring with Shift
-
-::: info Newer builds
-Measuring with Shift is newer than the last release, so it may be missing from your build.
-:::
 
 You can measure without picking the **Ruler**. With the pointer on **Cross**, **Dot** or **Arrow**, do either of these on an empty part of the chart:
 
@@ -69,10 +63,6 @@ The first star you add makes a small bar appear over the chart, with one button 
 
 Favorites are the same in every tab and window. They sync with [iCloud Sync](/settings/icloud-sync) as part of your preferences, but the bar's position and whether it is hidden stay on each Mac. The Crosshair, Ruler and Zoom in have no menu row, so they have no star.
 
-::: info Newer builds
-Favorite tools are newer than the last release candidate, so they may be missing from your build.
-:::
-
 ## How to draw
 
 1. Pick a tool from a menu. Hover a tile for about a quarter of a second to see its name.
@@ -90,9 +80,7 @@ How you place a drawing depends on how many points it needs.
 
 Hold Shift to keep a Rectangle or Ellipse square, and to keep Fib circles round.
 
-::: info Newer builds
-A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve. Strokes you drew before keep their shape.
-:::
+A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve.
 
 Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): **⌥T** trend line, **⌥H** horizontal line, **⌥J** horizontal ray, **⌥V** vertical line, **⌥C** crossline, **⌥F** Fib retracement. The shortcut shows in the menu row. ⌃⌥H (Ctrl+Alt+H on Windows and Linux) hides or shows all drawings. See [Keyboard shortcuts](/reference/shortcuts).
 
@@ -131,4 +119,3 @@ Right-click an empty part of the chart and choose **Object tree**. It lists the 
 - Drawings live on the main price pane only, not in indicator panes.
 - Drawings follow the price, so they stay put on any [price scale](/charts/price-scale) mode.
 - Drawings are saved with the layout and sync with [iCloud Sync](/settings/icloud-sync).
-- A drawing made by a newer version of DegenView is kept but not drawn.
