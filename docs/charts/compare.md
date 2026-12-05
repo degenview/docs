@@ -1,9 +1,5 @@
 # Comparing markets
 
-::: info Newer builds
-Comparing markets arrives after 0.6.0-rc.18.
-:::
-
 Compare draws other markets on top of a chart, on the same time axis, so you can see how they move against each other without opening a second chart. Add as many as you like: BTCUSDT with ETHUSDT, SOLUSDT, BNBUSDT and anything else you want to hold it against.
 
 ![BTCUSDT candles with five compared markets drawn as coloured lines on the Percent axis](/images/charts/compare-chart.png)

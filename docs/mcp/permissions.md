@@ -2,8 +2,8 @@
 
 Every assistant you connect gets a list of things it may do. You set that list, you can make DegenView ask before risky actions, and you can see what each assistant has done.
 
-::: info Newer builds
-Approvals, the activity log, remote connections and the reset button are newer than the last release candidate. Remote connections are also unverified: they have not been tried from another computer or a real assistant.
+::: info Remote connections are unverified
+They have not been tried from another computer or a real assistant.
 :::
 
 ## How permissions work

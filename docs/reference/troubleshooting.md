@@ -20,7 +20,7 @@ US stocks and ETFs need free Alpaca API keys. Open **Settings ▸ Alpaca**, ente
 
 ## A forex chart is empty or stops short
 
-Tiingo needs a token in **Settings ▸ Tiingo**, and its free plan allows only so many requests. A chart with saved history still draws it when a download fails, without a warning. Wait for the limit to free up, or click **Test Connection** after fixing the token or the network. There are no charts shorter than 30m. See [Forex](/markets/forex#history-kept-on-your-computer). (Tiingo: builds after 0.6.0-rc.42.)
+Tiingo needs a token in **Settings ▸ Tiingo**, and its free plan allows only so many requests. A chart with saved history still draws it when a download fails, without a warning. Wait for the limit to free up, or click **Test Connection** after fixing the token or the network. There are no charts shorter than 30m. See [Forex](/markets/forex#history-kept-on-your-computer).
 
 ## My price alert did not fire
 
