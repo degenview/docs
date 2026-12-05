@@ -16,9 +16,9 @@ Pick whichever is nearest:
 If you edit and save a script later, charts already running it do not change, and nothing tells you they are out of date. Remove the script from the chart and add it again to pick up the new version.
 :::
 
-## The script chip
+## The script on the chart
 
-Each script on a chart gets a chip in the chart legend. Its menu has:
+Each script on a chart gets a row in the [legend](/charts/indicators#the-legend). Its menu, behind **More** on the row, has:
 
 | Item | What it does |
 | --- | --- |
@@ -40,10 +40,6 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 
 ## Set inputs by clicking the chart
 
-::: info Newer builds
-Setting inputs on the chart arrives after 0.6.0-rc.39.
-:::
-
 Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.
 
 ![A script asking for its anchor time on the chart](/images/pine/pick-inputs.png)
@@ -56,7 +52,7 @@ Undo also reverts changing a script's settings, hiding, reordering or removing i
 
 ## Pine logs
 
-If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its chip to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab in [Pine Studio](/pine/writing-scripts). It keeps the last 10,000 historical messages and 50,000 live ones.
+If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its menu to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab in [Pine Studio](/pine/writing-scripts). It keeps the last 10,000 historical messages and 50,000 live ones.
 
 ![The Logs view with search and level filters](/images/pine/logs.png)
 

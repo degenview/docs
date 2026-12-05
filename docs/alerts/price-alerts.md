@@ -24,9 +24,9 @@ The sheet opens with these choices:
 
 ![The price alert editor](/images/alerts/alert-editor.png)
 
-::: info Newer builds
 An alert is in the market's own currency unless you pick another: euros on `BTC-EUR`, yen on `USD_JPY`. Picking another currency converts the price with the current exchange rate before comparing it. Conversion is offered only for markets quoted in dollars (or a dollar stablecoin), EUR, GBP, JPY or CHF.
-:::
+
+An alert on a [US index](/markets/symbol-search#indices) is in **Points**, with no currency to choose.
 
 **Rises** and **Falls** work from the current price: "rises 10%" means 10% above the price when you open the sheet. They need a fresh price. If the same alert already exists, the sheet warns you before saving a second one.
 
@@ -37,6 +37,7 @@ An alert fires when the price **crosses** the level, from the far side to the ne
 - **Once** fires, then waits in the **Triggered** tab until you re-enable it.
 - **Every time** re-arms after the price crosses back, and fires on the next crossing.
 - Each new price update is checked once against each alert.
+- A market published late ([delayed prices](/markets/symbol-search#delayed-prices)) alerts late: the history, and `{{timenow}}` in a webhook, give when the alert fired, not when the price traded.
 
 An alert can only fire while DegenView is watching the market. A crossing that happens while the app is closed and no [background agent](/alerts/delivery) is running is not reported afterwards.
 

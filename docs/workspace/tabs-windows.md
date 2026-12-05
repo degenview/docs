@@ -25,10 +25,6 @@ Right-click a tab for its menu.
 
 The menu offers the close options, **Rename Tab…**, **Reset Tab Title**, **Tab Title** and the window items below. Rename and title options apply to chart tabs only.
 
-::: info Newer builds
-**Close Other Tabs**, **Close Tabs to the Right**, **Rename Tab…**, **Tab Title** and the live price and layout name in the strip are newer than the last release candidate.
-:::
-
 ## Rename a tab and change the title style
 
 Choose **Rename Tab…**, type a name (up to 60 characters) and press Return. Esc cancels, and an empty name restores the default. A custom name replaces the symbol and price.
