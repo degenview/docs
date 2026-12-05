@@ -30,7 +30,7 @@ A layout keeps the timeframe, and for each chart the market, appearance, indicat
 
 The toolbar shows **(unsaved)** after the name when you change the timeframe, the charts on the tab, a chart's appearance or scale mode, the columns, or linking. Panning, zooming, replay and watchlist edits do not set it. **(unsaved)** does not show while Autosave is on, and an Autosave layout still saves drawing changes. [Synced drawings](/drawings/overview#sync-drawings-between-charts) are saved at once, with Autosave on or off, so they do not set it either.
 
-Adding, changing or removing a drawing that is not synced also shows **(unsaved)**, and DegenView asks before opening another layout.
+Adding, changing or removing an indicator, a Pine script or a drawing that is not synced also shows **(unsaved)**, and DegenView asks before opening another layout. Resizing or folding an indicator pane does not.
 
 ## The empty tab page
 
