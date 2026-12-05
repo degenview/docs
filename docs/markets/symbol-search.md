@@ -22,7 +22,7 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets. **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, and the currencies and metals of [biquote](/markets/data-sources#biquote) (newer builds). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.

@@ -1,6 +1,6 @@
 # Forex, metals & index CFDs
 
-DegenView charts forex from two sources. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, which Oanda does not open in every country. They are separate markets: the same pair from each is two different charts.
+DegenView charts forex from two sources that need your own token or account. Newer builds also have [biquote](/markets/data-sources#biquote), which needs neither. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, which Oanda does not open in every country. They are separate markets: the same pair from each is two different charts.
 
 ## Set up Tiingo
 
