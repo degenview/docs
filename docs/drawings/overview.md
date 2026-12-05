@@ -111,9 +111,6 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 - Pasting works as in TradingView, wherever the pointer is. On another chart of the same market the drawing keeps its times and prices. On the chart you copied from it lands a little higher. On another market it keeps its place on screen.
 - A copy stays locked, hidden and synced as the original is.
 
-::: info Newer builds
-Pasting this way is newer than the last release.
-:::
 - Delete or Backspace deletes the selection.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
 
@@ -137,10 +134,6 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 - [Import from TradingView](/drawings/object-tree) keeps the mode each drawing had there. Globally synced drawings you imported before are not added a second time.
 - Removing a synced drawing removes it from every chart. **Remove all drawings** says how many that is.
 - AI clients connected over [MCP](/mcp/setup) see each drawing's mode. Drawings they add take your mode for new drawings, and the [approval](/mcp/permissions#approvals) to delete says when synced drawings are among them.
-
-::: info Newer builds
-Sync modes are newer than the last release. Older versions of DegenView do not show synced drawings.
-:::
 
 ### Object tree
 
