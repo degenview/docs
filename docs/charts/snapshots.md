@@ -47,7 +47,3 @@ Also in **Settings ▸ Snapshots**:
 
 - **Include orders, executions and positions in snapshots**: off by default.
 - **Resolution**: **Standard (1×)** or **High resolution (2×)**, which is the default.
-
-::: info Newer builds
-The **Configure Snapshots…** row is new. Older builds reach the same page through **Settings ▸ Snapshots**.
-:::

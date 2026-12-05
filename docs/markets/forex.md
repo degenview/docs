@@ -2,10 +2,6 @@
 
 DegenView charts forex from two sources. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, which Oanda does not open in every country. They are separate markets: the same pair from each is two different charts.
 
-::: info Newer builds
-Tiingo arrives after 0.6.0-rc.42. Everything about Tiingo on this page needs such a build. [Oanda](#oanda) is in earlier builds too.
-:::
-
 ## Set up Tiingo
 
 1. Create a free Tiingo account and copy your API token from [tiingo.com/account/api/token](https://www.tiingo.com/account/api/token). The **Get API Key** button in Settings opens that page.
@@ -63,7 +59,7 @@ Forex prices are written with the places the market is quoted in, on the price a
 | Yen and forint pairs, gold, platinum, palladium, oil | 3 |
 | Index CFDs | 1 |
 
-A fixed **Decimal places** setting on a chart still wins: see [Price scale](/charts/price-scale#price-formatting). The same applies to Oanda (in builds after 0.6.0-rc.42).
+A fixed **Decimal places** setting on a chart still wins: see [Price scale](/charts/price-scale#price-formatting). The same applies to Oanda.
 
 Tiingo's price is the middle between bid and ask. It comes from a different feed than TradingView or Oanda, so values differ slightly.
 

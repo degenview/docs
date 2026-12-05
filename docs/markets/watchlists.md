@@ -45,13 +45,9 @@ The **…** button in the header opens **Watchlist options**.
 
 The magnifier button filters the list by name (**Filter symbols**).
 
-In builds after 0.6.0-rc.39 the details panel shows the market's logo and the day's volume against its 30-day average. For a US stock it also shows [company figures](/markets/us-stocks#in-the-watchlist).
+The details panel shows the market's logo and the day's volume against its 30-day average. For a US stock it also shows [company figures](/markets/us-stocks#in-the-watchlist).
 
 ## Pre-market and post-market prices
-
-::: info Newer builds
-Pre-market and post-market prices arrive after 0.6.0-rc.40.
-:::
 
 While the US stock market's regular session is shut, a stock has two prices:
 
@@ -64,13 +60,13 @@ The extended price comes from the consolidated US feed and is 15 minutes late. I
 
 ## Import format
 
-Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` (builds after 0.6.0-rc.37) or `BYBIT:BTCUSDT.P` (after 0.6.0-rc.42). A Bitvavo market is written `BITVAVO:BTC-EUR` (builds after 0.6.0-rc.40). Forex is written `OANDA:EUR_USD`, or `TIINGO:EURUSD` (builds after 0.6.0-rc.42). A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, GATEIO, MEXC, BITVAVO, COINGECKO, DEXSCREENER, ALPACA, YAHOO, OANDA, TIINGO, POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
+Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` or `BYBIT:BTCUSDT.P`. Bitget is written `BITGET:BTCUSDT` or `BITGET:BTCUSDT.P`. A Bitvavo market is written `BITVAVO:BTC-EUR`. [Hyperliquid](/markets/data-sources#hyperliquid) is written `HYPERLIQUID:BTC`, `HYPERLIQUID:xyz:SP500` or `HYPERLIQUID:PURR/USDC`, with its capitals and small letters kept. Forex is written `OANDA:EUR_USD`, or `TIINGO:EURUSD`. A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, BITGET, GATEIO, MEXC, BITVAVO, HYPERLIQUID, COINGECKO, DEXSCREENER, ALPACA, YAHOO, OANDA, TIINGO, POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
 
 ## Prices
 
 Prices load only for rows you can see, so a closed sidebar or hidden tab does no work. A row that cannot refresh is marked stale instead of showing zero. Stock quotes come from Yahoo Finance, or from Alpaca with your keys, and forex quotes need your Tiingo token or Oanda account. CoinMarketCap rows have no quotes.
 
-A Tiingo row (builds after 0.6.0-rc.42) shows its change over 24 hours. For when it reads **Stale** or **Market closed**, see [Forex](/markets/forex#stale-and-market-closed).
+A Tiingo row shows its change over 24 hours. For when it reads **Stale** or **Market closed**, see [Forex](/markets/forex#stale-and-market-closed).
 
 ::: info Windows
 **Open File…** in the import sheet and **Export to File…** need a file dialog, which Windows builds do not have yet. You can still paste symbols into the import box, and **Copy as Text** works. See [Platforms](/reference/platforms).

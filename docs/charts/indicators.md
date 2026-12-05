@@ -8,10 +8,10 @@ Five are native to the chart:
 
 | Indicator | What it shows |
 | --- | --- |
-| **Volume** (chip **Vol**) | Turnover per candle, as bars along the bottom. Only for markets that report volume. |
-| **RSI** (chip **RSI 14**) | Momentum from 0 to 100 in its own pane, with guides at 30 and 70. |
+| **Volume** (**Vol** on the chart) | Turnover per candle, as bars along the bottom. Only for markets that report volume. |
+| **RSI** | Momentum from 0 to 100 in its own pane, with guides at 30 and 70. |
 | **EMA** | An exponential moving average of the closes, on the price scale. Periods 9, 20, 50, 100 or 200 (20 by default). |
-| **Bollinger Bands** (chip **BB**) | A 20-period average with bands two standard deviations either side. |
+| **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
 
 Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
@@ -51,17 +51,23 @@ The button is greyed out when no market chart is focused. On a line chart only V
 
 Your saved indicators and strategies are listed under **My scripts**. Everything added from the picker, native or script, is one step for undo.
 
-## Chips
+## The legend
 
-Each indicator on a chart is a chip in the header. Hover a chip to show its controls:
+Each indicator on a chart has a row: under the title for what draws on the price, and at the top of its own pane for the rest. A row shows the name, the settings it is computed with and its values in the colours it draws with. The values are those of the bar under the pointer, or of the last bar; **∅** means the indicator has none there.
 
-- The eye hides or shows the indicator and keeps its settings.
+Hover a row for its buttons:
+
+- The eye hides or shows the indicator and keeps its settings. A hidden indicator keeps its row, and a script keeps its pane.
 - **Settings** opens the options. Only EMA and Pine scripts have it; for EMA you pick the period.
-- The cross removes it.
+- **Source code** opens a script you saved yourself in [Pine Studio](/pine/writing-scripts). Bundled indicators have no such button.
+- **Remove** takes it off the chart.
+- **More** opens a menu: also **Visual order**, **EMA period**, **Reset points…**, **Pine logs** and **Object tree**, where they apply.
 
-In builds after 0.6.0-rc.39, click an indicator's name to select it and double-click it to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
+Click a row to select the indicator and double-click it to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
 
-When there are more than three chips, the rest fold into a **+N** pill that opens a list. On a narrow chart all chips fold into one count pill.
+The small arrow under the price chart's rows folds the whole legend away, on every pane. Folded, it shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow, and the panes' rows stay visible.
+
+Right-click a row to choose what is written: **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. The same switches are on the **Status line** tab of the chart settings. Inputs follow the names: while **Indicator titles** is off, **Indicator inputs** is greyed out.
 
 ## Panes
 
@@ -77,10 +83,6 @@ Hover a pane to show its buttons in its top right corner:
 In **Chart settings ▸ Canvas**, **Buttons ▸ Pane** chooses when the buttons show, and **Pane separators** styles the line above each pane.
 
 ### Resize a pane
-
-::: info Newer builds
-Resizing panes by dragging is newer than the last release.
-:::
 
 Drag the line above a pane up or down. Over the line the pointer becomes a resize arrow.
 

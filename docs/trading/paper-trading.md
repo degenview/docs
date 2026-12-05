@@ -20,11 +20,7 @@ The account menu also has **Export Trading Data…**, **Reset Account…** (a fr
 
 ![The Paper Trading panel](/images/trading/paper-panel.png)
 
-::: info Newer builds
 Paper trading converts no currencies. A market trades only in an account of the currency it is priced in: `BTC-EUR` needs a EUR account, `USD_JPY` a JPY account. USD, USDT and USDC accounts all trade markets priced in dollars or a dollar stablecoin. Markets priced in anything else, such as CHF, TRY or BTC, cannot be paper traded; the order ticket says why.
-
-Earlier builds booked every price as dollars. After updating, working orders in a market that does not match its account are canceled, and such positions are removed at no profit or loss. Both are listed in the **Journal**. Fills, closed trades and the balance stay as they were; **Reset Account…** starts over.
-:::
 
 ## Place an order
 
@@ -63,6 +59,6 @@ The header shows Equity, Balance, Realized P&L, Available, Margin used and Margi
 - Orders fill at the chart's own last price, not at a bid or ask. Real fills can differ.
 - Orders only fill while DegenView is open and a chart for that market is showing. They never fill while the app is quit or the Mac is asleep.
 - Old prices are ignored, and US stocks do not fill outside the regular session (9:30 to 16:00 Eastern, weekdays).
-- On [Tiingo](/markets/forex) pairs (builds after 0.6.0-rc.42), orders use the live price, not the chart's saved candles, and do not fill over the weekend.
+- On [Tiingo](/markets/forex) pairs, orders use the live price, not the chart's saved candles, and do not fill over the weekend.
 - You cannot start new orders during [replay](/trading/replay).
 - Export needs a file dialog, which Windows does not have yet.

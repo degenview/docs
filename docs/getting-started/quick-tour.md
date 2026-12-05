@@ -8,13 +8,13 @@ Open a new tab with `⌘T` (Ctrl+T on Windows and Linux), click the search box, 
 
 ![The empty tab page with a search box and suggestions](/images/getting-started/empty-tab.png)
 
-Add a few more charts. Each tab holds a grid of charts that share one timeframe. See [Adding charts](/markets/adding-charts).
+Add a few more charts. Each tab holds a grid of charts, on one timeframe unless you [unlink them](/charts/linked-charts#different-timeframes). See [Adding charts](/markets/adding-charts).
 
 ## 2. Pick a timeframe and chart type
 
 The symbol button at the far left of the toolbar names the focused chart's market; click it (or press ⌘K) to switch the chart to another one. See [Changing a chart's symbol](/markets/symbol-search).
 
-Use **1H, 1D, 1W, 1M, 3M, 1Y** next to it to change the candle size for every chart in the tab. Click a chart, then use the chart-type button next to the timeframes to switch between candles, bars, lines, Heikin Ashi, Renko and more. See [Chart types](/charts/chart-types).
+Use **1H, 1D, 1W, 1M, 3M, 1Y** next to it to change the candle size for every chart in the tab (or the selected one, with timeframes unlinked). Click a chart, then use the chart-type button next to the timeframes to switch between candles, bars, lines, Heikin Ashi, Renko and more. See [Chart types](/charts/chart-types).
 
 ## 3. Add indicators
 
