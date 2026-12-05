@@ -47,7 +47,7 @@ Right-click the empty plot for:
 - **Lock vertical cursor line by time**
 - **Table view** and **Object tree**
 - **Chart template** ▸ saved templates, presets, **Save current as template…**, **Manage templates…**, **Reset to default**
-- **Remove N drawings**, **Remove N indicators**, and **Settings…**
+- **Remove N drawings** (newer builds also [ask about locked ones](/drawings/object-tree#deleting-locked-drawings)), **Remove N indicators**, and **Settings…**
 
 Alerts and orders say **Not available during replay** while a replay runs. Right-click the price axis for [price scale](/charts/price-scale) modes, and the time axis for **Reset chart view**.
 
