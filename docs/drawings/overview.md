@@ -120,7 +120,7 @@ Each drawing has one of three modes, as in TradingView:
 
 The market includes the exchange: BTCUSDT on Binance and on Bybit are two markets, and so are spot and perpetual.
 
-- New drawings are **Sync in layout** unless you change that with the globe in the tool strip.
+- New drawings are **Sync in layout** unless you change that with the globe in the tool strip. The choice, like the magnet, holds in every open tab and window.
 - To change one drawing, right-click it, on the chart or in the Object tree, and pick a mode. The Object tree marks synced drawings.
 - Switching a drawing to **No sync** leaves it on the chart where you did it.
 - A group has one mode. Changing one drawing of a group changes them all.
