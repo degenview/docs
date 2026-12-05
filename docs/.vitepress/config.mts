@@ -17,7 +17,7 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: '48x48' }],
     ['link', { rel: 'icon', href: '/icon-192.png', type: 'image/png', sizes: '192x192' }],
     ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
-    ['meta', { name: 'theme-color', content: '#000000' }],
+    ['meta', { name: 'theme-color', content: '#04050a' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'DegenView Docs' }],
     ['meta', { property: 'og:image', content: CARD }],
@@ -40,18 +40,16 @@ export default defineConfig({
     siteTitle: 'DegenView',
     // Decorative: the title beside it names the site.
     logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: '' },
-    // Same links as the marketing header (the GitHub, Reddit and Discord icons are the social links below).
+    // Only the marketing header's two actions (the GitHub, Reddit, Discord and X icons are the social links below).
     nav: [
-      { text: 'Features', link: 'https://degenview.app/#features', noIcon: true },
-      { text: 'Pine Studio', link: 'https://degenview.app/pine-studio/', noIcon: true },
-      { text: 'TradingView alternative', link: 'https://degenview.app/tradingview-alternative/', noIcon: true },
-      { text: 'Docs', link: '/getting-started/introduction', activeMatch: '^/(?!$)' },
+      { text: 'Support', link: 'https://degenview.app/support/', noIcon: true },
       { text: 'Download', link: 'https://degenview.app/download/', noIcon: true },
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/degenview/degenview' },
       { icon: 'reddit', link: 'https://www.reddit.com/r/degenview/' },
       { icon: 'discord', link: 'https://discord.gg/ANVqhRxGFt' },
+      { icon: 'x', link: 'https://x.com/degenview_app' },
     ],
     sidebar: [
       {

@@ -12,7 +12,14 @@
  * them (distance to the nearest edge, measured in world units and sized per pixel with fwidth, so the lines stay crisp
  * and the same width from near to far). Two glowing "moving average" ribbons (brand blue and purple) thread through the
  * street: chains of thin boxes whose vertices follow the road and a slow vertical wave, drawn by the same instanced draw.
+ * Colour and depth: the street itself is a glowing grid (one quad, lines computed in the fragment shader: lane lines that
+ * follow the road, cross lines that travel with the candles, and a band of light that runs up the avenue), candle walls
+ * brighten towards the roof like pillars of light, and everything drifts to a violet haze with distance, so the far end
+ * reads as atmosphere instead of just fading out. A few bodies "breathe" inside their wicks like a candle that is still
+ * forming, and the camera leans a little towards the pointer.
  * The frame itself is driven by the shared scroll loop (./scroll-loop): one rAF for the whole page, one scrollY read per frame.
+ * It runs at 60 fps whenever the tab is visible (anything less reads as sluggish, also in a window that is in view but
+ * not focused); the cost is kept down by the size of the drawing buffer (MAX_PIXELS) and the number of candles (FILL).
  */
 
 import { subscribe } from './scroll-loop';
@@ -21,11 +28,18 @@ type Rgb = [number, number, number];
 
 const DEPTH = 150; // length of the looping street
 const BEHIND = 20; // how far behind the camera candles travel before wrapping
-const SPEED = 7; // units per second along the track
-// Docs only (the marketing site's copy has no such factor): the whole animation clock runs at this fraction of real
-// time, so the flight, sway and lift are slower and calmer behind the reading.
-const TIME_SCALE = 0.35;
+const SPEED = 7; // units per second of scene time along the track
+// Scene time runs at this share of real time, so the flight, the height glide, the light band and the breathing
+// candles all slow down together. The seconds named in the comments below are scene time (30 s there is 37.5 s here).
+// The camera's response to scrolling and to the pointer stays in real time.
+// Docs only: a further factor of 0.35 (the marketing site's copy has 0.8 alone), so the flight is calmer behind the reading.
+const PACE = 0.8 * 0.35;
 const FLOATS = 7; // offset(3) + scale(3) + isUp(1)
+// Share of the lots along the street that carry a candle. The rest stay empty, at random, so the city thins out into
+// loose clusters with gaps between them (fewer candles on an even grid would read as rows). Each candle less is also
+// two blended boxes less to fill.
+const FILL = 0.27;
+const UP_SHARE = 0.72; // share of green (up) candles: a mostly green city with red as the accent, not an even mix
 const TAU = Math.PI * 2;
 
 // Flight path. S is the absolute track position (forward distance, wraps every DEPTH). Every harmonic fits a whole
@@ -94,6 +108,7 @@ layout(location = 4) in float aUp;      // 0 down candle, 1 up candle, >= 2 ribb
 uniform mat4 uViewProj;
 uniform vec3 uEye;
 uniform float uTrack, uRoadCam, uDepth, uBehind; // uTrack = camera S (mod depth), uRoadCam = road(uTrack)
+uniform float uTime;
 out vec3 vNormal;
 out vec3 vLocal;
 out vec3 vScale;
@@ -102,10 +117,12 @@ out float vFade;
 out float vBody;
 out float vRib;   // 0 candle, 1 blue ribbon, 2 purple ribbon
 out float vHalo;
+out float vHaze;  // 0 near .. 1 far: how much of the distance tint this fragment takes
 float road(float s) { return ${ROAD_GLSL}; }   // generated from ROAD
 ${RIBBON_GLSL}
 void main() {
   vec3 c = aOffset;
+  vec3 sc = aScale;
   // Candles travel towards the camera, pass behind it (uBehind) and re-enter at the far end inside the fog.
   c.z = mod(aOffset.z + uTrack, uDepth) - uDepth + uBehind;
   vec3 world;
@@ -121,19 +138,28 @@ void main() {
     vRib = 1.0 + kind;
     vHalo = halo;
   } else {
+    // "Live" candles: about one body in six breathes like the candle that is still forming. Its foot stays where it
+    // is and its wick does not move, so the body rises and falls inside the day's range.
+    float h = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);
+    if (sc.x > 0.5 && h > 0.83) {
+      float k = 0.74 + 0.26 * sin(uTime * (0.7 + 1.3 * h) + h * 40.0);
+      c.y += (k - 1.0) * sc.y * 0.5;
+      sc.y *= k;
+    }
     // Absolute track position of this candle; follow the street, expressed relative to the camera.
     float s = uTrack - c.z;
     c.x += road(s) - uRoadCam;
-    world = c + aPos * aScale;
+    world = c + aPos * sc;
     vRib = 0.0;
     vHalo = 0.0;
   }
   float d = distance(world, uEye);
   // Fog starts further out the higher the eye is, so an aerial view still shows the city.
   vFade = (1.0 - smoothstep(uDepth * 0.3 + uEye.y, uDepth - uBehind - 25.0, d)) * smoothstep(1.5, 5.0, d);
+  vHaze = smoothstep(16.0, 90.0, d);
   vNormal = aNormal;
   vLocal = aPos;
-  vScale = aScale;
+  vScale = sc;
   vUp = aUp;
   vBody = step(0.5, aScale.x);
   gl_Position = uViewProj * vec4(world, 1.0);
@@ -149,7 +175,8 @@ in float vFade;
 in float vBody;
 in float vRib;
 in float vHalo;
-uniform vec3 uUp, uDown;
+in float vHaze;
+uniform vec3 uUp, uDown, uHaze;
 uniform float uDark; // 1 on the dark theme: neon lines are brightened; 0 on light: they are deepened to stay visible on white
 out vec4 outColor;
 // Wireframe look: nearly clear faces, bright edge lines with a soft glow band around them. Over-blending keeps
@@ -161,9 +188,12 @@ const float GLOW_A = 0.34;  // soft band next to the lines
 const float WICK_A = 0.85;  // wicks are thin lines themselves
 const float BACK_A = 0.8;   // far walls, relative to front faces
 const float BACK_DIM = 0.7; // far walls, colour
-const vec3 RIB_A = vec3(0.27, 0.52, 1.0);
-const vec3 RIB_B = vec3(0.84, 0.3, 1.0);
+const float HAZE = 0.6;     // share of the distance tint far up candles take
+const float HAZE_DOWN = 0.3; // ...and down candles, relative to that: red plus the violet haze turns pink
+const vec3 RIB_A = vec3(0.3, 0.58, 1.0);
+const vec3 RIB_B = vec3(1.0, 0.42, 0.86);
 void main() {
+  if (vFade < 0.004) discard;                                            // lost in the fog or right at the lens: no shading, no blending
   bool front = gl_FrontFacing;
   if (vRib > 0.5) {
     vec3 rc = vRib < 1.5 ? RIB_A : RIB_B;
@@ -173,11 +203,14 @@ void main() {
     return;
   }
   vec3 n = normalize(vNormal) * (front ? 1.0 : -1.0);                    // inside of a far wall faces the viewer
-  vec3 base = mix(uDown, uUp, vUp);
+  vec3 base = mix(mix(uDown, uUp, vUp), uHaze, vHaze * HAZE * mix(HAZE_DOWN, 1.0, vUp)); // far candles drift into the haze colour
   float lambert = max(dot(n, normalize(vec3(-0.35, 0.75, 0.55))), 0.0);
   float roof = step(0.5, vNormal.y);                                     // the roof face, seen from either side
   vec3 face = base * (0.5 + 0.6 * lambert);
-  vec3 neon = mix(base * 0.85, mix(base, vec3(1.0), 0.3) * 1.3, uDark);
+  // Dark theme: up lines are lifted towards white and overdriven, which reads as neon on green. The same on red
+  // washes it out to pink (white takes the saturation, and overdriving clips the red channel only), so down lines
+  // keep their colour as it is.
+  vec3 neon = mix(base * 0.85, mix(base, mix(base, vec3(1.0), 0.3) * 1.3, vUp), uDark);
   // Distance (world units) to the nearest edge of this face, normal axis excluded; px = world size of one pixel here.
   vec3 d = (0.5 - abs(vLocal)) * vScale + abs(vNormal) * 1000.0;
   float dm = min(d.x, min(d.y, d.z));
@@ -186,7 +219,9 @@ void main() {
   float glow = 1.0 - smoothstep(0.0, clamp(px * 8.0, 0.05, 0.5), dm);    // soft band, 8 px (capped in world units)
   float lit = mix(max(line, glow * 0.55), 1.0, 1.0 - vBody);             // a wick is all line
   vec3 col = mix(face, neon, lit);
-  float a = mix(WICK_A, WALL_A, vBody);
+  // Walls are pillars of light: faint at the foot, three times as bright under the roof.
+  float rise = vLocal.y + 0.5;
+  float a = mix(WICK_A, WALL_A * mix(0.5, 1.9, rise * rise), vBody);
   a = max(a, ROOF_A * roof * vBody);
   a = max(a, LINE_A * line * vBody);
   a = max(a, GLOW_A * glow * vBody);
@@ -198,9 +233,60 @@ void main() {
   outColor = vec4(col * a, a);                                           // premultiplied alpha
 }`;
 
+// The street: one big quad at y = 0, the grid is computed per pixel. `s` is the absolute track position of the pixel and
+// `u` its distance from the street centre, so lane lines bend with the road and cross lines travel with the candles.
+// Every term is periodic in DEPTH (30 cross lines, 2 light bands per loop), so nothing jumps when the track wraps.
+const LANE_PITCH = 3.2; // lanes sit LANE_PITCH apart (see buildCity), the lines run between them
+const CROSS_PITCH = 5; // DEPTH / 30
+const GROUND_HALF = 70; // half width of the quad
+const GROUND_VERT = `#version 300 es
+layout(location = 0) in vec2 aXZ;
+uniform mat4 uViewProj;
+out vec3 vWorld;
+void main() {
+  vWorld = vec3(aXZ.x, 0.0, aXZ.y);
+  gl_Position = uViewProj * vec4(vWorld, 1.0);
+}`;
+const GROUND_FRAG = `#version 300 es
+precision highp float;
+in vec3 vWorld;
+uniform vec3 uEye, uGridA, uGridB;
+uniform float uTrack, uRoadCam, uDepth, uBehind, uTime, uDark;
+out vec4 outColor;
+float road(float s) { return ${ROAD_GLSL}; }
+// Lines every whole unit of x, antialiased: x = a thin line (1.3 px), y = its soft band (7 px). f is fwidth(x), taken
+// once per axis. Both dissolve before neighbouring lines could alias.
+vec2 gridLine(float x, float f) {
+  float d = abs(fract(x - 0.5) - 0.5);
+  return (1.0 - smoothstep(vec2(0.0), f * vec2(1.3, 7.0), vec2(d))) * (1.0 - smoothstep(0.22, 0.55, f));
+}
+void main() {
+  float s = uTrack - vWorld.z;
+  float u = abs(vWorld.x - (road(s) - uRoadCam));
+  float gx = (u - ${(LANE0 - LANE_PITCH / 2).toFixed(2)}) / ${LANE_PITCH.toFixed(2)};
+  float gz = s / ${CROSS_PITCH.toFixed(2)};
+  // Derivatives are taken before the early out below: after a discard they are undefined for the neighbours.
+  float fx = fwidth(gx);
+  float fz = fwidth(gz);
+  float d = distance(vWorld, uEye);
+  float fade = (1.0 - smoothstep(uDepth * 0.22 + uEye.y, uDepth - uBehind - 30.0, d)) * smoothstep(1.0, 6.0, d);
+  fade *= 1.0 - smoothstep(24.0, 60.0, u);
+  if (fade < 0.004) discard;                                             // most of the quad: beyond the fog or far off to the side
+  vec2 g = max(gridLine(gx, fx), gridLine(gz, fz));
+  float line = g.x;
+  float glow = g.y;
+  // A band of light that runs up the avenue, twice per loop.
+  float ph = fract((s - uTime * 24.0) / (uDepth * 0.5));
+  float pulse = exp(-pow((ph - 0.5) * 9.0, 2.0));
+  vec3 col = mix(uGridA, uGridB, smoothstep(2.0, 28.0, u));
+  col = mix(col, vec3(1.0), pulse * 0.45 * uDark);
+  float a = (line * 0.5 + glow * 0.14) * (0.5 + pulse) * fade;
+  outColor = vec4(col * a, a);                                           // premultiplied alpha
+}`;
+
 const DEFAULT_UP: Rgb = [0.03, 0.6, 0.51];
 const DEFAULT_DOWN: Rgb = [0.95, 0.21, 0.27];
-const DEFAULT_ALPHA = 0.44; // --city-alpha, dark theme
+const DEFAULT_ALPHA = 0.62; // --city-alpha, dark theme
 
 // Scroll-driven camera (s = eased scroll progress, 0 top .. 1 bottom).
 const SCROLL_EASE = 4; // 1/s, exponential damping towards the real scroll position
@@ -209,6 +295,26 @@ const GLIDE_DAMP = 0.6; // share of the 30 s height glide removed at the bottom
 const TILT = 28; // look-at point drops this far below the eye at the bottom...
 const AIM_Z = 12; // ...and moves this much closer (LOOK -> LOOK - 12 ahead): about 57 degrees down
 const YAW = Math.PI / 6; // view swings 30 degrees around the vertical axis
+
+// Cap at ~60 fps: on 120/144 Hz displays this renders every other (or third) vsync. Lower rates were tried to save
+// work (30 fps for a still page, and for a window without the focus) and both looked sluggish: a window that is in
+// view next to the one being typed in is still being watched.
+const MIN_FRAME_MS = 15;
+const MAX_STEP = 0.1; // seconds of flight per frame at most (a stalled tab must not jump ahead)
+// Upper bound of the drawing buffer. The fill cost (every candle is blended twice, with 4x MSAA) grows with the pixel
+// count, and the canvas sits blurred by distance behind the content, so a 5K window gets the same buffer as a laptop.
+const MAX_PIXELS = 1.3e6;
+
+// Pointer parallax (fine pointers only): the camera leans towards the cursor. Small enough to keep the clearances above.
+const POINTER_EASE = 2.2; // 1/s
+const POINTER_X = 0.6; // eye shift, world units at the screen edge
+const POINTER_Y = 0.35;
+const POINTER_AIM = 3.5; // look-at shift
+
+// Distance tint and street grid colours per theme (dark, light): linear RGB-ish, straight into the shader.
+const HAZE_TINT: [Rgb, Rgb] = [[0.46, 0.36, 1.0], [0.36, 0.3, 0.9]];
+const GRID_A: [Rgb, Rgb] = [[0.26, 0.5, 1.0], [0.16, 0.38, 1.0]];
+const GRID_B: [Rgb, Rgb] = [[0.8, 0.36, 1.0], [0.62, 0.2, 0.86]];
 
 function parseColor(value: string, fallback: Rgb): Rgb {
   const v = value.trim();
@@ -242,9 +348,12 @@ function cubeVertices(): Float32Array {
   return new Float32Array(out);
 }
 
-/** Streets along -z with an empty central avenue (x relative to the road) and slalom medians on it. */
-function buildCity(candles: number, lanes: number, ribbonStep: number): { data: Float32Array; count: number } {
-  const rows = Math.max(1, Math.round(candles / (lanes * 2)));
+/**
+ * Streets along -z with an empty central avenue (x relative to the road) and slalom medians on it. `lots` is the number
+ * of places for a candle per loop of the street; FILL of them are built on.
+ */
+function buildCity(lots: number, lanes: number, ribbonStep: number): { data: Float32Array; count: number } {
+  const rows = Math.max(1, Math.round(lots / (lanes * 2)));
   const rowGap = DEPTH / rows;
   const medians = 2 * SLALOM.waves;
   const segments = Math.round(DEPTH / ribbonStep);
@@ -256,7 +365,7 @@ function buildCity(candles: number, lanes: number, ribbonStep: number): { data: 
   };
   // One candle (body + wick) on a lot.
   const lot = (x: number, z: number, width: number): void => {
-    const up = Math.random() < 0.55 ? 1 : 0;
+    const up = Math.random() < UP_SHARE ? 1 : 0;
     const bottom = Math.random() * 2;
     const height = 2 + Math.pow(Math.random(), 1.6) * 12;
     const wickLow = Math.max(0, bottom - Math.random() * 1.5);
@@ -267,6 +376,7 @@ function buildCity(candles: number, lanes: number, ribbonStep: number): { data: 
   for (let r = 0; r < rows; r++) {
     for (let l = 0; l < lanes; l++) {
       for (const side of [-1, 1]) {
+        if (Math.random() >= FILL) continue;
         lot(side * (LANE0 + l * 3.2) + (Math.random() - 0.5) * 0.5, r * rowGap + (Math.random() - 0.5) * rowGap * 0.5, 1.6);
       }
     }
@@ -343,16 +453,34 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
     gl.compileShader(s);
     return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null;
   };
-  const vs = compile(gl.VERTEX_SHADER, VERT);
-  const fs = compile(gl.FRAGMENT_SHADER, FRAG);
-  const program = gl.createProgram();
-  if (!vs || !fs || !program) return;
-  gl.attachShader(program, vs);
-  gl.attachShader(program, fs);
-  gl.linkProgram(program);
-  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return;
-  gl.useProgram(program);
+  const link = (vert: string, frag: string): WebGLProgram | null => {
+    const vs = compile(gl.VERTEX_SHADER, vert);
+    const fs = compile(gl.FRAGMENT_SHADER, frag);
+    const p = gl.createProgram();
+    if (!vs || !fs || !p) return null;
+    gl.attachShader(p, vs);
+    gl.attachShader(p, fs);
+    gl.linkProgram(p);
+    return gl.getProgramParameter(p, gl.LINK_STATUS) ? p : null;
+  };
+  const program = link(VERT, FRAG);
+  const ground = link(GROUND_VERT, GROUND_FRAG);
+  if (!program || !ground) return;
 
+  gl.useProgram(ground);
+  const gloc = (name: string): WebGLUniformLocation | null => gl.getUniformLocation(ground, name);
+  const gViewProj = gloc('uViewProj');
+  const gEye = gloc('uEye');
+  const gTrack = gloc('uTrack');
+  const gRoadCam = gloc('uRoadCam');
+  const gTime = gloc('uTime');
+  const gDark = gloc('uDark');
+  const gGridA = gloc('uGridA');
+  const gGridB = gloc('uGridB');
+  gl.uniform1f(gloc('uDepth'), DEPTH);
+  gl.uniform1f(gloc('uBehind'), BEHIND);
+
+  gl.useProgram(program);
   const loc = (name: string): WebGLUniformLocation | null => gl.getUniformLocation(program, name);
   const uViewProj = loc('uViewProj');
   const uEye = loc('uEye');
@@ -360,9 +488,22 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
   gl.uniform1f(loc('uBehind'), BEHIND);
   const uTrack = loc('uTrack');
   const uRoadCam = loc('uRoadCam');
+  const uTime = loc('uTime');
   const uUp = loc('uUp');
   const uDown = loc('uDown');
+  const uHaze = loc('uHaze');
   const uDark = loc('uDark');
+
+  // The street quad: from behind the camera to the far end of the loop.
+  const groundVao = gl.createVertexArray();
+  gl.bindVertexArray(groundVao);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  const gx = GROUND_HALF;
+  const gz0 = BEHIND;
+  const gz1 = BEHIND - DEPTH;
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-gx, gz0, gx, gz0, gx, gz1, -gx, gz0, gx, gz1, -gx, gz1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
 
   // Geometry: static cube + per-instance buffer (divisor 1).
   const vao = gl.createVertexArray();
@@ -405,13 +546,23 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
   let eased = 0; // what the camera uses
   let bank = 0; // smoothed roll, radians
   let step = 0; // seconds since the previous frame (0 for static renders)
+  let pointerX = 0; // pointer position, -1..1 from the viewport centre
+  let pointerY = 0;
+  let leanX = 0; // eased, what the camera uses
+  let leanY = 0;
 
   const readColors = (): void => {
     const css = getComputedStyle(document.documentElement);
     gl.useProgram(program);
     gl.uniform3fv(uUp, parseColor(css.getPropertyValue('--up'), DEFAULT_UP));
     gl.uniform3fv(uDown, parseColor(css.getPropertyValue('--down'), DEFAULT_DOWN));
-    gl.uniform1f(uDark, document.documentElement.classList.contains('dark') ? 1 : 0);
+    const dark = document.documentElement.classList.contains('dark');
+    gl.uniform1f(uDark, dark ? 1 : 0);
+    gl.uniform3fv(uHaze, HAZE_TINT[dark ? 0 : 1]);
+    gl.useProgram(ground);
+    gl.uniform1f(gDark, dark ? 1 : 0);
+    gl.uniform3fv(gGridA, GRID_A[dark ? 0 : 1]);
+    gl.uniform3fv(gGridB, GRID_B[dark ? 0 : 1]);
     const alpha = parseFloat(css.getPropertyValue('--city-alpha'));
     gl.blendColor(0, 0, 0, Number.isFinite(alpha) ? clamp01(alpha) : DEFAULT_ALPHA);
   };
@@ -424,15 +575,15 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
     // The exponent keeps it hugging the street a little longer than a plain cosine would.
     const lift = Math.pow(0.5 - 0.5 * Math.cos(time * ((Math.PI * 2) / 30)), 1.4);
     const timeY = 1.5 + lift * 9.5 * (1 - GLIDE_DAMP * s) + Math.sin(time * 0.71) * 0.3;
-    const eyeY = timeY + s * RISE;
+    const eyeY = Math.max(1.1, timeY + s * RISE - leanY * POINTER_Y);
     // The scene is expressed relative to the street centre at the camera, so the eye sits at weave(S) there.
-    const eye: Rgb = [weave(track) + sway * EYE_NOISE, eyeY, 0];
+    const eye: Rgb = [weave(track) + sway * EYE_NOISE + leanX * POINTER_X, eyeY, 0];
     // Aim at the path LOOK ahead (less when high up) so the view leads into the bends.
     const ahead = LOOK - AIM_Z * s;
     const bend = path(track + ahead) - path(track);
     // Looking ahead at the top (target follows partway so it pitches down when high), steeply down at the bottom.
     const aimY = (4.2 + (timeY - 3) * 0.5) * (1 - s) + (eyeY - TILT) * s;
-    const aim: Rgb = [eye[0] + bend + Math.sin(time * 0.13) * 0.5, aimY, -ahead];
+    const aim: Rgb = [eye[0] + bend + Math.sin(time * 0.13) * 0.5 + leanX * POINTER_AIM, aimY - leanY * POINTER_AIM * 0.5 * (1 - s), -ahead];
     // Swing the eye -> target direction around the vertical axis (scroll yaw on top of the path heading).
     const yaw = -YAW * s;
     const dx = aim[0] - eye[0];
@@ -452,10 +603,25 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
     const up: Rgb = [(-hz / hl) * roll, 1, (hx / hl) * roll]; // roll * camera-right
     const viewProj = multiply(perspective(Math.PI / 3, aspect, 0.1, DEPTH + 10), lookAt(eye, target, up));
     gl.clear(gl.COLOR_BUFFER_BIT); // no depth buffer
+    const roadCam = road(track);
+    // The street first (everything else composites over it), seen from either side of its plane.
+    gl.useProgram(ground);
+    gl.bindVertexArray(groundVao);
+    gl.disable(gl.CULL_FACE);
+    gl.uniformMatrix4fv(gViewProj, false, viewProj);
+    gl.uniform3fv(gEye, eye);
+    gl.uniform1f(gTrack, track);
+    gl.uniform1f(gRoadCam, roadCam);
+    gl.uniform1f(gTime, time);
+    gl.drawArrays(gl.TRIANGLES, 0, 6);
+    gl.enable(gl.CULL_FACE);
+    gl.useProgram(program);
+    gl.bindVertexArray(vao);
     gl.uniformMatrix4fv(uViewProj, false, viewProj);
     gl.uniform3fv(uEye, eye);
     gl.uniform1f(uTrack, track);
-    gl.uniform1f(uRoadCam, road(track));
+    gl.uniform1f(uRoadCam, roadCam);
+    gl.uniform1f(uTime, time);
     // Far walls first, then near walls, so each candle composites back to front.
     gl.cullFace(gl.FRONT);
     gl.drawArraysInstanced(gl.TRIANGLES, 0, 36, instances);
@@ -467,9 +633,10 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
     const w = canvas.clientWidth;
     const h = canvas.clientHeight;
     if (!w || !h) return;
-    // The canvas is shown at 30-50% opacity behind the content and stretched by CSS, so it never needs more than CSS
-    // pixels (DPR capped at 1), and on wide screens (the most pixels to fill) a quarter fewer per axis.
-    const scale = w >= 1440 ? 0.75 : 1;
+    // The canvas is shown at 40-60% opacity behind the content and stretched by CSS, so it never needs more than CSS
+    // pixels (DPR capped at 1), on wide screens (the most pixels to fill) a quarter fewer per axis, and never more
+    // than MAX_PIXELS in total.
+    const scale = Math.min(w >= 1440 ? 0.75 : 1, Math.sqrt(MAX_PIXELS / (w * h)));
     const cw = Math.round(w * scale);
     const ch = Math.round(h * scale);
     if (canvas.width !== cw || canvas.height !== ch) {
@@ -481,6 +648,7 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
     const next = w < 640 ? 'sm' : w < 1024 ? 'md' : 'lg';
     if (next !== tier) {
       tier = next;
+      // Lots per loop of the street, by viewport width (FILL of them carry a candle: about 40, 65 and 90).
       const city = buildCity(next === 'sm' ? 140 : next === 'md' ? 240 : 340, next === 'sm' ? 4 : 6, next === 'sm' ? 1 : 0.75);
       gl.bindBuffer(gl.ARRAY_BUFFER, inst);
       gl.bufferData(gl.ARRAY_BUFFER, city.data, gl.STATIC_DRAW);
@@ -500,7 +668,6 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
   // (reduced motion) it only runs when the scroll position (or the page size) changed.
   let running = false;
   let last = 0;
-  const MIN_FRAME_MS = 15; // cap at ~60 fps: on 120/144 Hz displays this renders every other (or third) vsync
   const frame = (y: number, now: number): void => {
     progress = clamp01(y / maxScroll);
     if (!running) {
@@ -509,10 +676,13 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
       return;
     }
     if (now - last < MIN_FRAME_MS) return;
-    const dt = Math.min((now - last) / 1000, 0.1);
-    time += dt * TIME_SCALE;
+    const dt = Math.min((now - last) / 1000, MAX_STEP);
+    time += dt * PACE;
     step = dt;
     eased += (progress - eased) * (1 - Math.exp(-dt * SCROLL_EASE));
+    const lean = 1 - Math.exp(-dt * POINTER_EASE);
+    leanX += (pointerX - leanX) * lean;
+    leanY += (pointerY - leanY) * lean;
     last = now;
     render();
   };
@@ -538,6 +708,16 @@ export function initCandleCity(canvas: HTMLCanvasElement): void {
   render();
 
   addEventListener('resize', measure, { passive: true });
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    addEventListener(
+      'pointermove',
+      (e) => {
+        pointerX = (e.clientX / innerWidth) * 2 - 1;
+        pointerY = (e.clientY / innerHeight) * 2 - 1;
+      },
+      { passive: true },
+    );
+  }
   new ResizeObserver(resize).observe(canvas);
   new ResizeObserver(measure).observe(document.body); // page height changes (images, fonts, accordions)
   document.addEventListener('visibilitychange', sync);

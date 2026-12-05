@@ -10,33 +10,25 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Coinbase** | Crypto | Refreshes every few seconds. Older history loads as you scroll back. |
 | **OKX** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. |
 | **Kraken** | Crypto | Spot markets, no key. Live candle updates. Keeps only its newest 720 candles per timeframe (12 hours of 1m, 30 days of 1h, 2 years of 1D) and allows one request every few seconds, so there is little history to scroll back to and it refreshes slowly between live updates. |
-| **Bybit** | Crypto | Spot markets and, in builds after 0.6.0-rc.42, [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
-| **Bitget** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. There are no 2h candles from Bitget itself; DegenView builds them from shorter ones. Its tokenised stocks on the spot market (names such as `rAAPL`) are left out of search. Not served in some countries. Builds after 0.6.0-rc.43. |
+| **Bybit** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
+| **Bitget** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. There are no 2h candles from Bitget itself; DegenView builds them from shorter ones. Its tokenised stocks on the spot market (names such as `rAAPL`) are left out of search. Not served in some countries. |
 | **Gate.io** | Crypto | Spot markets, no key. Live candle updates. History reaches back about 8,900 candles of the timeframe. Not served in some countries. |
 | **MEXC** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Its tokenised stocks and commodities are left out of search. |
-| **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates, except on 1W and 1M. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). Builds after 0.6.0-rc.40. |
-| **Hyperliquid** | Crypto | [Perpetual futures and spot pairs](#hyperliquid), no key. Live candle updates, except on 1W and 1M. Keeps only about the newest 5,000 candles of a timeframe. Builds after 0.6.0-rc.43. |
+| **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates, except on 1W and 1M. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). |
+| **Hyperliquid** | Crypto | [Perpetual futures and spot pairs](#hyperliquid), no key. Live candle updates, except on 1W and 1M. Keeps only about the newest 5,000 candles of a timeframe. |
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
-| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Charts, search and watchlists take US stocks, ETFs and [eleven US indices](/markets/symbol-search#indices) (indices in newer builds): other exchanges (`.L`, `.DE`) and currencies are refused. [Scripts can read the same indices](/pine/language#us-indices) (newer builds). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
-| **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). Builds after 0.6.0-rc.42. |
+| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Charts, search and watchlists take US stocks, ETFs and [eleven US indices](/markets/symbol-search#indices): other exchanges (`.L`, `.DE`) and currencies are refused. [Scripts can read the same indices](/pine/language#us-indices). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
+| **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account. See [Forex](/markets/forex#oanda). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-::: info Newer builds
-Yahoo Finance as a stock source arrives after 0.6.0-rc.41. Earlier builds need Alpaca keys for stocks.
-:::
-
 Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance and Oanda. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
-
-::: info Newer builds
-Binance perpetual futures arrive after 0.6.0-rc.37, Bybit's after 0.6.0-rc.42, Bitget's after 0.6.0-rc.43.
-:::
 
 Binance, Bybit and Bitget list a perpetual next to many spot pairs (USDⓈ-M on Binance, USDT-settled on Bybit and Bitget). Its price differs from spot, so DegenView treats it as a market of its own, written with `.P` at the end: `BTCUSDT` is spot, `BTCUSDT.P` is the perpetual. Search for `btc` and each perpetual sits right under its exchange's spot pair, labelled **Perpetual**.
 
@@ -50,10 +42,6 @@ What is different from spot:
 - Funding rate, mark price and leverage are not shown. Coin-margined and dated futures are not listed, nor are Bybit's and Bitget's USDC perpetuals.
 
 ## Hyperliquid
-
-::: info Newer builds
-Hyperliquid arrives after 0.6.0-rc.43.
-:::
 
 DegenView charts Hyperliquid's own perpetuals, its spot pairs, and the markets other teams list there. Names are written as Hyperliquid writes them, capitals and small letters included:
 
@@ -74,7 +62,7 @@ What to know:
 
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo (builds after 0.6.0-rc.42) streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 
@@ -103,7 +91,7 @@ Earnings, statements and filings of US companies come from the SEC. See [US stoc
 ![The CoinMarketCap settings page](/images/settings/cmc.png)
 
 ::: info Where keys are stored
-On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` (Tiingo: builds after 0.6.0-rc.42) before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
+On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
 :::
 
 ## Next steps

@@ -53,10 +53,6 @@ Your saved indicators and strategies are listed under **My scripts**. Everything
 
 ## The legend
 
-::: info Newer builds
-The legend arrives after the last release, which shows each indicator as a chip in the chart header instead: hover a chip for the eye, **Settings** and the cross.
-:::
-
 Each indicator on a chart has a row: under the title for what draws on the price, and at the top of its own pane for the rest. A row shows the name, the settings it is computed with and its values in the colours it draws with. The values are those of the bar under the pointer, or of the last bar; **∅** means the indicator has none there.
 
 Hover a row for its buttons:
@@ -87,10 +83,6 @@ Hover a pane to show its buttons in its top right corner:
 In **Chart settings ▸ Canvas**, **Buttons ▸ Pane** chooses when the buttons show, and **Pane separators** styles the line above each pane.
 
 ### Resize a pane
-
-::: info Newer builds
-Resizing panes by dragging is newer than the last release.
-:::
 
 Drag the line above a pane up or down. Over the line the pointer becomes a resize arrow.
 

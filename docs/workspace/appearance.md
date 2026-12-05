@@ -24,10 +24,6 @@ Your own chart colours do not depend on the theme. If you pick a colour for risi
 
 The **Tabs** setting on the same page chooses what a tab shows: **Symbol, price and layout**, **Symbol only** or **Layout name only**. **Restore default** appears once you change it. See [Tabs and windows](/workspace/tabs-windows).
 
-::: info Newer builds
-The **Tabs** setting is newer than the last release candidate, so it may be missing from your build.
-:::
-
 ## The Pine editor has its own themes
 
 Code in Pine Studio uses an editor theme, which you choose in **Settings ▸ Pine Studio**. The default, Automatic, follows the app theme, and you can create your own. See [Writing scripts](/pine/writing-scripts).

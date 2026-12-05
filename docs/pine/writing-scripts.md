@@ -31,9 +31,7 @@ The editor shows a status line under the code: whether the script compiles, how 
 
 Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Show or hide the script list with ⌃⌘S (Ctrl+B), and the preview chart with ⌥⌘P (Ctrl+Shift+P). The **Left of Code**, **Above Code** and **Below Code** menu moves the preview.
 
-::: info Newer builds
 The editor shows a colour swatch next to fixed colours such as `color.red` or `#FF8800`. Click it to open a picker that rewrites the code.
-:::
 
 ## The preview chart
 

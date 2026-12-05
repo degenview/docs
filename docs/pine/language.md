@@ -17,10 +17,6 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 
 ## US indices
 
-::: info Newer builds
-Reading US indices arrives after 0.6.0-rc.43.
-:::
-
 A script can read a US index from Yahoo Finance as `YAHOO:` and Yahoo's symbol, for example the VIX:
 
 ```pine
@@ -55,15 +51,9 @@ When a script uses a data feed DegenView does not have, it gets `na` and a warni
 - On stocks, calendar values such as the hour or day of week use UTC, not the exchange's time zone.
 - Font family, bold and italic on labels, boxes and table cells are accepted but ignored.
 
-::: info Newer builds
 If a script fails while running, it stops and keeps the bars it already drew. Warnings also appear for strategy settings that are ignored.
-:::
 
-## Changes after 0.6.0-rc.39
-
-::: info Newer builds
-These bring results closer to TradingView, so a saved script, alert or backtest may behave differently.
-:::
+## Behaviour worth knowing
 
 - Dividing by zero gives an infinity, and `math.sqrt(-1)` and similar give `na`. Dividing by a constant zero is a compile error.
 - Decimal numbers that differ only by rounding noise compare as equal.
