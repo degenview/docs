@@ -41,6 +41,7 @@ Market data caches, the saved [Tiingo history](/markets/forex#history-kept-on-yo
 ## Things to know
 
 - If the same item changes on two Macs at once, DegenView keeps both. The other copy has "conflict from" in its name. Delete the one you do not need.
+- If you delete something on one Mac while another has changed it, the change wins and it comes back on both. (Newer builds; the last release can delete the other Mac's change.)
 - Pine scripts sync as written, so do not leave secrets in them. Script drafts do not sync.
 - **Delete iCloud Data** removes what DegenView stored in iCloud and turns sync off. Your data on this Mac stays. You must type a confirmation word.
 - Turning sync off removes nothing from iCloud.
