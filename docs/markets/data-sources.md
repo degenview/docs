@@ -75,6 +75,8 @@ What to know:
 - History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
 - Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
 - Charts refresh on a timer; there is no live stream.
+- Its charts have no countdown to the bar's close, since biquote publishes no market hours.
+- A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old.
 - A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
 - Crypto and share tokens written with `USDT` (such as `BTCUSDT` or `AAPLUSDT`) are listed under **Crypto**.
 
