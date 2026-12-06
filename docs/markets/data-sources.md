@@ -75,9 +75,9 @@ What to know:
 - Its candles do not all line up with TradingView's: a currency, metal or index day ends at midnight UTC, not 5 pm New York, 4h candles start on UTC hours, share candles include early trading, and some days are missing from share history.
 - History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
 - Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
-- Prices stream into charts and watchlists, one or two a second for a busy market. A chart's forming candle moves with them and is refreshed from biquote every few seconds. 1W charts and longer only refresh on the timer.
+- Prices stream into charts and watchlists, one or two a second for a busy market. A chart's forming candle moves with them; its volume, and each new candle, come with the refresh every few seconds.
 - Volume on its `USDT` markets is the amount traded, in USDT. On every other market it counts how often the price changed, not how much was traded.
-- Its charts have no countdown to the bar's close, since biquote publishes no market hours.
+- biquote publishes no market hours, so the countdown to the bar's close shows only while candles keep arriving. On 4h and longer charts it can still count to the candle's end after the market has shut.
 - A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old.
 - A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
 - Crypto and share tokens written with `USDT` (such as `BTCUSDT` or `AAPLUSDT`) are listed under **Crypto**.
