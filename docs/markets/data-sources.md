@@ -75,7 +75,7 @@ What to know:
 - Its candles do not all line up with TradingView's: a currency, metal or index day ends at midnight UTC, not 5 pm New York, 4h candles start on UTC hours, share candles include early trading, and some days are missing from share history.
 - History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
 - Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
-- Charts refresh on a timer; there is no live stream.
+- Prices stream into charts and watchlists, one or two a second for a busy market. A chart's forming candle moves with them and is refreshed from biquote every few seconds. 1W charts and longer only refresh on the timer.
 - Volume on its `USDT` markets is the amount traded, in USDT. On every other market it counts how often the price changed, not how much was traded.
 - Its charts have no countdown to the bar's close, since biquote publishes no market hours.
 - A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old.
@@ -84,7 +84,7 @@ What to know:
 
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 
