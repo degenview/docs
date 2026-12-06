@@ -24,7 +24,7 @@ Markets you picked before show up under **Recent**. Use **Clear**, or right-clic
 | **Crypto** | Pairs and on-chain tokens. No key needed. |
 | **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys: see [Data sources](/markets/data-sources). |
 | **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. |
-| **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). |
+| **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). Newer builds also list [biquote](/markets/data-sources#biquote), with no key. |
 | **Predictions** | Polymarket and Kalshi. Use the provider dropdown to switch. |
 | **CoinMarketCap** | Four market-wide charts: Altcoin Season and Fear & Greed, each as a history chart or a current gauge. |
 | **Portfolio** | Adds a portfolio card instead of a market chart. See [Overview & holdings](/portfolio/overview). |
