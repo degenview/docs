@@ -78,7 +78,7 @@ What to know:
 - Prices stream into charts and watchlists, one or two a second for a busy market. A chart's forming candle moves with them; its volume, and each new candle, come with the refresh every few seconds.
 - Volume on its `USDT` markets is the amount traded, in USDT. On every other market it counts how often the price changed, not how much was traded.
 - biquote publishes no market hours, so the countdown to the bar's close shows only while candles keep arriving. On 4h and longer charts it can still count to the candle's end after the market has shut.
-- A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old.
+- A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old. Its shares trade in whole shares.
 - A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
 - Crypto and share tokens written with `USDT` (such as `BTCUSDT` or `AAPLUSDT`) are listed under **Crypto**.
 
