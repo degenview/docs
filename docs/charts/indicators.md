@@ -45,6 +45,8 @@ The sidebar groups the list:
 
 Each card shows a small preview chart drawn on made-up bars. The detail panel has the description, the author and licence, and whether the indicator draws on the price (**Overlay**) or in its own pane (**Separate pane**). An indicator already on the chart says **On chart**, and its button reads **Remove from chart** (native ones) or **Add another copy** (scripts and bundled ones). The star next to **Add to chart** adds the indicator to your **Favorites**; press F to do the same from the keyboard. Arrow keys move through the list and Esc, or **Done**, closes the picker.
 
+The picker reopens on the sidebar entry you chose last, also after a restart (in builds newer than the last release).
+
 **Recents** lists what you used last, newest first: what you added to a chart or opened in [Pine Studio](/pine/writing-scripts). Pine Studio's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer. Recents is in builds newer than the last release.
 
 The button is greyed out when no market chart is focused. On a line chart only Volume is offered of the native indicators, and scripts are not.

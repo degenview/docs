@@ -12,7 +12,7 @@ Every script needs a `//@version=6` line, normally the first. See [What Pine sup
 
 ## The script picker
 
-Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the picker. It is the same one charts use for [indicators](/charts/indicators), and it opens on **My scripts** with the script in the editor selected. The large picker is in builds newer than the last release; earlier builds show a drop-down list.
+Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the picker. It is the same one charts use for [indicators](/charts/indicators), and it marks the script in the editor with **In editor**. It starts on **My scripts**, then reopens on the sidebar entry you chose last. The large picker is in builds newer than the last release; earlier builds show a drop-down list.
 
 ![The script picker in Pine Studio](/images/pine/script-picker.png)
 
