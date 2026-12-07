@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (nine currency pairs) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
