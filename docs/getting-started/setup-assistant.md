@@ -24,7 +24,7 @@ Each step is optional. A step shows what it gives you under **What you get**, th
 | **CoinMarketCap** | The Fear and Greed and Altcoin Season charts. These work without a key; a key only raises the request limits. | Free Basic plan, optional |
 | **SEC EDGAR** | Earnings dates on US stock charts and company filings in the Financials window. It asks for an email address, which goes to sec.gov and nowhere else. The SEC doesn't check it, so a made-up one works too. | Free, no account |
 | **iCloud Sync** | Watchlists, layouts, drawings, templates, scripts, portfolios and paper-trading accounts, the same on every Mac. API keys are never synced. Shown only on Mac builds that include iCloud Sync. | Free with your Apple Account |
-| **Import from TradingView** | Brings layouts, drawings, watchlists and scripts over from the TradingView app. Shown only when DegenView finds TradingView data on this computer. | Free, and you choose what to import first |
+| **Import from TradingView** | Brings layouts, drawings, watchlists and scripts over from the TradingView app. Shown only when the TradingView app is on this computer. | Free, and you choose what to import first |
 
 Each step has a longer page: see [Data sources & API keys](/markets/data-sources), [Forex](/markets/forex), [US stock events & financials](/markets/us-stocks) and [iCloud Sync](/settings/icloud-sync).
 
@@ -40,7 +40,7 @@ Each step has a longer page: see [Data sources & API keys](/markets/data-sources
 
 Steps that are already set up are skipped as you go forward, but they are still listed on the welcome page, in the progress bar at the top and in the summary. Click any of them to review it. The progress bar shows one mark per step: green once set up, gray when passed over.
 
-**Import from TradingView** is always the last step, because it brings a whole account over and is best done once the rest is ready. Its button, **Choose What to Import**, closes the assistant and opens the import over your current chart tab.
+**Import from TradingView** is always the last step, because it brings a whole account over and is best done once the rest is ready. Its button, **Choose What to Import**, closes the assistant and opens the import over your current chart tab. DegenView reads TradingView's data only after you choose to import: the assistant itself only checks that the app is there.
 
 The last page, **You're All Set**, lists each step as **Set up**, **Skipped** or **Not now**. Click one that is not set up to go back to it.
 
