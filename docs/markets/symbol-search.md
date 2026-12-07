@@ -83,14 +83,17 @@ Yahoo Finance charts these with no key. The **Futures** tab lists the futures, a
 | --- | --- | --- |
 | Metals and energy | `GC=F` gold, `SI=F` silver, `HG=F` copper, `PL=F` platinum, `PA=F` palladium, `CL=F` WTI crude, `BZ=F` Brent crude, `NG=F` natural gas | Sunday 18:00 to Friday 17:00, closed 17:00 to 18:00 each day |
 | Index futures | `ES=F` S&P 500, `NQ=F` Nasdaq 100, `YM=F` Dow, `RTY=F` Russell 2000 | The same |
+| US Treasuries | `ZT=F` 2-year, `ZF=F` 5-year, `ZN=F` 10-year note, `ZB=F` 30-year bond | The same |
 | Grains | `ZC=F` corn, `ZW=F` Chicago wheat, `KE=F` KC wheat, `ZS=F` soybeans, `ZM=F` soybean meal, `ZL=F` soybean oil | Sunday to Friday, 20:00 to 08:45 and 09:30 to 14:20 |
-| Currency pairs | `EURUSD=X`, `GBPUSD=X`, `AUDUSD=X`, `NZDUSD=X`, `USDJPY=X`, `USDCAD=X`, `USDCHF=X`, `EURGBP=X`, `EURJPY=X` | Sunday 17:00 to Friday 17:00 |
+| Currency pairs | All 28 pairs of USD, EUR, GBP, JPY, CHF, AUD, NZD and CAD, written the usual way round: `EURUSD=X`, `GBPJPY=X`, `AUDNZD=X` | Sunday 17:00 to Friday 17:00 |
 
 Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. Other futures, pairs and single contract months are not listed.
 
 - A future is the front month, which Yahoo rolls to the next contract by itself.
 - **Futures prices arrive about 10 minutes late**, and are [marked](#delayed-prices) as such. A future also reads as open, and its bar countdown runs, for 10 minutes after the market shuts.
 - Grains are priced in US cents, except soybean meal, which is in dollars.
+- Treasury prices are written as decimals, not in thirty-seconds: `105.84375` is 105 and 27/32.
+- Around the time Yahoo moves a future to its next contract month, its daily candles can stay on the old month for a few weeks while the intraday candles and the price are already on the new one. The two then differ.
 - Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
 - Currency pairs have no volume. Grains have it on intraday candles only.
 - A currency pair's daily candle is Yahoo's own, which starts at midnight UTC in winter, not at 17:00 New York.
