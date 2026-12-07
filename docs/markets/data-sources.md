@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (nine currency pairs) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -19,7 +19,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
-| **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Charts, search and watchlists take US stocks, ETFs and [eleven US indices](/markets/symbol-search#indices): other exchanges (`.L`, `.DE`) and currencies are refused. [Scripts can read the same indices](/pine/language#us-indices). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
+| **Yahoo Finance** | Stocks, Indices, Futures, Forex | US stocks and ETFs, [futures and currency pairs](/markets/symbol-search#futures-and-currency-pairs), no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Stock prices include pre and post market. Charts, search and watchlists take US stocks, ETFs, [eleven US indices](/markets/symbol-search#indices) and a fixed list of futures and currency pairs: other exchanges (`.L`, `.DE`) are refused. [Scripts can read the same indices](/pine/language#us-indices). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
 | **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account. See [Forex](/markets/forex#oanda). |
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
@@ -27,7 +27,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote. CoinGecko and Tiingo have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 

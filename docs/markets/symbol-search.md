@@ -22,7 +22,7 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, and the currencies and metals of [biquote](/markets/data-sources#biquote) (newer builds). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices) and [**Futures**](#futures-and-currency-pairs)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
@@ -74,6 +74,29 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 - There are no candles on exchange holidays.
 - The watchlist and search show the market as open during those hours.
 - **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
+
+## Futures and currency pairs
+
+Yahoo Finance charts these with no key. The **Futures** tab lists the futures, and the currency pairs are under **Forex**.
+
+| Group | Symbols | Trading hours (New York) |
+| --- | --- | --- |
+| Metals and energy | `GC=F` gold, `SI=F` silver, `HG=F` copper, `PL=F` platinum, `PA=F` palladium, `CL=F` WTI crude, `BZ=F` Brent crude, `NG=F` natural gas | Sunday 18:00 to Friday 17:00, closed 17:00 to 18:00 each day |
+| Index futures | `ES=F` S&P 500, `NQ=F` Nasdaq 100, `YM=F` Dow, `RTY=F` Russell 2000 | The same |
+| Grains | `ZC=F` corn, `ZW=F` Chicago wheat, `KE=F` KC wheat, `ZS=F` soybeans, `ZM=F` soybean meal, `ZL=F` soybean oil | Sunday to Friday, 20:00 to 08:45 and 09:30 to 14:20 |
+| Currency pairs | `EURUSD=X`, `GBPUSD=X`, `AUDUSD=X`, `NZDUSD=X`, `USDJPY=X`, `USDCAD=X`, `USDCHF=X`, `EURGBP=X`, `EURJPY=X` | Sunday 17:00 to Friday 17:00 |
+
+Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. Other futures, pairs and single contract months are not listed.
+
+- A future is the front month, which Yahoo rolls to the next contract by itself.
+- **Futures prices arrive about 10 minutes late**, and DegenView does not [mark](#delayed-prices) them.
+- Grains are priced in US cents, except soybean meal, which is in dollars.
+- Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
+- Currency pairs have no volume. Grains have it on intraday candles only.
+- A currency pair's daily candle is Yahoo's own, which starts at midnight UTC in winter, not at 17:00 New York.
+- They have no company events or pre and post market price, and cannot be added to a [portfolio](/portfolio/transactions).
+
+A watchlist imports one as `YAHOO:GC=F`.
 
 ## Delayed prices
 
