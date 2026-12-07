@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -22,11 +22,12 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Yahoo Finance** | Stocks | US stocks and ETFs, no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Prices include pre and post market. Charts, search and watchlists take US stocks, ETFs and [eleven US indices](/markets/symbol-search#indices): other exchanges (`.L`, `.DE`) and currencies are refused. [Scripts can read the same indices](/pine/language#us-indices). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
 | **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account. See [Forex](/markets/forex#oanda). |
+| **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance and Oanda. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote. CoinGecko and Tiingo have none. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -60,9 +61,30 @@ What to know:
 - A numbered pair added from a [watchlist import](/markets/watchlists#import-format) rather than from search is shown by its number.
 - Importing from TradingView does not match Hyperliquid symbols.
 
+## biquote
+
+::: info Newer builds
+biquote is in builds newer than the last release.
+:::
+
+[biquote](https://biquote.io) puts currencies, metals, oil, stock indices, US shares, crypto and Turkish bazaar gold in one source, with no key and nothing to set up. Search for `eurusd`, `gold`, `us500` or `apple`; each result sits under the tab for its kind. In a [watchlist import](/markets/watchlists#import-format) write `BIQUOTE:EURUSD`.
+
+What to know:
+
+- Its prices are indicative: collected from third parties, not an exchange's, and they can differ from other sources.
+- Its candles do not all line up with TradingView's: a currency, metal or index day ends at midnight UTC, not 5 pm New York, 4h candles start on UTC hours, share candles include early trading, and some days are missing from share history.
+- History is short. It keeps about 300 one-minute candles, a week of hourly ones and 500 days. A weekly chart has about 70 candles, and there is nothing older to scroll to.
+- Candles come in 1m, 5m, 15m, 30m, 1h, 4h and 1D; longer ones are built from these.
+- Prices stream into charts and watchlists, one or two a second for a busy market. A chart's forming candle moves with them; its volume, and each new candle, come with the refresh every few seconds.
+- Volume on its `USDT` markets is the amount traded, in USDT. On every other market it counts how often the price changed, not how much was traded.
+- biquote publishes no market hours, so the countdown to the bar's close shows only while biquote says the market is open.
+- A [paper order](/trading/paper-trading) does not fill on a price whose last tick is more than 30 seconds old. Its shares trade in whole shares.
+- A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
+- Crypto and share tokens written with `USDT` (such as `BTCUSDT` or `AAPLUSDT`) are listed under **Crypto**.
+
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. Coinbase, OKX, Kraken, Bybit (spot), Bitget, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 
@@ -78,7 +100,7 @@ Without keys, Alpaca's results in the **Stocks** section say **Set up Alpaca bef
 
 ## Set up forex
 
-Tiingo needs a free token, and Oanda needs an account. See [Forex, metals & index CFDs](/markets/forex).
+Tiingo needs a free token, and Oanda needs an account; [biquote](#biquote) needs neither. See [Forex, metals & index CFDs](/markets/forex).
 
 ## SEC EDGAR for company data
 
