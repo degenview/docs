@@ -29,7 +29,7 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. The **×** on its right hides the card for good. It still appears when you search Alpaca itself (`ALPACA:AAPL`, or Alpaca in the venue menu), because Alpaca finds nothing without keys. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
