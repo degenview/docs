@@ -1,19 +1,31 @@
 # Linked charts
 
-When a tab has several charts, linking keeps them looking at the same stretch of time. Pan or zoom one, and the others follow. You can also give each chart its own timeframe.
+When a tab has several charts, linking keeps them looking at the same stretch of time. Pan or zoom one, and the others follow. You can also keep them on one market, or give each chart its own timeframe.
 
 ## How to use it
 
-1. Put two or more market charts in one tab. The link button appears on the left tool strip, below the drawing tools and behind its own divider. With fewer than two market charts it is not shown.
-2. Click the link button. The **Link charts** popover opens.
-3. Switch on what you want to share:
+1. Put two or more market charts in one tab.
+2. Click **Chart grid** in the toolbar, right of the layout name. **Link charts** is the second column of the menu. With fewer than two market charts it is not shown.
+3. Switch on what you want to share (the **?** beside each switch says what it does):
+   - **Sync symbol**: all charts show the same market. See [The same market](#the-same-market).
    - **Sync timeframe**: all charts show the same timeframe. See [Different timeframes](#different-timeframes).
    - **Sync horizontal position**: panning one chart moves the others to the same point in time.
    - **Sync zoom level**: zooming one chart adjusts the others.
 
-All switches start on. **Vertical scales remain independent**, so each chart keeps its own price range.
+**Sync symbol** starts off; the other switches start on. **Vertical scales remain independent**, so each chart keeps its own price range.
 
-![Link charts popover on the tool strip, with Sync timeframe as its first switch](/images/charts/linked-charts.png)
+![The Chart grid menu: chart counts on the left, the Link charts switches on the right](/images/charts/linked-charts.png)
+
+## The same market
+
+Switch **Sync symbol** on to look at one market in several ways, for example with different chart types, indicators or timeframes.
+
+- Turning it on puts every chart on the selected chart's market at once.
+- After that, a market you pick in the [symbol search](/markets/symbol-search), click in a [watchlist](/markets/watchlists) or receive from a linked tab goes to all of them.
+- Each chart keeps its own chart type, indicators and scripts, except on a market that takes none, such as a prediction market. Drawings belong to their market.
+- One **Undo** takes all charts back.
+- A chart you add keeps the market you added it with, until the next change.
+- Portfolio cards and CoinMarketCap gauges never change.
 
 ## Different timeframes
 
@@ -36,13 +48,13 @@ Position and zoom linking work across timeframes, because charts are matched by 
 ## What to expect
 
 - Charts are matched by time, not by bar count, so each one shows the same dates even when their history differs in length.
-- Switching an option on moves nothing straight away. The charts line up at your next pan or zoom.
+- Switching position or zoom linking on moves nothing straight away. The charts line up at your next pan or zoom.
 - The settings are saved with the layout, and changing them marks the layout as changed. See [Layouts](/workspace/layouts).
 - Portfolio cards are ignored.
 
 ## Charts that are not linked
 
-Renko, Kagi, Line Break, Point & Figure and Range charts have no shared time axis. The popover lists them as **Not linked** and leaves them alone. See [Chart types](/charts/chart-types).
+Renko, Kagi, Line Break, Point & Figure and Range charts have no shared time axis. The menu lists them under **Time not linked**, and panning or zooming leaves them alone. See [Chart types](/charts/chart-types).
 
 ## The shared crosshair
 
