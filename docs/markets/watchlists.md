@@ -51,10 +51,14 @@ The details panel shows the market's logo and the day's volume against its 30-da
 
 While the US stock market's regular session is shut, a stock has two prices:
 
-- **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, violet after the close.
+- **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
 
 Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. Candles still cover the regular session only.
+
+::: info Newer builds
+US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York is marked **Overnight** (**Night** on the price axis), with a violet dot, and its change is counted from the last regular close.
+:::
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
 
