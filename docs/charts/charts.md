@@ -73,6 +73,30 @@ Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a ti
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 
+## Extended and overnight hours
+
+An intraday chart of a US stock can show trading outside the regular session.
+
+1. Click **RTH** in the bottom right corner of the chart, where the price axis meets the time axis. You can also right-click the chart or the time axis and open **Trading session**.
+2. Pick the hours:
+
+| Session | New York time | Data from |
+| --- | --- | --- |
+| **Regular** | 09:30 to 16:00 | any stock source |
+| **Extended** | 04:00 to 20:00 | Alpaca, Yahoo |
+| **24 hours** | 20:00 to 20:00 | Alpaca |
+| **23 hours** | 21:00 to 20:00 | Alpaca |
+
+The button then reads **ETH**, **24h** or **23h**, and the bars outside the regular session get a tinted background: orange before the open, blue after the close, purple at night.
+
+![A stock chart showing extended hours, with the trading session menu open](/images/charts/extended-hours.png)
+
+- Each chart keeps its own choice.
+- Daily and longer timeframes always show the regular session, and have no button.
+- Yahoo reports no volume outside regular hours, and has no night.
+- On Alpaca's free plan, bars outside regular hours are 15 minutes late.
+- A [Pine script](/pine/using-scripts) on such a chart sees the same bars, and `syminfo.session` reads `extended`.
+
 ## Crosshair
 
 The pointer draws a crosshair. In a tab with several charts the others show its vertical line too, as [Linked charts](./linked-charts.md#the-shared-crosshair) describes. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.

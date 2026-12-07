@@ -54,7 +54,7 @@ While the US stock market's regular session is shut, a stock has two prices:
 - **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
 
-Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. Candles still cover the regular session only.
+Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. The candles cover the regular session unless the chart shows [extended or overnight hours](/charts/charts#extended-and-overnight-hours), where the candles carry the price themselves and there is no second tag.
 
 US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York is marked **Overnight** (on the price axis too), with a purple dot, and its change is counted from the last regular close.
 
