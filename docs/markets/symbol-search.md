@@ -89,7 +89,7 @@ Yahoo Finance charts these with no key. The **Futures** tab lists the futures, a
 Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. Other futures, pairs and single contract months are not listed.
 
 - A future is the front month, which Yahoo rolls to the next contract by itself.
-- **Futures prices arrive about 10 minutes late**, and DegenView does not [mark](#delayed-prices) them.
+- **Futures prices arrive about 10 minutes late**, and are [marked](#delayed-prices) as such. A future also reads as open, and its bar countdown runs, for 10 minutes after the market shuts.
 - Grains are priced in US cents, except soybean meal, which is in dollars.
 - Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
 - Currency pairs have no volume. Grains have it on intraday candles only.
@@ -100,7 +100,7 @@ A watchlist imports one as `YAHOO:GC=F`.
 
 ## Delayed prices
 
-Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX`. DegenView marks them:
+Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. DegenView marks them, here with the 15 minutes of an index:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
@@ -109,7 +109,7 @@ Yahoo Finance publishes some indices about 15 minutes late: `^RUT`, `^NYA`, `^OE
 
 ![The Russell 2000 on a chart and in the watchlist, marked as 15 minutes delayed](/images/markets/delayed-index.png)
 
-A chart hides its marks during [replay](/trading/replay). [Price alerts](/alerts/price-alerts) and [script alerts](/alerts/script-alerts) on these indices fire when the late price arrives, so about 15 minutes after the market traded it. A [paper account](/trading/paper-trading) fills an order at the late price. Other markets carry no mark. That includes [Alpaca](/markets/us-stocks), whose label already names its feed.
+A chart hides its marks during [replay](/trading/replay). [Price alerts](/alerts/price-alerts) and [script alerts](/alerts/script-alerts) on these markets fire when the late price arrives, so 10 or 15 minutes after the market traded it. A [paper account](/trading/paper-trading) fills an order at the late price. Other markets carry no mark. That includes [Alpaca](/markets/us-stocks), whose label already names its feed.
 
 ## The detail panel
 
