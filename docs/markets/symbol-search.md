@@ -92,7 +92,7 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 - A future is the front month, which Yahoo rolls to the next contract by itself.
 - **Futures prices arrive about 10 minutes late**, and are [marked](#delayed-prices) as such. A future also reads as open, and its bar countdown runs, for 10 minutes after the market shuts.
 - Grains are priced in US cents, except soybean meal, which is in dollars.
-- Treasury prices are written as decimals, not in thirty-seconds: `105.84375` is 105 and 27/32.
+- Treasury prices are written as decimals to five places, not in thirty-seconds: `105.84375` is 105 and 27/32.
 - Around the time Yahoo moves a future to its next contract month, its daily candles can stay on the old month for a few weeks while the intraday candles and the price are already on the new one. The two then differ.
 - Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
 - Currency pairs have no volume. Grains have it on intraday candles only.
