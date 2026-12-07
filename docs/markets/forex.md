@@ -1,6 +1,6 @@
 # Forex, metals & index CFDs
 
-DegenView charts forex from two sources that need your own token or account. Newer builds also have [biquote](/markets/data-sources#biquote), which needs neither. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, which Oanda does not open in every country. They are separate markets: the same pair from each is two different charts.
+DegenView charts forex from two sources that need your own token or account. Newer builds also have [biquote](/markets/data-sources#biquote), which needs neither. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, and its API is only available with accounts from some countries (see [Oanda](#oanda)). They are separate markets: the same pair from each is two different charts.
 
 ## Set up Tiingo
 
@@ -112,6 +112,8 @@ Price alerts and [paper trading](/trading/paper-trading) do not act on a Stale T
 ## Oanda
 
 Oanda serves the same kinds of markets and needs your own Oanda account.
+
+Oanda's API is only available with accounts from the US, Canada, the UK, Australia, Singapore and Japan, practice accounts included. Oanda's EU and Global Markets accounts don't have it: use Tiingo instead.
 
 1. In Oanda's Account Management, open **Personal Access Tokens** and generate a token.
 2. Open **Settings ▸ Oanda**, choose the **Environment** (**Live** or **Practice**; a token works only where it was made), then enter **Account ID** and **Access Token**.
