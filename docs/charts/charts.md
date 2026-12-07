@@ -80,6 +80,8 @@ An intraday chart of a US stock can show trading outside the regular session.
 1. Click **RTH** in the bottom right corner of the chart, where the price axis meets the time axis. You can also right-click the chart or the time axis and open **Trading session**.
 2. Pick the hours:
 
+![The session menu of a Yahoo chart, with Extended selected](/images/charts/session-menu.png)
+
 | Session | New York time | Data from |
 | --- | --- | --- |
 | **Regular** | 09:30 to 16:00 | any stock source |
@@ -87,12 +89,15 @@ An intraday chart of a US stock can show trading outside the regular session.
 | **24 hours** | 20:00 to 20:00 | Alpaca |
 | **23 hours** | 21:00 to 20:00 | Alpaca |
 
+On a Yahoo chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings belong to the data source, so those made on the Yahoo chart stay with it; Undo takes you back.
+
 The button then reads **ETH**, **24h** or **23h**, and the bars outside the regular session get a tinted background: orange before the open, blue after the close, purple at night.
 
-![A stock chart showing extended hours, with the trading session menu open](/images/charts/extended-hours.png)
+![A stock chart showing extended hours, tinted before the open and after the close](/images/charts/extended-hours.png)
 
 - Each chart keeps its own choice.
 - Daily and longer timeframes always show the regular session, and have no button.
+- Point at a session in the menu to see its hours.
 - Yahoo reports no volume outside regular hours, and has no night.
 - On Alpaca's free plan, bars outside regular hours are 15 minutes late.
 - A [Pine script](/pine/using-scripts) on such a chart sees the same bars, and `syminfo.session` reads `extended`.
