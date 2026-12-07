@@ -35,7 +35,7 @@ Each step has a longer page: see [Data sources & API keys](/markets/data-sources
 
 **Get Started** opens the first step. On each step you can:
 
-- fill in the form and save it. The step turns green and **Continue** takes you on, or
+- fill in the form: it saves as you type, the step turns green and **Continue** takes you on, or
 - click **Skip** to leave it for later, or
 - click **Back** to return to the page you just saw.
 
