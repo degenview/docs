@@ -88,7 +88,7 @@ The whole crypto market, as TradingView lists it under `CRYPTOCAP`. The **Indice
 | `ETH.D` | Ether's share of the whole | percent |
 | `USDT.D` | Tether's share of the whole | percent |
 
-Type the ticker (`TOTAL`, `BTC.D`) or a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. A cap is drawn as a whole number of dollars (`1,729,000,000,000`), a dominance as a percent with two decimals.
+Type the ticker (`TOTAL`, `BTC.D`) or a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its dollar markets first. A cap is drawn as a whole number of dollars (`1,729,000,000,000`), a dominance as a percent with two decimals.
 
 - The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
 - Candles come in any length that is a whole number of 5 minutes, from **5m** up. **1m** and seconds are not offered.
