@@ -77,7 +77,7 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 
 ## Crypto market caps
 
-The whole crypto market, as TradingView lists it under `CRYPTOCAP`. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All** and **Indices** (not under **Crypto**, which lists markets you can trade). No key is needed.
+The whole crypto market, as TradingView lists it under `CRYPTOCAP`, from CoinMarketCap's whole market, so the figures are close to TradingView's (which count its top 125 coins) but not the same. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All**, **Crypto** and **Indices**. No key is needed.
 
 | Symbol | What it is | Unit |
 | --- | --- | --- |
@@ -92,10 +92,10 @@ Type the ticker (`TOTAL`, `BTC.D`) or a word of the name (`dominance`, `tether`)
 
 - The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
 - Candles come in any length that is a whole number of 5 minutes, from **5m** up. **1m** and seconds are not offered.
-- A candle that has closed is made of CoinMarketCap's readings at 5 minutes, hourly or daily, whichever divides the length; a closed day has only the daily reading or readings of that UTC day, so its high and low come from few samples. The candle still open is built from every reading since it began, so its high, low and close move with the market.
+- Each candle is built from the finest readings that cover it, never from two kinds: the newest week or two from 5-minute readings, the weeks before that (to about eleven weeks) from hourly ones, and older days from CoinMarketCap's daily snapshot reading or readings of that UTC day, so an old day's high and low come from few samples. A candle keeps how it was built when it closes and when you restart, so its high and low do not change at the close.
 - There is no volume, and the charts refresh slowly: the site is asked about once a second at most.
 - They take indicators and [price alerts](/alerts/price-alerts), and can be put in a [watchlist](/markets/watchlists). They cannot be traded on [paper](/trading/paper-trading) or added to a [portfolio](/portfolio/transactions).
-- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView matches `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`; its other tickers, such as `USDC.D`, are not matched.
+- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView offers `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D` as **Not the same figure**: TradingView's are made of its top 125 coins and DegenView's of CoinMarketCap's whole market, so the levels are close, not equal, and a drawing placed on one can land a little off on the other. Its other tickers, such as `USDC.D`, are not matched.
 - [Scripts can read them](/pine/language#crypto-market-caps-and-exchange-prefixes) as `CRYPTOCAP:TOTAL` or just `TOTAL`.
 
 ## Futures and currency pairs
