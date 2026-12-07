@@ -7,14 +7,14 @@ The Setup Assistant is a short guide to the keys, accounts and permissions that 
 ## When it opens
 
 - **First launch.** The assistant opens once, on a fresh install, with a welcome page listing every step.
-- **When something new needs setting up.** If an update adds a step you have not set up, the assistant opens again with only that step, headed **Something New to Set Up**. A step you already set up, or that your environment variables already cover, does not bring it back.
+- **When something new needs setting up.** If an update adds a step you have not set up, the assistant opens again with only the new steps: one new step appears on its own, marked **New in DegenView**, and several are introduced under **Something New to Set Up**. A step you already set up, or that your environment variables already cover, does not bring it back.
 - **When you ask for it.** Open it any time (see [Opening it again](#opening-it-again)). It then lists every step, headed **Setup Assistant**.
 
 Closing it any way (Esc, **Set Up Later**, **Not Now** or **Done**) is fine and it does not ask again for that step. Clicking beside the sheet does not close it.
 
 ## The steps
 
-Each step is optional. A step shows what it gives you under **What you get**, then the same form as its page in Settings, then how to get the key.
+Each step is optional. A step shows what it gives you under **What you get**, then how to get the key, then the same form as its page in Settings.
 
 | Step | What it unlocks | Cost |
 | --- | --- | --- |
