@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -91,7 +91,7 @@ Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stre
 
 Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
 
-1. Open **Settings ▸ Alpaca**. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
+1. Open **Settings ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
 2. Paste **API Key ID** and **Secret Key**, then click **Save**. The badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
 

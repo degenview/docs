@@ -68,6 +68,6 @@ Right-click it and choose **Rename**. Clearing the name goes back to its text or
 
 ## From TradingView
 
-**Import from TradingView** (in the layout menu and on a new tab) brings over the groups in TradingView's Object tree, nested as they were, and the names you gave drawings. TradingView must have shown the layout on this computer recently.
+**Import from TradingView** (in the layout menu and on a new tab, and as the last step of the [Setup Assistant](/getting-started/setup-assistant)) brings over the groups in TradingView's Object tree, nested as they were, and the names you gave drawings. TradingView must have shown the layout on this computer recently.
 
 ## On other computers
