@@ -35,6 +35,18 @@ Pattern and wave tools never find patterns, check rules or call a pattern valid 
 
 **Long position** and **Short position** show a target and a stop around an entry, with the profit, loss and reward over risk. They are labelled "(hypothetical)". Settings are account (default 1,000), lot, risk (default 25 % of the account), leverage, **Compact stats** and **Always show stats**. To trade for real, use [Paper trading](/trading/paper-trading).
 
+![A long position closed at its target on BTCUSDT](/images/drawings/position-progress.png)
+
+A position also shows how the trade would have gone on the candles within its time span:
+
+- It starts at the first candle that trades at the entry price. The middle label then reads **Open P&L** or **Closed P&L**, and the move from the entry is shaded.
+- The first target or stop reached after that closes it. A candle that reaches both counts as the stop.
+- On the entry candle a stop always counts. A target counts only if the candle shows the price got there after the entry.
+- **P&L: —** means there is nothing to say yet: the price has not reached the entry, or the drawing starts before the loaded history.
+- A candle that opened before the drawing starts is not counted, so a longer timeframe can show a different result.
+
+Positions and forecasts are judged on the market's own prices, also on Heikin Ashi, Renko and the other price-based [chart types](/charts/chart-types).
+
 **Position forecast** draws an arrow from a source to a target. It says Success or Failure once the bars you have show which happened.
 
 ### Bars pattern, Ghost feed and Sector

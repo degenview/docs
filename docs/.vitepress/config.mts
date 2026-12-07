@@ -57,6 +57,7 @@ export default defineConfig({
         items: [
           { text: 'Introduction', link: '/getting-started/introduction' },
           { text: 'Installation', link: '/getting-started/installation' },
+          { text: 'Setup Assistant', link: '/getting-started/setup-assistant' },
           { text: 'A quick tour', link: '/getting-started/quick-tour' },
         ],
       },

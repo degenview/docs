@@ -67,7 +67,7 @@ Types, enums and methods work the same way. A library's type is written with the
 
 ## Libraries in the editor and tools
 
-- Right-click a library in the list for **Rename**, **Duplicate**, **Export…** and **Delete**. **Add to Chart** and **Create Alert** are not offered, and libraries do not appear in the indicator picker.
+- Right-click a library in the [script picker](/pine/writing-scripts#the-script-picker) for **Rename**, **Duplicate**, **Export…** and **Delete**. **Add to Chart** and **Create Alert** are not offered, and libraries do not appear in a chart's indicator picker.
 - The [debugger](/pine/debugger-profiler) steps over library functions instead of into them.
 - A `log.*()` call inside a library is labelled with the library's name in the **Logs** tab. Open it to go to the line in the library.
 - Imports work in the preview, on charts, in alerts and over [MCP](/mcp/setup).

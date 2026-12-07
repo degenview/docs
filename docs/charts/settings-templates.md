@@ -45,6 +45,7 @@ Right-click the empty plot for:
 - **Copy price**, **Paste**, and **Add alert on** the symbol at that price
 - Order tickets at that price. They only open the paper ticket and send nothing. See [Paper trading](/trading/paper-trading).
 - **Lock vertical cursor line by time**
+- **Duplicate chart** and, when the tab has more than one, **Remove chart**
 - **Table view** and **Object tree**
 - **Chart template** ▸ saved templates, presets, **Save current as template…**, **Manage templates…**, **Reset to default**
 - **Remove N drawings**, **Remove N indicators**, and **Settings…**

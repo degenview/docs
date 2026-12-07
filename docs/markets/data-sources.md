@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 ## Providers
 
@@ -22,7 +22,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **Alpaca (IEX)** | Stocks | US stocks and ETFs on Alpaca's free IEX feed. Needs keys. IEX is a single exchange, so volume can be lower than consolidated figures. |
 | **Yahoo Finance** | Stocks, Indices, Futures, Forex | US stocks and ETFs, [futures and currency pairs](/markets/symbol-search#futures-and-currency-pairs), no key. Candles come in 1m, 5m, 15m, 30m and daily and fold into the rest; 1-minute history reaches back about 29 days and 5 to 30 minutes about 59 days. Stock prices include pre and post market. Charts, search and watchlists take US stocks, ETFs, [eleven US indices](/markets/symbol-search#indices) and a fixed list of futures and currency pairs: other exchanges (`.L`, `.DE`) are refused. [Scripts can read the same indices](/pine/language#us-indices). Indices have no pre and post market; the VIX has [longer hours](/markets/symbol-search#vix-hours) of its own. Not an official feed, so Yahoo may slow or refuse requests. Earnings and dividends on stock charts still need Alpaca keys and a SEC EDGAR address. |
 | **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
-| **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account. See [Forex](/markets/forex#oanda). |
+| **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account from the US, Canada, the UK, Australia, Singapore or Japan; EU and Global Markets accounts don't have the API. See [Forex](/markets/forex#oanda). |
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
@@ -91,7 +91,7 @@ Binance, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo and Hyperliquid stre
 
 Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
 
-1. Open **Settings ▸ Alpaca**. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
+1. Open **Settings ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
 2. Paste **API Key ID** and **Secret Key**, then click **Save**. The badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
 
