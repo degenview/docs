@@ -27,6 +27,7 @@ DegenView gets candles and quotes straight from public market-data providers. Mo
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
+| **CRYPTOCAP** | Indices | The [crypto market caps](/markets/symbol-search#crypto-market-caps) `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`, from CoinMarketCap's website data: no key, not an official feed. Candles from 5m up, no volume, no older history to scroll back to, and a chart refreshes slowly. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
 Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Oanda and biquote. CoinGecko and Tiingo have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.

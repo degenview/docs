@@ -53,7 +53,7 @@ The **Indices** tab lists these US indices from Yahoo Finance before you type an
 
 ![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
 
-Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
+Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. The tab also lists the [crypto market caps](#crypto-market-caps) under a second heading, **Crypto market cap**. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
 
 An index is a number, not something you own:
 
@@ -74,6 +74,29 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 - There are no candles on exchange holidays.
 - The watchlist and search show the market as open during those hours.
 - **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
+
+## Crypto market caps
+
+The whole crypto market, as TradingView lists it under `CRYPTOCAP`. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All** and **Indices** (not under **Crypto**, which lists markets you can trade). No key is needed.
+
+| Symbol | What it is | Unit |
+| --- | --- | --- |
+| `TOTAL` | The market cap of every crypto asset | US dollars |
+| `TOTAL2` | The same without Bitcoin | US dollars |
+| `TOTAL3` | The same without Bitcoin and Ether | US dollars |
+| `BTC.D` | Bitcoin's share of the whole | percent |
+| `ETH.D` | Ether's share of the whole | percent |
+| `USDT.D` | Tether's share of the whole | percent |
+
+Type the ticker (`TOTAL`, `BTC.D`) or a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. A cap is drawn as a whole number of dollars (`1,729,000,000,000`), a dominance as a percent with two decimals.
+
+- The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
+- Candles come in any length that is a whole number of 5 minutes, from **5m** up. **1m** and seconds are not offered.
+- A candle that has closed is made of CoinMarketCap's readings at 5 minutes, hourly or daily, whichever divides the length; a closed day has only the daily reading or readings of that UTC day, so its high and low come from few samples. The candle still open is built from every reading since it began, so its high, low and close move with the market.
+- There is no volume, and the charts refresh slowly: the site is asked about once a second at most.
+- They take indicators and [price alerts](/alerts/price-alerts), and can be put in a [watchlist](/markets/watchlists). They cannot be traded on [paper](/trading/paper-trading) or added to a [portfolio](/portfolio/transactions).
+- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView matches `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`; its other tickers, such as `USDC.D`, are not matched.
+- [Scripts can read them](/pine/language#crypto-market-caps-and-exchange-prefixes) as `CRYPTOCAP:TOTAL` or just `TOTAL`.
 
 ## Futures and currency pairs
 
