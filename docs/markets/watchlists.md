@@ -57,7 +57,7 @@ While the US stock market's regular session is shut, a stock has two prices:
 Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. Candles still cover the regular session only.
 
 ::: info Newer builds
-US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York is marked **Overnight** (**Night** on the price axis), with a violet dot, and its change is counted from the last regular close.
+US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York is marked **Overnight** (on the price axis too), with a purple dot, and its change is counted from the last regular close.
 :::
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
