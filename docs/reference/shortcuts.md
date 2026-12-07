@@ -66,7 +66,7 @@ See [Charts and navigation](/charts/charts).
 | Action | macOS | Windows and Linux |
 |---|---|---|
 | New script | ⌘N | Ctrl+N |
-| Show or hide the script list | ⌃⌘S | Ctrl+B |
+| Open the script picker | ⌃⌘S | Ctrl+B |
 | Show or hide the preview chart | ⌥⌘P | Ctrl+Shift+P |
 | Find | ⌘F | Ctrl+F |
 | Find next, find previous | ⌘G, ⇧⌘G | F3 or Ctrl+G, Shift+F3 |
