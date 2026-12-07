@@ -1,16 +1,28 @@
 # Writing scripts
 
-Pine Studio has a script list, a code editor and a preview chart that re-runs your script as you type. A drawer under the preview shows the script's inputs, report, problems and logs.
+Pine Studio has a script picker, a code editor and a preview chart that re-runs your script as you type. A drawer under the preview shows the script's inputs, report, problems and logs.
 
 Every script needs a `//@version=6` line, normally the first. See [What Pine supports](/pine/language).
 
 ## Create and manage scripts
 
-1. Click **New Script** at the bottom of the list (⌘N, or Ctrl+N on Windows and Linux).
+1. Press ⌘N (Ctrl+N on Windows and Linux), or open the script picker and click **New Script**.
 2. Type a name. It cannot be empty, start with a period, contain `/`, `\` or `:`, or match another script.
 3. Write code in the editor, then press ⌘S (Ctrl+S on Windows and Linux) or click **Save**.
 
-The list groups scripts as **Favorites**, **Indicators**, **Strategies** and **Libraries**. Type in **Search name or source** to filter by name or code. Right-click a script for **Favorite**, **Rename**, **Duplicate**, **Show in Finder**, **Export…**, **Add to Chart**, **Create Alert** and **Delete**. Delete asks first, then moves the file to the Trash (on Windows and Linux, a Trash folder inside DegenView's data folder). **Export…** works on macOS only. **Add to Chart** and **Create Alert** are not offered for libraries.
+## The script picker
+
+Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the picker. It is the same one charts use for [indicators](/charts/indicators), and it marks the script in the editor with **In editor**. It starts on **My scripts**, then reopens on the sidebar entry you chose last. The large picker is in builds newer than the last release; earlier builds show a drop-down list.
+
+![The script picker in Pine Studio](/images/pine/script-picker.png)
+
+- The sidebar has **Favorites**, **Recents**, **My scripts**, **Indicators**, **Strategies** and **Libraries**, then **Overlays** and **Separate pane** for the bundled indicators, **Discover**, **All scripts** and the families.
+- Search looks through names and code.
+- Click a script and then **Open**, double-click it, or press Return.
+- The [bundled indicators](/charts/indicators#the-built-in-indicators) are listed too. They are read only, so **Edit a copy** saves a copy among your scripts and opens it. While you have not changed that copy, the button reads **Open your copy**.
+- The star adds a script to **Favorites**; press F to do the same.
+
+Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Show in Finder**, **Export…**, **Add to Chart**, **Create Alert** and **Delete**. Delete asks first, then moves the file to the Trash (on Windows and Linux, a Trash folder inside DegenView's data folder). **Export…** works on macOS only. **Add to Chart** and **Create Alert** are not offered for libraries.
 
 ## The editor
 
@@ -29,7 +41,7 @@ The editor shows a status line under the code: whether the script compiles, how 
 | Select all occurrences | ⌥F3 | Alt+F3 |
 | Add cursor above / below | ⌃⇧↑ / ⌃⇧↓ | Ctrl+Alt+↑ / ↓ |
 
-Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Show or hide the script list with ⌃⌘S (Ctrl+B), and the preview chart with ⌥⌘P (Ctrl+Shift+P). The **Left of Code**, **Above Code** and **Below Code** menu moves the preview.
+Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Open the [script picker](#the-script-picker) with ⌃⌘S (Ctrl+B), and show or hide the preview chart with ⌥⌘P (Ctrl+Shift+P). The **Left of Code**, **Above Code** and **Below Code** menu moves the preview.
 
 The editor shows a colour swatch next to fixed colours such as `color.red` or `#FF8800`. Click it to open a picker that rewrites the code.
 
