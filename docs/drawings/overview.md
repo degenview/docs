@@ -26,7 +26,7 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 | **Ruler** | Measures percent, price, time and bars between two points. It is temporary: it is not saved and not listed in the Object tree. |
 | **Zoom in** | Drag a rectangle to zoom to it. See [Charts & navigation](/charts/charts). |
 | **Magnet** | Cycles Off, Weak and Strong. Strong snaps to the open, high, low or close of the nearest bar. Weak snaps only when you are within 20 pixels. Hold ⌘ (Ctrl on Windows and Linux) to flip it for one placement. It does not affect brush strokes or moving a whole drawing. |
-| **Keep drawing** | On by default: the tool stays armed after each drawing. Turn it off to return to the crosshair each time. |
+| **Keep drawing** | Off by default: after a drawing the tool is put down and the cursor comes back. Turn it on to stay on the tool and draw several in a row. |
 | **Sync new drawings** | The globe. Sets how drawings you make from now on are [shared between charts](#sync-drawings-between-charts): click to cycle **in layout**, **globally** and **no sync**. |
 | **Lock all drawings** | Locks every drawing on the chart. |
 | **Hide all drawings** | Hides every drawing. This is not saved, so drawings reappear after a restart. |
