@@ -111,7 +111,7 @@ Yahoo Finance and Alpaca list options on US stocks and ETFs. Yahoo Finance needs
 
 ![The Options tab showing the chain of a stock, with expiry date, calls and puts](/images/markets/symbol-picker-options.png)
 
-The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes.
+The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes. It sends **IV** for only some contracts, so many rows have none.
 
 A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
 
