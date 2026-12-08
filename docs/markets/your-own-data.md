@@ -34,6 +34,8 @@ The data can be:
 
 Trades and prices also make candles of any length: change the chart type. Values can be negative. Where there is no data there is no candle: nothing is filled in.
 
+A symbol trades around the clock unless you choose other **Trading hours**, such as **US stock sessions**. Intraday charts then leave out what arrives while that market is closed.
+
 ### Figures published late
 
 An inflation figure describes January but is published in February. Under **Advanced options**, choose the **Publication time column** or **Published days after the date**. Charts, scripts, alerts and replay then show each value only from the day it was known, so a backtest cannot use a figure before it existed. A later revision shows from the day of the revision.
@@ -45,6 +47,8 @@ An inflation figure describes January but is published in February. Under **Adva
 3. **Test request**, then map the columns and symbols as for a file.
 
 `{since}` in the address is replaced with the time of the newest value you already have, so only new data is asked for. **Advanced options** has pages, headers, a request body and how often to check.
+
+If a long history comes in pages and the oldest rows come first, turn on **Oldest rows come first**: a read that is interrupted then goes on where it stopped. Leave it off for an API that gives the newest first.
 
 ![A web API request with a key in a header](/images/markets/own-data-web-api.png)
 
