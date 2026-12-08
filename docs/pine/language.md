@@ -36,7 +36,7 @@ These are the [same eleven indices you can chart](/markets/symbol-search#indices
 | Limit | Value |
 | --- | --- |
 | Script size | Up to 500,000 characters and 50,000 words and symbols |
-| Run time | 10 seconds per run |
+| Run time | 40 seconds per run |
 | Work per bar | 20 million operations |
 | Function call depth | 64 |
 
