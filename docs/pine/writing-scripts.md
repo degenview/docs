@@ -49,6 +49,8 @@ The editor shows a colour swatch next to fixed colours such as `color.red` or `#
 
 The preview starts on Binance BTCUSDT, 1D. Use the market picker to choose another crypto or stock market; stocks need Alpaca keys (see [Data sources](/markets/data-sources)). The preview refreshes every few seconds and never sends alerts.
 
+The preview runs your script over 5,000 bars. The history button beside the timeframe changes that to 20,000 or 99,000 bars. Older bars load a few thousand at a time and the script runs again as they arrive, so a long range takes a while to fill. Some sources hold less than you ask for (see [Charts & navigation](/charts/charts)); the [report](/pine/strategy-reports) shows the dates and the number of bars it covered. A heavy script over a long range can run out of time, which the **Problems** tab says.
+
 ## The drawer
 
 | Tab | What it shows |
