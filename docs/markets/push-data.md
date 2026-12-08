@@ -124,7 +124,7 @@ A new symbol needs a `kind`. Candles also need `resolution` (`1m`, `1h`, `1D`, â
 | `GET /v1/health` | Is DegenView listening? |
 | `GET /v1/schema` | JSON Schemas of the request bodies |
 | `GET /v1/symbols`, `GET /v1/symbols/{code}` | Your symbols and their descriptions |
-| `PUT /v1/symbols/{code}` | Adds a symbol or changes its description |
+| `PUT /v1/symbols/{code}` | Adds a symbol or changes its description (keeping data for fewer days needs the remove permission) |
 | `DELETE /v1/symbols/{code}` | Removes it and its data (needs the remove permission) |
 | `GET /v1/symbols/{code}/availability` | How much it holds, first and last time |
 | `POST /v1/observations` | Adds and corrects observations |

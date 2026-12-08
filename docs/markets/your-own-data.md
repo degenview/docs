@@ -15,7 +15,7 @@ Everything is set up under **Settings ▸ Data Sources ▸ Add a source**. Your 
 CSV, JSON, JSON Lines and Parquet.
 
 1. **Add a source ▸ Add a file…**, then **Choose file…**.
-2. **Columns:** check what DegenView read from the file: what the data is, which column holds the time and how it is written, and the time zone for times that name none. The preview shows the first rows as they will be stored.
+2. **Columns:** check what DegenView read from the file: what the data is, which column holds the time and how it is written, and the time zone for times that name none. The preview shows the first rows as they will be stored. Where a JSON file holds several lists, **Rows are in** picks the one to read.
 3. **Symbols:** choose the symbol and a name, then **Add**. The symbol cannot be changed later; the name can.
 
 Turn on **Follow changes to the file** and rows added to it appear on the chart a few seconds later. The file is only read, never changed.
@@ -44,7 +44,7 @@ An inflation figure describes January but is published in February. Under **Adva
 
 1. **Add a source ▸ Add a web API…** and paste the address. It may answer with JSON, JSON Lines or CSV.
 2. Choose the **Sign-in** if the API needs one. Keys are kept in your system's password storage and sent only to that server.
-3. **Test request**, then map the columns and symbols as for a file.
+3. **Test request**, then map the columns and symbols as for a file. If the answer holds several lists, such as prices beside volumes, choose one under **Rows are in**; add the address again for another.
 
 `{since}` in the address is replaced with the time of the newest value you already have, so only new data is asked for. **Advanced options** has pages, headers, a request body and how often to check.
 
