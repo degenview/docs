@@ -77,25 +77,26 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 
 ## Crypto market caps
 
-The whole crypto market, as TradingView lists it under `CRYPTOCAP`, from CoinMarketCap's whole market, so the figures are close to TradingView's (which count its top 125 coins) but not the same. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All**, **Crypto** and **Indices**. No key is needed.
+The crypto market as TradingView counts it under `CRYPTOCAP`: the 125 coins of the greatest market cap, so wrapped, staked and bridged tokens are left out. The figures are made from CoinMarketCap's data, so today's are within about 0.1 % of TradingView's. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All**, **Crypto** and **Indices**. No key is needed.
 
 | Symbol | What it is | Unit |
 | --- | --- | --- |
-| `TOTAL` | The market cap of every crypto asset | US dollars |
+| `TOTAL` | The market cap of the top 125 coins | US dollars |
 | `TOTAL2` | The same without Bitcoin | US dollars |
 | `TOTAL3` | The same without Bitcoin and Ether | US dollars |
-| `BTC.D` | Bitcoin's share of the whole | percent |
-| `ETH.D` | Ether's share of the whole | percent |
-| `USDT.D` | Tether's share of the whole | percent |
+| `BTC.D` | Bitcoin's share of `TOTAL` | percent |
+| `ETH.D` | Ether's share of `TOTAL` | percent |
+| `USDT.D` | Tether's share of `TOTAL` | percent |
 
-Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its own markets first, then its dominance, then the caps that only name it (`TOTAL2` is "excluding BTC"). A cap is drawn as a whole number of dollars (`1,729,000,000,000`), a dominance as a percent with two decimals.
+Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its own markets first, then its dominance, then the caps that only name it (`TOTAL2` is "excluding BTC"). A cap is written in thousands, millions, billions or trillions of dollars (`1.729T`), a dominance as a percent with two decimals.
 
 - The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
+- The past is CoinMarketCap's whole market, scaled by the share the top 125 coins have of it today. TradingView recalculates its own past when its list of coins changes, so before about 2025 the two can differ by 1 to 3 %.
 - Candles come in any length that is a whole number of 5 minutes, from **5m** up. **1m** and seconds are not offered.
 - Each candle is built from the finest readings that cover it, never from two kinds: candles of up to about six days (a day, 4 hours) from 5-minute readings for the newest week or two, candles up to about eleven weeks (a week, a month) from hourly readings, and quarters, years and anything older from CoinMarketCap's daily snapshot reading or readings of that UTC day, so an old day's high and low come from few samples. A candle keeps how it was built while it is open, when it closes and after a restart, so its high and low do not change at the close. The first picture of a long chart takes a few seconds, as the site is asked about once a second.
 - There is no volume, and the charts refresh slowly: the site is asked about once a second at most.
 - They take indicators and [price alerts](/alerts/price-alerts), and can be put in a [watchlist](/markets/watchlists). They cannot be traded on [paper](/trading/paper-trading) or added to a [portfolio](/portfolio/transactions).
-- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView offers `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D` as **Not the same figure**: TradingView's are made of its top 125 coins and DegenView's of CoinMarketCap's whole market, so the levels are close, not equal, and a drawing placed on one can land a little off on the other. Its other tickers, such as `USDC.D`, are not matched.
+- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView offers `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D` as **Not the same figure**: both count the same 125 coins, but from different data, and DegenView scales the past by today's share, so recent levels agree closely, older ones can differ by a few percent, and a drawing placed on one can land a little off on the other. Its other tickers, such as `USDC.D`, are not matched.
 - [Scripts can read them](/pine/language#crypto-market-caps-and-exchange-prefixes) as `CRYPTOCAP:TOTAL` or just `TOTAL`.
 
 ## Futures and currency pairs
