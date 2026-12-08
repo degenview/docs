@@ -22,7 +22,7 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices) and [**Futures**](#futures-and-currency-pairs)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices), [**Futures**](#futures-and-currency-pairs) and [**Options**](#options)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
@@ -101,9 +101,29 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 
 A watchlist imports one as `YAHOO:GC=F`.
 
+## Options
+
+Yahoo Finance lists options on US stocks and ETFs, with no key. Open the search and choose the **Options** tab.
+
+1. Pick a stock or ETF: one of the popular rows, or type a ticker or company name. **Return** shows its options.
+2. The pull-down at the right of the tabs sets the **expiry date**; **Calls** and **Puts** sit above the table. Type a number to filter the strikes. The shaded rows are in the money.
+3. Highlight a contract and press **Return** to put it on the chart, or **+** to add it as a new one. **Esc** goes back to the stock.
+
+![The Options tab showing the chain of a stock, with expiry date, calls and puts](/images/markets/symbol-picker-options.png)
+
+The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0.
+
+A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
+
+- **Prices are delayed** and [marked](#delayed-prices) as 15 minutes late.
+- Intraday candles reach back about 30 days; daily candles go back to the contract's first trade. A contract that rarely trades has gaps, and may have no intraday candles at all.
+- A [paper account](/trading/paper-trading) trades whole contracts of 100 shares. It does not settle a position when the contract expires, so close it yourself.
+- A contract cannot be added to a [portfolio](/portfolio/transactions), and has no company events or pre and post market price.
+- Greeks are not shown, and options on indices and on markets outside the US are not listed.
+
 ## Delayed prices
 
-Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. DegenView marks them, here with the 15 minutes of an index:
+Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
@@ -133,6 +153,6 @@ The **Watchlists** tab shows your own lists:
 | ⇧Return | Add the highlighted market as a new chart |
 | ⌥Return (Alt+Enter) | Draw the highlighted market over the chart as a [comparison](/charts/compare) and close |
 | Tab | Switch between the tabs |
-| Esc, or a click outside the sheet | Close |
+| Esc, or a click outside the sheet | Close. In an [option chain](#options), Esc first goes back to the stock |
 
 To add prediction markets, CoinMarketCap charts or portfolio cards, use [Add Chart](/markets/adding-charts).
