@@ -100,7 +100,9 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 - Point at a session in the menu to see its hours.
 - Yahoo reports no volume outside regular hours, and has no night.
 - On Alpaca's free plan, bars outside regular hours are 15 minutes late.
-- A [Pine script](/pine/using-scripts) on such a chart sees the same bars, and `syminfo.session` reads `extended`.
+- The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
+- A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
+- Session statistics count 09:30 to 16:00 only. On bars longer than 30 minutes they ask for the regular session.
 
 ## Crosshair
 
