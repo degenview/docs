@@ -73,6 +73,40 @@ Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a ti
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 
+## Extended and overnight hours
+
+An intraday chart of a US stock can show trading outside the regular session.
+
+1. Click **RTH** in the bottom right corner of the chart, where the price axis meets the time axis. You can also right-click the chart or the time axis and open **Trading session**.
+2. Pick the hours:
+
+![The session menu of a Yahoo chart, with Extended selected](/images/charts/session-menu.png)
+
+| Session | New York time | Data from |
+| --- | --- | --- |
+| **Regular** | 09:30 to 16:00 | any stock source |
+| **Extended** | 04:00 to 20:00 | Alpaca, Yahoo |
+| **24 hours** | 20:00 to 20:00 | Alpaca |
+| **23 hours** | 21:00 to 20:00 | Alpaca |
+
+On a Yahoo chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings belong to the data source, so those made on the Yahoo chart stay with it; Undo takes you back.
+
+The button then reads **ETH**, **24h** or **23h**, and the bars outside the regular session get a tinted background: orange before the open, blue after the close, purple at night.
+
+![A stock chart showing extended hours, tinted before the open and after the close](/images/charts/extended-hours.png)
+
+- Each chart keeps its own choice.
+- Daily and longer timeframes always show the regular session, and have no button.
+- Point at a session in the menu to see its hours.
+- Yahoo reports no volume outside regular hours, and has no night.
+- A compared market follows the chart's hours. One with no night, such as a Yahoo stock on a **24 hours** chart, shows its pre-market and after-hours.
+- On Alpaca's free plan, bars outside regular hours are 15 minutes late.
+- The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
+- A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
+- A script alert keeps the session it was created on. Switch the chart to other hours and the alert list reads **Other session on chart**; the alert runs again when you switch back.
+- A day starts with the session: with **24 hours** at 20:00 the evening before. Event markers for dividends, splits and earnings sit on the bar they belong to, before the open or after the close included.
+- Session statistics count 09:30 to 16:00 only. On bars longer than 30 minutes they ask for the regular session.
+
 ## Crosshair
 
 The pointer draws a crosshair. In a tab with several charts the others show its vertical line too, as [Linked charts](./linked-charts.md#the-shared-crosshair) describes. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
