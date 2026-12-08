@@ -44,7 +44,7 @@ plot(request.security("TOTAL3", "D", close) / request.security("TOTAL", "D", clo
 
 Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index; any other bare symbol is a Binance market, as before.
 
-Any exchange the symbol search lists can be written as a prefix, in any case, and so can the US stock exchanges: `NASDAQ:AAPL`, `NYSE:IBM` and `ARCA:SPY` read the same stocks as `ALPACA:AAPL`. An exchange DegenView has no data for (`KUCOIN:BTCUSDT`) is an error that names it.
+Any exchange the symbol search lists can be written as a prefix, in any case, and so can the US stock exchanges: `NASDAQ:AAPL`, `NYSE:IBM` and `ARCA:SPY` come from Alpaca once your API keys are saved, and from Yahoo Finance without them. An exchange DegenView has no data for (`POLONIEX:BTCUSDT`) is an error that names it.
 
 Inside `request.security`, `syminfo.*` still describes the chart's own symbol, not the one you asked for.
 
