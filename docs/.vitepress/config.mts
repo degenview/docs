@@ -70,6 +70,8 @@ export default defineConfig({
           { text: 'US stock events & financials', link: '/markets/us-stocks' },
           { text: 'Forex, metals & index CFDs', link: '/markets/forex' },
           { text: 'Data sources & API keys', link: '/markets/data-sources' },
+          { text: 'Your own data', link: '/markets/your-own-data' },
+          { text: 'Send data from your programs', link: '/markets/push-data' },
         ],
       },
       {

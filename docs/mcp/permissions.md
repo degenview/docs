@@ -18,7 +18,7 @@ There are three layers, and an assistant gets only what all of them allow.
 
 In the sheet, the **Preset** buttons set everything at once: **Read only**, **Everything** and **None**. Below them, each permission has a switch, and changes apply immediately. A dot marks permissions that can change DegenView. A permission the maximum does not allow reads **Held back: the maximum does not allow this**.
 
-The permissions come in eight groups:
+The permissions come in nine groups (eight in the last release):
 
 | Group | What it covers |
 |---|---|
@@ -30,6 +30,9 @@ The permissions come in eight groups:
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
+| Data Sources (newer builds) | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
+
+Without the permission to read your own data, an assistant gets no value of it from any tool: not from search, quotes, candles, a chart that shows it, or a picture of that chart. No tool can create or change a connection or remove data.
 
 ## Approvals
 
