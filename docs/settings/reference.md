@@ -12,7 +12,7 @@ Press âŒ˜, (Ctrl+, on Windows and Linux). On macOS you can also use **Settingsâ€
 
 | Page | What it does |
 |---|---|
-| **Appearance** | Theme (**System**, **Light**, **Dark**), what tabs show and the interface language. See [Appearance and themes](/workspace/appearance) and [Language](/workspace/language). |
+| **Appearance** | Theme (**System**, **Light**, **Dark**), what tabs show, the interface language, the chart time zone and the daily change of crypto and forex markets. See [Appearance and themes](/workspace/appearance) and [Language](/workspace/language). |
 | **Pine Studio** | The look of the code editor: editor themes, font, size and line height. See [Writing scripts](/pine/writing-scripts). |
 | **Alpaca** | Your **API Key ID** and **Secret Key**. Optional: US stocks and ETFs also come from Yahoo Finance without keys. See [Data sources](/markets/data-sources). |
 | **Oanda** | Environment, **Account ID** and **Access Token** for Oanda forex. See [Forex](/markets/forex#oanda). |

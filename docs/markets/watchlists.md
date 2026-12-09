@@ -60,6 +60,17 @@ US exchanges also trade at night, from Sunday evening to Friday evening New York
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
 
+## Daily change since the previous close
+
+A crypto or forex row's change is, by default, the source's own: the move over the last 24 hours. In newer builds, **Settings ▸ Appearance ▸ Watchlist ▸ Daily change** can switch it to **Since the previous close**, as TradingView measures it, so the percentages match its watchlist:
+
+| Market | The day it follows |
+| --- | --- |
+| Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Hyperliquid and the [crypto market caps](/markets/symbol-search#crypto-market-caps) | The UTC day: the move since 00:00 UTC. |
+| Oanda and Tiingo forex | The forex trading day: the move since 17:00 New York. On Monday and over the weekend it is measured from Friday's close. |
+
+Stocks already change from the previous close, so they do not change. CoinGecko, DEX and prediction-market rows keep their own measure. The choice shows everywhere the same change does: tab titles, the details panel and the [MCP server](/mcp/setup), and hovering a change names the measure in use. Just after a day turns, a row shows the source's figure until the new day's reference arrives. The choice stays on this computer.
+
 ## Import format
 
 Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` or `BYBIT:BTCUSDT.P`. Bitget is written `BITGET:BTCUSDT` or `BITGET:BTCUSDT.P`. A KuCoin market is written `KUCOIN:BTC-USDT`. A Bitvavo market is written `BITVAVO:BTC-EUR`, and in newer builds a Bitstamp market `BITSTAMP:BTCUSD`. [Hyperliquid](/markets/data-sources#hyperliquid) is written `HYPERLIQUID:BTC`, `HYPERLIQUID:xyz:SP500` or `HYPERLIQUID:PURR/USDC`, with its capitals and small letters kept. Forex is written `OANDA:EUR_USD`, `TIINGO:EURUSD` or, in newer builds, `BIQUOTE:EURUSD`. The [crypto market caps](/markets/symbol-search#crypto-market-caps) are written `CRYPTOCAP:TOTAL`, `CRYPTOCAP:TOTAL2`, `CRYPTOCAP:TOTAL3`, `CRYPTOCAP:BTC.D`, `CRYPTOCAP:ETH.D` and `CRYPTOCAP:USDT.D`. A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, BITGET, KUCOIN, GATEIO, MEXC, BITVAVO, BITSTAMP (newer builds), HYPERLIQUID, COINGECKO, DEXSCREENER, CRYPTOCAP, ALPACA, YAHOO, OANDA, TIINGO, BIQUOTE (newer builds), POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
