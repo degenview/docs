@@ -60,11 +60,16 @@ US exchanges also trade at night, from Sunday evening to Friday evening New York
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
 
-## Daily change of crypto markets
+## Daily change since the previous close
 
-A crypto row's change is, by default, the exchange's own: the move over the last 24 hours. In newer builds, **Settings ▸ Appearance ▸ Watchlist ▸ Daily change** can switch it to **Since 00:00 UTC**, which measures the price against the previous UTC day's close. That is how TradingView lists crypto, so the percentages match its watchlist.
+A crypto or forex row's change is, by default, the source's own: the move over the last 24 hours. In newer builds, **Settings ▸ Appearance ▸ Watchlist ▸ Daily change** can switch it to **Since the previous close**, as TradingView measures it, so the percentages match its watchlist:
 
-The choice reaches the Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid rows, and everywhere the same change is shown (tab titles, the details panel, the [MCP server](/mcp/setup)). Stocks already change from the previous close, and forex, CoinGecko, DEX and prediction-market rows keep their own measure. Hovering the change names the measure in use. Just after 00:00 UTC a row shows the exchange's figure until the new day's reference arrives. The choice stays on this computer.
+| Market | The day it follows |
+| --- | --- |
+| Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Hyperliquid and the [crypto market caps](/markets/symbol-search#crypto-market-caps) | The UTC day: the move since 00:00 UTC. |
+| Oanda and Tiingo forex | The forex trading day: the move since 17:00 New York. On Monday and over the weekend it is measured from Friday's close. |
+
+Stocks already change from the previous close, so they do not change. CoinGecko, DEX and prediction-market rows keep their own measure. The choice shows everywhere the same change does: tab titles, the details panel and the [MCP server](/mcp/setup), and hovering a change names the measure in use. Just after a day turns, a row shows the source's figure until the new day's reference arrives. The choice stays on this computer.
 
 ## Import format
 

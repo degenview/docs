@@ -18,7 +18,7 @@ The same page sets the interface language. See [Language](/workspace/language).
 
 ## Daily change
 
-The **Watchlist** card on the same page sets what a crypto market's change is measured from: **Last 24 hours**, the exchanges' own figure, or **Since 00:00 UTC**, as TradingView does. See [Watchlists](/markets/watchlists#daily-change-of-crypto-markets).
+The **Watchlist** card on the same page sets what a crypto or forex market's change is measured from: **Last 24 hours**, the source's own figure, or **Since the previous close**, as TradingView does. See [Watchlists](/markets/watchlists#daily-change-since-the-previous-close).
 
 ## Chart colours are separate
 
