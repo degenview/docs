@@ -31,6 +31,8 @@ Open it with **Financials…** in the chart's right-click menu, from a marker, o
 
 A figure that was not reported shows as a dash, never as zero. The SEC's figures can trail a company's filings by weeks or longer; the window then says how far they reach.
 
+An AI assistant connected through [MCP](/mcp/setup#company-data-for-us-stocks) can read the same figures.
+
 ## In the watchlist
 
 With a US stock selected, the panel under the [watchlist](/markets/watchlists) shows key figures, quarterly earnings per share, dividends and statement charts. Drag the panel taller or scroll it to see the rest.

@@ -28,7 +28,7 @@ The permissions come in eight groups:
 | Drawings | Read, draw and edit, delete |
 | Price Alerts | Read, create, edit, pause, delete |
 | Pine Scripts | List, read, edit drafts, save, compile, read inputs, styles, reports and alerts |
-| Markets | Search markets and read quotes |
+| Markets | Search markets, read quotes and, in newer builds, read a US stock's company data |
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
