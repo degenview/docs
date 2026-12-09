@@ -36,7 +36,7 @@ Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free
 ## ETFs
 
 ::: info Newer builds
-The **ETFs** tab is not in the latest release yet, and neither are European funds.
+The **ETFs** tab is not in the latest release yet.
 :::
 
 The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
