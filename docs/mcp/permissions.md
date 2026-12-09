@@ -18,6 +18,8 @@ There are three layers, and an assistant gets only what all of them allow.
 
 In the sheet, the **Preset** buttons set everything at once: **Read only**, **Everything** and **None**. Below them, each permission has a switch, and changes apply immediately. A dot marks permissions that can change DegenView. A permission the maximum does not allow reads **Held back: the maximum does not allow this**.
 
+An assistant sees every tool DegenView offers, including the ones its credential may not use. Each description ends with the permission the tool needs. If the assistant calls one it may not use, the call is refused and the reply names the permission and each place that is missing it: the client's own switch, **Maximum permissions**, or the **Remote ceiling**. Turn it on there and the assistant can use it on its next call, without reconnecting.
+
 The permissions come in eight groups:
 
 | Group | What it covers |
