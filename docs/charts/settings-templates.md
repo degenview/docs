@@ -12,12 +12,24 @@ Click a chart's market name, logo or price, or choose **Settings…** from the r
 | **Scripts** | Pine scripts on this chart. See [Using scripts on charts](/pine/using-scripts). |
 | **Status line** | What is written above the chart and in the [indicator legend](/charts/indicators#the-legend): **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. |
 | **Compare** | Other markets drawn on this chart. See [Comparing markets](/charts/compare). |
-| **Appearance** | Chart type and its settings, price axis format, and colours. |
+| **Appearance** | Chart type and its settings, price axis format, [dates and times](#dates-and-times), and colours. |
 | **Canvas** | The page the chart is drawn on. |
 
 The footer has **Remove Chart**, which asks you to confirm, and **Done**.
 
 ![Appearance tab with the chart type and preview](/images/charts/settings-appearance.png)
+
+### Dates and times
+
+At the bottom of the **Appearance** tab, **Time axis** sets how dates and times are written. It is one setting for the whole app: change it on any chart and every chart in every window follows at once.
+
+- **Day of week on labels**: writes the day before the date, as in `Fri 04 Dec '26`.
+- **Date format**: 18 choices, such as `04 Dec '26`, `Dec 04, 2026`, `2026-12-04`, `04/12/2026`, `12/04/2026` or `Q4 2026`. Until you pick one, it follows the interface language.
+- **Time format**: **24-hour** (`22:13`) or **12-hour** (`10:13 PM`).
+
+![The Time axis section with its date and time formats and an example](/images/charts/settings-time-axis.png)
+
+It applies to the crosshair, the other time tags on the time axis, the clock times along the axis, the values you hover or long-press for, and, for [Pine logs](/pine/using-scripts#pine-logs), the bar you jump to and the range you drag. The replay clock and [Table view](#table-view) keep their own formats. Which time zone the charts use is a separate choice, **Chart time zone** in **Settings ▸ Appearance**.
 
 ### Canvas
 
@@ -27,7 +39,7 @@ The **Canvas** tab sets the **Background** (one colour or a gradient), vertical 
 
 ## Chart templates
 
-A template stores a chart type, its settings, the colours and the canvas. It does not store the market, timeframe, indicators, scripts, drawings or scale mode.
+A template stores a chart type, its settings, the colours and the canvas. It does not store the market, timeframe, indicators, scripts, drawings, scale mode or the [date and time format](#dates-and-times).
 
 Open the **Templates** menu on the Appearance or Canvas tab:
 
