@@ -14,6 +14,12 @@ Five are native to the chart:
 | **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
 
+::: info Newer builds
+Volume colours are not in the latest release yet.
+:::
+
+The volume bars follow the candle colours. Open **Chart settings ▸ Indicators** to give **Rising volume** and **Falling volume** their own colours, or to turn on **Color based on previous close**, which colours a bar by its close against the previous close instead of its own open.
+
 Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
 
 The other 20 are ordinary Pine scripts that ship inside DegenView. They are always available, never appear in your scripts folder, and have inputs and styles like any script:

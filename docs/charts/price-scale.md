@@ -20,6 +20,20 @@ The price scale is the axis on the right of a chart. It has four modes, set per 
 
 ![Corner menu with the four price scale modes](/images/charts/price-scale-menu.png)
 
+## Invert the scale
+
+::: info Newer builds
+Inverting the scale is not in the latest release yet.
+:::
+
+**Invert scale** turns the price axis over so prices grow downward: the highest price is at the bottom of the chart. It works with every mode above and is saved per chart with your layout.
+
+- Pick **Invert scale** from the corner button's menu or from the price axis's right-click menu.
+- Open **Chart settings ▸ Appearance** and turn on **Invert scale**.
+- Press ⌥I (Alt+I on Windows and Linux) on the focused chart. Press it again to turn the scale back.
+
+Drawings, alerts and orders keep their prices, so they move with the candles. Dragging the chart up or down still follows your pointer. Column charts hang from the top, while Area and Baseline charts still fill to the bottom. A Pine script's `location.abovebar` and `location.belowbar` markers stay on the same side of the price, so they swap sides on the screen.
+
 ## Good to know
 
 - Percent and Indexed change only the axis labels and the crosshair tag. Drawings, alerts, orders and the open-high-low-close box still use real prices.
