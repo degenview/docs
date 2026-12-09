@@ -15,7 +15,7 @@ The change follows the title, like `+7.60 (+2.94%)`: how far one bar closed from
 
 The chart type and the indicator picker are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
 
-Under the header is the plot, with the price axis on the right and the time axis at the bottom. Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). A line of open, high, low and close values stands above them, for the bar under the pointer or else the last one. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
+Under the header is the plot, with the price axis on the right and the time axis at the bottom ([pick how its dates and times read](/charts/settings-templates#dates-and-times)). Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). A line of open, high, low and close values stands above them, for the bar under the pointer or else the last one. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
 
 ## The toolbar
 
