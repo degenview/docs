@@ -60,6 +60,12 @@ US exchanges also trade at night, from Sunday evening to Friday evening New York
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
 
+## Daily change of crypto markets
+
+A crypto row's change is, by default, the exchange's own: the move over the last 24 hours. In newer builds, **Settings ▸ Appearance ▸ Watchlist ▸ Daily change** can switch it to **Since 00:00 UTC**, which measures the price against the previous UTC day's close. That is how TradingView lists crypto, so the percentages match its watchlist.
+
+The choice reaches the Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid rows, and everywhere the same change is shown (tab titles, the details panel, the [MCP server](/mcp/overview)). Stocks already change from the previous close, and forex, CoinGecko, DEX and prediction-market rows keep their own measure. Hovering the change names the measure in use. Just after 00:00 UTC a row shows the exchange's figure until the new day's reference arrives. The choice stays on this computer.
+
 ## Import format
 
 Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` or `BYBIT:BTCUSDT.P`. Bitget is written `BITGET:BTCUSDT` or `BITGET:BTCUSDT.P`. A KuCoin market is written `KUCOIN:BTC-USDT`. A Bitvavo market is written `BITVAVO:BTC-EUR`, and in newer builds a Bitstamp market `BITSTAMP:BTCUSD`. [Hyperliquid](/markets/data-sources#hyperliquid) is written `HYPERLIQUID:BTC`, `HYPERLIQUID:xyz:SP500` or `HYPERLIQUID:PURR/USDC`, with its capitals and small letters kept. Forex is written `OANDA:EUR_USD`, `TIINGO:EURUSD` or, in newer builds, `BIQUOTE:EURUSD`. The [crypto market caps](/markets/symbol-search#crypto-market-caps) are written `CRYPTOCAP:TOTAL`, `CRYPTOCAP:TOTAL2`, `CRYPTOCAP:TOTAL3`, `CRYPTOCAP:BTC.D`, `CRYPTOCAP:ETH.D` and `CRYPTOCAP:USDT.D`. A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, BITGET, KUCOIN, GATEIO, MEXC, BITVAVO, BITSTAMP (newer builds), HYPERLIQUID, COINGECKO, DEXSCREENER, CRYPTOCAP, ALPACA, YAHOO, OANDA, TIINGO, BIQUOTE (newer builds), POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.

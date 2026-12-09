@@ -16,6 +16,10 @@ DegenView can look dark or light, or follow your computer. The choice applies to
 
 The same page sets the interface language. See [Language](/workspace/language).
 
+## Daily change
+
+The **Watchlist** card on the same page sets what a crypto market's change is measured from: **Last 24 hours**, the exchanges' own figure, or **Since 00:00 UTC**, as TradingView does. See [Watchlists](/markets/watchlists#daily-change-of-crypto-markets).
+
 ## Chart colours are separate
 
 Your own chart colours do not depend on the theme. If you pick a colour for rising candles, it stays that colour in both themes. A colour you never set follows the theme. Chart colours, backgrounds and grid lines are set per chart. See [Chart settings and templates](/charts/settings-templates).
