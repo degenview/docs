@@ -18,7 +18,7 @@ Five are native to the chart:
 Volume colours are not in the latest release yet.
 :::
 
-The volume bars follow the candle colours. Open **Chart settings ▸ Indicators** to give **Rising volume** and **Falling volume** their own colours, or to turn on **Color based on previous close**, which colours a bar by its close against the previous close instead of its own open.
+The volume bars follow the candle colours. Open **Chart settings ▸ Indicators**: the **Volume Bars** row has two colour swatches beside its switch, the first for **Rising volume** and the second for **Falling volume**, and **Reset** returns one to following the candles. **Color based on previous close** below it, which colours a bar by its close against the previous close instead of its own open.
 
 Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
 
