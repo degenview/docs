@@ -38,6 +38,23 @@ Some apps only start servers from a command, not from a web address. For those, 
 
 A fresh setup allows reading chart data only. To let an assistant do more, raise **Maximum permissions** first, then open the assistant under **Clients** and switch on what it needs. See [Permissions, approvals and activity](/mcp/permissions).
 
+## Company data for US stocks
+
+::: info Newer builds
+Reading company data over MCP is in builds newer than the last release.
+:::
+
+An assistant allowed to read markets can also look up a US stock's company data: the figures the [Financials window](/markets/us-stocks#financials-window) shows. It can ask for the latest figures, the income statement, balance sheet, cash flow, ratios, results releases with their earnings per share and revenue, dividends and splits, and the newest SEC filings, each for the last few quarters or years.
+
+It uses the same data as the window, so the same things apply:
+
+- It needs [Alpaca keys](/markets/data-sources#set-up-alpaca-for-stocks) for dividends and splits, and your email address under **Settings ▸ SEC EDGAR** for everything else. Without them the assistant is told which one is missing and where to add it.
+- Only US stocks charted through Alpaca have company data. Asking for a crypto or forex market is refused.
+- A figure that was not reported comes back empty, never as zero. The SEC's figures can trail a company's filings, and the answer says how far they reach.
+- The first look at a company downloads from the SEC and Alpaca and can take several seconds. If something is still loading, the assistant is told to ask again.
+
+No new permission is needed: it is part of **Markets**.
+
 ## Working with Pine scripts
 
 Every Pine tool identifies a script by its **script ID**, not by its name, because two scripts can share a name. An assistant gets the ID from the script list, which also shows each script's name. You can simply tell it a script's name: it can ask the list for scripts whose name contains that text and pick the match. If two scripts match, a good assistant asks you which one you mean.
