@@ -22,7 +22,7 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices), [**Futures**](#futures-and-currency-pairs) and [**Options**](#options)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**ETFs**](#etfs), [**Indices**](#indices), [**Futures**](#futures-and-currency-pairs) and [**Options**](#options)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
@@ -32,6 +32,16 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
+
+## ETFs
+
+::: info Newer builds
+The **ETFs** tab is not in the latest release yet.
+:::
+
+The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
+
+Yahoo Finance says which of its results are funds. Alpaca does not, so DegenView checks Alpaca's results against the Nasdaq Trader symbol lists, which it downloads once a day. If that download fails, Alpaca's funds appear under **Stocks** until it works again. A fund you picked before this tab existed also stays under **Stocks** until you pick it again.
 
 ## Indices
 
