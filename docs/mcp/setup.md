@@ -38,6 +38,10 @@ Some apps only start servers from a command, not from a web address. For those, 
 
 A fresh setup allows reading chart data only. To let an assistant do more, raise **Maximum permissions** first, then open the assistant under **Clients** and switch on what it needs. See [Permissions, approvals and activity](/mcp/permissions).
 
+## Working with Pine scripts
+
+Every Pine tool identifies a script by its **script ID**, not by its name, because two scripts can share a name. An assistant gets the ID from the script list, which also shows each script's name. You can simply tell it a script's name: it can ask the list for scripts whose name contains that text and pick the match. If two scripts match, a good assistant asks you which one you mean.
+
 ## Security basics
 
 - The server listens on your own computer only, unless you switch on remote connections.
