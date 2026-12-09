@@ -64,7 +64,7 @@ The extended price comes from the consolidated US feed and is 15 minutes late. I
 
 A crypto row's change is, by default, the exchange's own: the move over the last 24 hours. In newer builds, **Settings ▸ Appearance ▸ Watchlist ▸ Daily change** can switch it to **Since 00:00 UTC**, which measures the price against the previous UTC day's close. That is how TradingView lists crypto, so the percentages match its watchlist.
 
-The choice reaches the Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid rows, and everywhere the same change is shown (tab titles, the details panel, the [MCP server](/mcp/overview)). Stocks already change from the previous close, and forex, CoinGecko, DEX and prediction-market rows keep their own measure. Hovering the change names the measure in use. Just after 00:00 UTC a row shows the exchange's figure until the new day's reference arrives. The choice stays on this computer.
+The choice reaches the Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid rows, and everywhere the same change is shown (tab titles, the details panel, the [MCP server](/mcp/setup)). Stocks already change from the previous close, and forex, CoinGecko, DEX and prediction-market rows keep their own measure. Hovering the change names the measure in use. Just after 00:00 UTC a row shows the exchange's figure until the new day's reference arrives. The choice stays on this computer.
 
 ## Import format
 
