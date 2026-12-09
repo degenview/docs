@@ -77,6 +77,8 @@ Click a row to select the indicator and double-click it to open its settings. A 
 
 The small arrow under the price chart's rows folds the whole legend away, on every pane. Folded, it shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow, and the panes' rows stay visible.
 
+You can also remove an indicator where it is drawn: middle click one of its lines, marks, labels or columns, on the price chart or in its own pane. Backgrounds, shaded areas between lines and tables do not count, and a drawing on top is deleted first. ⌘Z (Ctrl+Z on Windows and Linux) brings the indicator back.
+
 Right-click a row to choose what is written: **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. The same switches are on the **Status line** tab of the chart settings. Inputs follow the names: while **Indicator titles** is off, **Indicator inputs** is greyed out.
 
 ## Panes

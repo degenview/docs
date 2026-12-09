@@ -112,7 +112,7 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 - A copy stays locked, hidden and synced as the original is.
 
 - Delete or Backspace deletes the selection.
-- A middle click on a drawing deletes it, with any tool or the Eraser selected. On a selected drawing it deletes the whole selection. Click a line or an edge: the inside of a filled shape does not count, and a locked drawing stays.
+- A middle click on a drawing deletes it, with any tool or the Eraser selected. On a selected drawing it deletes the whole selection. Click a line or an edge: the inside of a filled shape does not count, and a locked drawing stays. Undo brings deleted drawings back, except a ruler measurement. Where there is no drawing, a middle click [removes the indicator](/charts/indicators) under the pointer.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
 
 ## Sync drawings between charts
