@@ -38,6 +38,7 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Delete selected drawings | Delete or Backspace | Delete or Backspace |
 | Abandon a drawing, or deselect | Esc | Esc |
 | Percent price scale (press again to go back) | ⌥P | Alt+P |
+| Invert the price scale (press again to go back) | ⌥I | Alt+I |
 | Logarithmic price scale (press again to go back) | ⌥L | Alt+L |
 | Save chart picture | ⌥⌘S | Ctrl+Alt+S |
 | Copy chart picture | ⇧⌘S | Ctrl+Shift+S |
