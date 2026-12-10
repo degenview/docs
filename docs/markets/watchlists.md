@@ -52,11 +52,11 @@ The details panel shows the market's logo and the day's volume against its 30-da
 While the US stock market's regular session is shut, a stock has two prices:
 
 - **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
-- A line under **Last** gives that price and its change since the close, tagged **Pre** or **Post**. With **Show Symbol Subtitle** off, rows have no room for it and show the dot alone.
+- A line under **Last** gives that price, tagged **Pre** or **Post**, and its change since the close sits under the **Chg%** column. With **Show Symbol Subtitle** off, rows have no room for it and show the dot alone.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
-- To line those changes up and sort by them, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and the line under **Last** then leaves the percentage to it. A market with no extended price has an empty cell and sorts last.
+- To line those changes up and sort by them, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and the percentage then shows there instead of under **Chg%**. A market with no extended price has an empty cell and sorts last.
 
-![Watchlist rows with pre-market prices and the Ext column](/images/markets/watchlist-ext-column.png)
+![Watchlist rows with pre-market prices and changes under the day's figures](/images/markets/watchlist-ext-column.png)
 
 Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. The candles cover the regular session unless the chart shows [extended or overnight hours](/charts/charts#extended-and-overnight-hours), where the candles carry the price themselves and there is no second tag.
 
