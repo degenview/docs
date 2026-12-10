@@ -66,6 +66,7 @@ export default defineConfig({
         items: [
           { text: 'Adding charts', link: '/markets/adding-charts' },
           { text: 'Changing a chart\'s symbol', link: '/markets/symbol-search' },
+          { text: 'Formula charts', link: '/markets/formulas' },
           { text: 'Watchlists', link: '/markets/watchlists' },
           { text: 'US stock events & financials', link: '/markets/us-stocks' },
           { text: 'Forex, metals & index CFDs', link: '/markets/forex' },

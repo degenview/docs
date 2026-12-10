@@ -42,7 +42,7 @@ plot(request.security("CRYPTOCAP:BTC.D", "D", close))
 plot(request.security("TOTAL3", "D", close) / request.security("TOTAL", "D", close) * 100)
 ```
 
-Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index; any other bare symbol is a Binance market, as before.
+Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index, and a well-known US stock or fund such as `AAPL` or `SPY` means the share, as on TradingView. Any other bare symbol is a Binance market. Name other stocks with their exchange, such as `NYSE:KO`.
 
 Any exchange the symbol search lists can be written as a prefix, in any case, and so can the US stock exchanges: `NASDAQ:AAPL`, `NYSE:IBM` and `ARCA:SPY` come from Alpaca once your API keys are saved, and from Yahoo Finance without them. An exchange DegenView has no data for (`POLONIEX:BTCUSDT`) is an error that names it.
 
