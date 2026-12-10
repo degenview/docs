@@ -18,6 +18,8 @@ With no chart on the tab, the same search adds one.
 
 Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple").
 
+Names work too, wherever a result shows one: "bitcoin" finds `BTCUSDT`, "gold" finds `XAUUSD` and "yen" finds `USDJPY`. Type at least three letters. When a market on an exchange or broker is called what you typed, tokens that only use the word as their ticker are listed after it.
+
 Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) comes first, from every exchange that lists it, so you can pick Binance's `BTCUSDT` or Coinbase's `BTC-USD` at a glance. Markets that merely include the asset in another currency, such as `BTCTRY`, follow below them, and unrelated names come last.
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
