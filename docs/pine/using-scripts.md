@@ -38,7 +38,7 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 
 ![The Style page, with one plot's width, colour and visibility](/images/pine/popover-style.png)
 
-The popover grows with the window, so a script with many inputs needs little scrolling. Turn on **Compact** at the bottom of the **Inputs** page to fit more: inputs become slim rows without icons, and an input's description shows when you rest the pointer on its name. DegenView remembers the choice on this computer.
+The popover grows with the window, so a script with many inputs needs little scrolling. Turn on **Compact** at the bottom of the **Inputs** page to fit more: inputs become slim rows, and one with a description gets an info icon. Rest the pointer on the icon or the name to read it. DegenView remembers the choice on this computer.
 
 ![The Inputs page with Compact turned on](/images/pine/popover-compact.png)
 
