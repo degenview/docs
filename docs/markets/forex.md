@@ -143,7 +143,7 @@ The values can also come from the environment variables `DEGENVIEW_CTRADER_CLIEN
 
 ### Charts and prices
 
-Search for a pair or instrument in the **Forex** tab, which lists your broker's cTrader markets, crypto CFDs included. Index CFDs also appear under **Indices**. Symbol names are your broker's own, and `CTRADER:EURUSD` picks cTrader directly.
+Search for a pair or instrument in the **Forex** tab, which lists your broker's cTrader markets, crypto CFDs included. Index CFDs also appear under **Indices**. Symbol names are your broker's own, and `CTRADER:EURUSD` picks cTrader directly. Search also finds a market by your broker's name for it, so `gold` finds `XAUUSD`.
 
 - **Timeframes:** 1, 2, 3, 4, 5, 10, 15 and 30 minutes, 1 hour and 1 day, and longer ones built from these.
 - **Prices** are **bid** prices, as on cTrader's own charts.
