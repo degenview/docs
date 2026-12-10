@@ -53,7 +53,7 @@ Yahoo Finance lists shares and ETFs on the Toronto Stock Exchange (`.TO`) and th
 
 Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dollars. Charts follow Toronto's session, 9:30 to 16:00 Eastern, with its own holidays and its early close on 24 December. There is no pre or post market, no options, company events or financials, and Cboe Canada (`.NE`) is not listed.
 
-A [portfolio](/portfolio/overview) cannot hold a listing priced in Canadian dollars, since it has no Canadian dollar to convert from.
+A [portfolio](/portfolio/overview) holds these listings in Canadian dollars and converts them to the currency it shows, which can be the Canadian dollar.
 
 ## Indices
 

@@ -20,7 +20,7 @@ Fees add to cost on a buy and reduce proceeds on a sell. Rewards, airdrops and s
 
 ## Reporting currency
 
-The currency menu in the header (USD, EUR, GBP, JPY, CHF or BTC) sets the currency every amount is shown in. Your choice is remembered for each portfolio and for **All Portfolios**. The menu is locked while DegenView is converting your transactions.
+The currency menu in the header (USD, EUR, GBP, JPY, CHF, CAD or BTC) sets the currency every amount is shown in. Your choice is remembered for each portfolio and for **All Portfolios**. The menu is locked while DegenView is converting your transactions.
 
 ## Privacy mode
 
