@@ -20,7 +20,7 @@ The same works for **Compare**, **Add Chart** and a watchlist's plus.
 - Up to 10 different markets in one formula. A formula cannot start with a minus.
 - Name a market with its exchange (`BINANCE:SOLUSDT`, `COINBASE:BTC-USD`) to say exactly which one you mean.
 - Without an exchange, a [crypto market cap](/markets/symbol-search#crypto-market-caps) such as `TOTAL2` is the index, a well-known US stock or fund such as `AAPL` or `SPY` is the share, and anything else is a Binance market (`SOL` is `SOLUSDT`). Write other stocks with their exchange, such as `NYSE:KO`.
-- `BTC/USDT` or `BTC/ETH` on its own is still searched as a trading pair. To divide one coin's price by another's, write full symbols: `ETHUSDT/BTCUSDT`.
+- Two coin or currency names on their own, such as `BTC/USDT`, `BTC/ETH` or `SOL/BNB`, are searched as a trading pair. To divide one coin's price by another's, write full symbols: `ETHUSDT/BTCUSDT`.
 - Where a symbol itself holds `-` or `/`, put a space before the minus or divide sign if you mean the sign.
 
 Prediction markets and CoinMarketCap charts cannot be part of a formula.
