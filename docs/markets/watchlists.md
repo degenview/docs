@@ -37,8 +37,8 @@ The **…** button in the header opens **Watchlist options**.
 | Item | What it does |
 | --- | --- |
 | **Add Section…** | Groups rows under a heading you can collapse. |
-| **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, and Descending. Column headings sort too. |
-| **Columns** | Last, Change, Change percent, Volume, Exchange, Market status. |
+| **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, Extended hours, and Descending. Column headings sort too. |
+| **Columns** | Last, Change, Change percent, Volume, [Extended hours](#pre-market-and-post-market-prices), Exchange, Market status. |
 | **Filter by Flag** | Shows only one flag colour. **Show All** clears it. |
 | **Show Details** | A panel under the list with price, volume, status, last update and the lists that hold the selected row. |
 | **Import Symbols…**, **Export to File…**, **Copy as Text** | Move a list in or out. |
@@ -53,6 +53,9 @@ While the US stock market's regular session is shut, a stock has two prices:
 
 - **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
+- To see the move in the list itself, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and its heading sorts by it. A market with no extended price has an empty cell and sorts last.
+
+![Watchlist with the Ext column showing pre-market changes](/images/markets/watchlist-ext-column.png)
 
 Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. The candles cover the regular session unless the chart shows [extended or overnight hours](/charts/charts#extended-and-overnight-hours), where the candles carry the price themselves and there is no second tag.
 
