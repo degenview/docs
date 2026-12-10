@@ -29,6 +29,7 @@ Prediction markets and CoinMarketCap charts cannot be part of a formula.
 
 - The open and close are the formula applied to the markets' opens and closes.
 - The high and low also take in the formula applied to all the highs and to all the lows. This is how TradingView draws its daily spread charts. On shorter intervals TradingView says it works from 1-minute data and DegenView does not, so wicks there can differ.
+- Weekly, monthly and other candles longer than a day are the formula's daily candles put together, as on TradingView.
 - Only times where every market has a candle are drawn. A formula with a stock in it therefore shows the stock's trading hours, and reads as closed when the stock's market is.
 - Volume is the sum of the markets' volumes.
 
