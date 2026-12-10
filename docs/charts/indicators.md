@@ -88,7 +88,7 @@ Indicators on the price chart are drawn behind the candles, so they do not cover
 - **Point** at an indicator's line, mark or box to bring the whole indicator to the front. It goes back when you move away. Pointing at a candle does the same for the candles.
 - **Click** it to select it. A selected indicator stays in front until you click somewhere else or press Esc.
 
-A [Pine script](/pine/using-scripts) can ask to be drawn in front with `behind_chart = false`, and you can change the order yourself: right-click the script's row and choose **Visual order ▸ Bring to front** or **Send behind chart**. Tables and a strategy's trade markers are always in front.
+A [Pine script](/pine/using-scripts) can ask to be drawn in front with `behind_chart = false`, and you can change the order yourself: open **More** on the script's row and choose **Bring to front** or **Send behind chart** under **Visual order**. Tables and a strategy's trade markers are always in front.
 
 ## Panes
 
