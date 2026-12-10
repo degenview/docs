@@ -2,7 +2,7 @@
 
 Pine Studio is where you write, test and manage Pine Script indicators and strategies. Scripts run on your own computer, and you can put them on any chart.
 
-Pine Script is TradingView's scripting language. DegenView runs Pine Script v6 with its own engine and is not affiliated with TradingView.
+Pine Script is TradingView's scripting language. DegenView runs Pine Script v6 and v5 with its own engine and is not affiliated with TradingView.
 
 ![Pine Studio with a strategy on the preview chart, its report and the code editor](/images/pine/studio.png)
 

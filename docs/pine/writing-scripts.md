@@ -2,7 +2,7 @@
 
 Pine Studio has a script picker, a code editor and a preview chart that re-runs your script as you type. A drawer under the preview shows the script's inputs, report, problems and logs.
 
-Every script needs a `//@version=6` line, normally the first. See [What Pine supports](/pine/language).
+Every script needs a `//@version=6` or `//@version=5` line, normally the first. Highlighting, suggestions and errors follow it. See [What Pine supports](/pine/language#versions).
 
 ## Create and manage scripts
 
@@ -44,6 +44,16 @@ The editor shows a status line under the code: whether the script compiles, how 
 Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Open the [script picker](#the-script-picker) with ⌃⌘S (Ctrl+B), and show or hide the preview chart with ⌥⌘P (Ctrl+Shift+P). The **Left of Code**, **Above Code** and **Below Code** menu moves the preview.
 
 The editor shows a colour swatch next to fixed colours such as `color.red` or `#FF8800`. Click it to open a picker that rewrites the code.
+
+## Convert a version 5 script to version 6
+
+A version 5 script runs as it is, so converting is up to you. With one open, choose **File ▸ Convert to v6…**.
+
+DegenView lists the lines that need a look before anything changes. **Convert** then rewrites the script, keeping your comments and layout. Undo brings the version 5 script back.
+
+![The Convert to Pine Script v6 review, listing lines that may behave differently](/images/pine/convert-v6.png)
+
+The script must compile first. Lines in orange still do not compile as version 6 and need fixing by hand. The other lines compile but can behave differently, so compare the two versions' results, above all a strategy's [report](/pine/strategy-reports): version 6 adds a [margin requirement](/pine/strategy-reports#margin) that version 5 did not have.
 
 ## The preview chart
 

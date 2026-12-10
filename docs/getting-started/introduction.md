@@ -8,7 +8,7 @@ DegenView is a free, open-source market dashboard for macOS, Windows and Linux. 
 
 - **Watch markets.** Crypto from Binance (spot and perpetual futures), Coinbase, OKX, Kraken, Bybit (spot and perpetual futures), Bitget (spot and perpetual futures), KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid (spot and perpetual futures), CoinGecko and DEXScreener, US stocks and ETFs from Alpaca, forex, metals and index CFDs from [Tiingo and Oanda](/markets/forex), prediction markets from Polymarket and Kalshi, and CoinMarketCap's Altcoin Season and Fear & Greed indices. See [Adding charts](/markets/adding-charts).
 - **Analyse.** 18 chart types, indicators, drawing tools and linked charts. See [Charts](/charts/charts) and [Drawing basics](/drawings/overview).
-- **Script.** Write [Pine Script v6](/pine/overview) in Pine Studio and run it on your own machine.
+- **Script.** Write [Pine Script](/pine/overview) v6 or v5 in Pine Studio and run it on your own machine.
 - **Get alerted.** [Price alerts](/alerts/price-alerts), [script alerts](/alerts/script-alerts), desktop notifications and webhooks.
 - **Practise.** [Paper trading](/trading/paper-trading) with simulated money and [historical replay](/trading/replay).
 - **Track.** A [portfolio](/portfolio/overview) built from your transactions.
