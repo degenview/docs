@@ -29,7 +29,7 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
@@ -44,6 +44,16 @@ The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **S
 Yahoo Finance also lists exchange-traded funds on European exchanges, found by their ticker suffix: `.PA` (Paris), `.AS` (Amsterdam), `.BR` (Brussels), `.DE` (Xetra), `.MI` (Milan), `.MC` (Madrid), `.VI` (Vienna) and `.SW` (Zurich), such as `IWDA.AS` or `SXR8.DE`. A fund is listed only when Yahoo prices it in its exchange's currency (euros, or Swiss francs for `.SW`), and its price shows that currency. Shares on those exchanges are not listed, nor are funds in London, and a European fund has no options, company events or financials.
 
 Yahoo Finance says which of its results are funds. Alpaca does not, so DegenView checks Alpaca's results against the Nasdaq Trader symbol lists, which it downloads once a day. If that download fails, Alpaca's funds appear under **Stocks** until it works again. A fund you picked before this tab existed also stays under **Stocks** until you pick it again.
+
+## Canadian stocks and ETFs
+
+Yahoo Finance lists shares and ETFs on the Toronto Stock Exchange (`.TO`) and the TSX Venture Exchange (`.V`), with no key: for example `RY.TO`, `ENB.TO` or `VDY.TO`. Search by company name or ticker, or type `TSX:RY` or `TSXV:` and a ticker as TradingView writes them. A class or unit is written with a hyphen, as in `BBD-B.TO`.
+
+![The symbol picker listing Royal Bank of Canada in Toronto above its US listing](/images/markets/symbol-picker-canada.png)
+
+Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dollars. Charts follow Toronto's session, 9:30 to 16:00 Eastern, with its own holidays and its early close on 24 December. There is no pre or post market, no options, company events or financials, and Cboe Canada (`.NE`) is not listed.
+
+A [portfolio](/portfolio/overview) cannot hold a listing priced in Canadian dollars, since it has no Canadian dollar to convert from.
 
 ## Indices
 

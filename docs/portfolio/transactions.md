@@ -33,7 +33,7 @@ The **Transactions** section lists every row. Search by asset, notes or source, 
 
 Use a row's menu for **Edit**, **Duplicate** or **Delete**. Duplicate opens a copy you can adjust. Deleting asks you to confirm, then recalculates holdings, cost basis and history.
 
-A portfolio holds assets, so indices and perpetual futures are refused, in imports too.
+A portfolio holds assets, so indices and perpetual futures are refused, in imports too. So are listings priced in Canadian dollars, such as `RY.TO`.
 
 ## Import and export
 
