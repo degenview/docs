@@ -54,7 +54,7 @@ While the US stock market's regular session is shut, a stock has two prices:
 - **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
 - A line under **Last** gives that price and its change since the close, tagged **Pre** or **Post**. With **Show Symbol Subtitle** off, rows have no room for it and show the dot alone.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
-- To see the move in the list itself, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and its heading sorts by it. A market with no extended price has an empty cell and sorts last.
+- To line those changes up and sort by them, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and the line under **Last** then leaves the percentage to it. A market with no extended price has an empty cell and sorts last.
 
 ![Watchlist rows with pre-market prices and the Ext column](/images/markets/watchlist-ext-column.png)
 
