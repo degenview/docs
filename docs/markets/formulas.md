@@ -24,14 +24,23 @@ The same works for **Compare**, **Add Chart** and a watchlist's plus.
 - Two coin or currency names on their own, such as `BTC/USDT`, `BTC/ETH` or `SOL/BNB`, are searched as a trading pair. To divide one coin's price by another's, write full symbols: `ETHUSDT/BTCUSDT`.
 - Where a symbol itself holds `-` or `/`, put a space before the minus or divide sign if you mean the sign.
 
-Prediction markets, CoinMarketCap charts and [your own data](your-own-data.md) cannot be part of a formula.
+Prediction markets and CoinMarketCap charts cannot be part of a formula.
+
+## Your own data in a formula
+
+A series of [your own data](your-own-data.md) goes into a formula by its code, such as `CUSTOM:GOLD/BINANCE:BTCUSDT`, or `CUSTOM:CPI.YOY` for one field of a series.
+
+- A series of candles is matched like a market: there is a candle only where it has one, so daily candles of yours cannot be shown on an hourly chart.
+- A series of single numbers, such as a rate, a monthly figure or ticks, keeps its last value until the next one arrives. The formula starts at its first value.
+- When your data changes, the formula is redrawn. It is marked stale once a series in it is older than that series allows.
+- A [price alert](/alerts/price-alerts) on it goes off when a market moves or a new value arrives. Importing older rows or correcting a value does not set it off.
 
 ## What the candles are
 
 - The open and close are the formula applied to the markets' opens and closes.
 - The high and low also take in the formula applied to all the highs and to all the lows. This is how TradingView draws its daily spread charts. On shorter intervals TradingView says it works from 1-minute data and DegenView does not, so wicks there can differ.
 - Weekly, monthly and other candles longer than a day are the formula's daily candles put together, as on TradingView.
-- Only times where every market has a candle are drawn. A formula with a stock in it therefore shows the stock's trading hours, and reads as closed when the stock's market is.
+- Only times where every market has a candle are drawn. A formula with a stock in it therefore shows the stock's trading hours, and reads as closed when the stock's market is. A series of single numbers of [your own](#your-own-data-in-a-formula) is the exception.
 - Volume is the sum of the markets' volumes.
 
 ## Good to know

@@ -82,6 +82,10 @@ Each source shows its state, symbols, how much it holds and any rows it could no
 
 **New data expected every** (under **Advanced options**) marks a chart **Stale** when updates stop. **Keep data for (days)** removes older data.
 
+## In a formula
+
+Your symbols work in [formula charts](formulas.md#your-own-data-in-a-formula), such as `CUSTOM:GOLD/BINANCE:BTCUSDT`.
+
 ## In Pine scripts
 
 A script on a custom chart works as on any chart, and any script can read your data:
