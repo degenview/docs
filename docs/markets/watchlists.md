@@ -39,6 +39,7 @@ The **…** button in the header opens **Watchlist options**.
 | **Add Section…** | Groups rows under a heading you can collapse. |
 | **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, Extended hours, and Descending. Column headings sort too. |
 | **Columns** | Last, Change, Change percent, Volume, [Extended hours](#pre-market-and-post-market-prices), Exchange, Market status. |
+| **Symbol Display** | *(Newer builds)* Choose **Company Name** (default) or **Ticker Symbol** to show only tickers on rows instead of company names. Saved per list. |
 | **Filter by Flag** | Shows only one flag colour. **Show All** clears it. |
 | **Show Details** | A panel under the list with price, volume, status, last update and the lists that hold the selected row. |
 | **Import Symbols…**, **Export to File…**, **Copy as Text** | Move a list in or out. |
