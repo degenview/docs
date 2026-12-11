@@ -44,7 +44,11 @@ You see the same box as with the **Ruler**: percent and price change, bars and t
 
 To remove it, click the chart, drag the chart, press Esc or right-click. Shift-click an empty spot to start the next one. It also goes when you pick another tool, change the market or timeframe, or click another chart.
 
-Over a drawing, Shift works as before: a click selects several drawings.
+Over a drawing, a Shift-click selects several drawings. A Shift-drag over a drawing that is not selected measures, and a Shift-drag on a selected one [moves it](#shift-while-drawing).
+
+::: info Newer builds
+Measuring over a drawing is newer than the last release candidate. Older builds move the chart instead.
+:::
 
 ## Favorite tools
 
@@ -80,7 +84,17 @@ How you place a drawing depends on how many points it needs.
 | Polyline and Path | Click each vertex (up to 5,000). Double-click, Return, Esc or right-click to finish. Clicking the first vertex closes a Polyline. |
 | Brush and Highlighter | Press, drag, release. |
 
-Hold Shift to keep a Rectangle or Ellipse square, and to keep Fib circles round.
+### Shift while drawing
+
+- Hold Shift to keep a **Rectangle** or **Ellipse** square, and to keep **Fib circles** round.
+- Hold Shift to keep a line (trend line, ray, info line, extended line, trend angle, arrow, arrow marker) or the first edge of a channel (**Parallel channel**, **Flat top/bottom**, **Disjoint channel**) level, upright or at 45°. This works while you place the second point and while you drag either of those two ends. The other points of a channel stay free.
+- Hold Shift while you drag a selected drawing by its body to move it along one direction only, across or up and down, whichever the pointer has gone further.
+
+Pitchforks and the regression trend are not held to an angle.
+
+::: info Newer builds
+Shift on channels, on a dragged end and on a dragged drawing is newer than the last release candidate.
+:::
 
 A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve.
 
