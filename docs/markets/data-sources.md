@@ -12,7 +12,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **Coinbase** | Crypto | Refreshes every few seconds. Older history loads as you scroll back. |
 | **OKX** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. |
 | **Kraken** | Crypto | Spot markets, no key. Live candle updates. Keeps only its newest 720 candles per timeframe (12 hours of 1m, 30 days of 1h, 2 years of 1D) and allows one request every few seconds, so there is little history to scroll back to and it refreshes slowly between live updates. |
-| **Bybit** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
+| **Bybit** | Crypto | Spot markets and [USDT and inverse perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. Not served in some countries. |
 | **Bitget** | Crypto | Spot markets and [USDT perpetual futures](#perpetual-futures), no key. Live candle updates. Older history loads as you scroll back. There are no 2h candles from Bitget itself; DegenView builds them from shorter ones. Its tokenised stocks on the spot market (names such as `rAAPL`) are left out of search. Not served in some countries. |
 | **KuCoin** | Crypto | Spot markets, no key. Live candle updates, except on 1W. Older history loads as you scroll back. Perpetual futures are not included. |
 | **Gate.io** | Crypto | Spot markets, no key. Live candle updates. History reaches back about 8,900 candles of the timeframe. Not served in some countries. |
@@ -38,6 +38,8 @@ Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, 
 
 Binance, Bybit and Bitget list a perpetual next to many spot pairs (USDⓈ-M on Binance, USDT-settled on Bybit and Bitget). Its price differs from spot, so DegenView treats it as a market of its own, written with `.P` at the end: `BTCUSDT` is spot, `BTCUSDT.P` is the perpetual. Search for `btc` and each perpetual sits right under its exchange's spot pair, labelled **Perpetual**.
 
+Bybit also lists inverse (coin-margined) perpetuals, quoted in `USD`, such as `BTCUSD.P`. Their volume is in US dollars, as on TradingView. The [order book](/charts/order-book) shows their sizes in the coin.
+
 A perpetual chart has history and live candles, and on Binance and Bybit its own [order book](/charts/order-book). You can put it in a [watchlist](/markets/watchlists), set price alerts on it and draw it over a spot chart with [Compare](/charts/compare).
 
 What is different from spot:
@@ -45,7 +47,7 @@ What is different from spot:
 - On Binance there are no **1s** candles, or other lengths made from seconds.
 - Watchlist prices of a Bybit perpetual refresh every few seconds instead of streaming.
 - It cannot be added to a portfolio as an asset.
-- Funding rate, mark price and leverage are not shown. Coin-margined and dated futures are not listed, nor are Bybit's and Bitget's USDC perpetuals.
+- Funding rate, mark price and leverage are not shown. Dated futures are not listed, nor are Binance's and Bitget's coin-margined contracts or Bybit's and Bitget's USDC perpetuals.
 
 ## Hyperliquid
 
