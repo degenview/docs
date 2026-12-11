@@ -90,7 +90,7 @@ Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): *
 
 Picking and moving work as in TradingView.
 
-- Press a drawing's line, border or handle to select it. You can drag it in the same motion.
+- Press a drawing's line, border, handle, label or text to select it. You can drag it in the same motion.
 - ⌘-click (Ctrl+click on Windows and Linux) to select several, which then move, lock, hide, duplicate and delete together.
 - Drag with ⌘ (or Ctrl) held to move a copy and leave the original in place.
 - The inside of a filled shape is not part of it until it is selected: dragging there moves the chart. Once a Rectangle, Circle or Ellipse is selected, you can drag it by its inside.
