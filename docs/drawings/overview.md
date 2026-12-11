@@ -88,7 +88,15 @@ Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): *
 
 ## Select and edit
 
-Click a drawing to select it. Shift-click to select several, which then move, lock, hide, duplicate and delete together.
+Picking and moving work as in TradingView.
+
+- Press a drawing's line, border or handle to select it. You can drag it in the same motion.
+- ⌘-click (Ctrl+click on Windows and Linux) to select several, which then move, lock, hide, duplicate and delete together.
+- Drag with ⌘ (or Ctrl) held to move a copy and leave the original in place.
+- The inside of a filled shape is not part of it until it is selected: dragging there moves the chart. Once a Rectangle, Circle or Ellipse is selected, you can drag it by its inside.
+- A locked drawing can be selected but not moved. Dragging it moves the chart.
+- Drawings cannot be selected or moved while a drawing tool is in use.
+- Click an empty spot to clear the selection.
 
 A floating toolbar appears next to it with colours, thickness, line style, text, settings, lock, hide, duplicate and delete (red).
 
