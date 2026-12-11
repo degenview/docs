@@ -33,7 +33,7 @@ Pattern and wave tools never find patterns, check rules or call a pattern valid 
 
 ### Positions and forecasts
 
-**Long position** and **Short position** show a target and a stop around an entry, with the profit, loss and reward over risk. They are labelled "(hypothetical)". Settings are account (default 1,000), lot, risk (default 25 % of the account), leverage, **Compact stats** and **Always show stats**. To trade for real, use [Paper trading](/trading/paper-trading).
+**Long position** and **Short position** show a target and a stop around an entry, with the profit, loss and reward over risk. They are labelled "(hypothetical)". On the left side, drag the target or stop handle to change its price, or the entry handle to move the entry and where the position starts. The handle on the right changes the width. Settings are account (default 1,000), lot, risk (default 25 % of the account), leverage, **Compact stats** and **Always show stats**. To trade for real, use [Paper trading](/trading/paper-trading).
 
 ![A long position closed at its target on BTCUSDT](/images/drawings/position-progress.png)
 
