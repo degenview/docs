@@ -20,7 +20,7 @@ In the sheet, the **Preset** buttons set everything at once: **Read only**, **Ev
 
 An assistant sees every tool DegenView offers, including the ones its credential may not use. Each description ends with the permission the tool needs. If the assistant calls one it may not use, the call is refused and the reply names the permission and each place that is missing it: the client's own switch, **Maximum permissions**, or the **Remote ceiling**. Turn it on there and the assistant can use it on its next call, without reconnecting.
 
-The permissions come in eight groups:
+The permissions come in nine groups:
 
 | Group | What it covers |
 |---|---|
@@ -32,6 +32,9 @@ The permissions come in eight groups:
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
+| Data Sources | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
+
+Without the permission to read your own data, an assistant gets no value of it from any tool: not from search, quotes, candles, a chart that shows it, or a picture of that chart. No tool can create or change a connection or remove data.
 
 ## Approvals
 
