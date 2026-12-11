@@ -34,7 +34,7 @@ features:
     details: Lines, Fibonacci, Gann, patterns, Elliott waves, forecasts, measurers, notes and more, all anchored to time and price.
     link: /drawings/overview
   - title: Pine Script on your machine
-    details: Write and run Pine Script v6 locally in Pine Studio, with a step debugger, profiler and optional AI assistant.
+    details: Write and run Pine Script v6 and v5 locally in Pine Studio, with a step debugger, profiler and optional AI assistant.
     link: /pine/overview
   - title: Watchlists and layouts
     details: Keep several watchlists, save chart layouts by name and pick up where you left off in tabs and windows.
