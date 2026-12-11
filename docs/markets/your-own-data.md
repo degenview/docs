@@ -1,9 +1,5 @@
 # Your own data
 
-::: info Newer builds
-Data sources of your own are not in the last release yet.
-:::
-
 Bring your own numbers into DegenView and chart them like any market: a spreadsheet export, a web API, a live feed, a database or values your own program sends. Each series becomes a symbol such as `CUSTOM:MY_FUND`. Search for it, put it in a watchlist, [compare](/charts/compare) it with Bitcoin, read it from [Pine](#in-pine-scripts) or set an [alert](#alerts) on it.
 
 Everything is set up under **Settings ▸ Data Sources ▸ Add a source**. Your data stays on this computer: it is not uploaded and not synced with iCloud. A custom symbol can never be traded.

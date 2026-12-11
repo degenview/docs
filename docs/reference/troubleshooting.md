@@ -10,6 +10,10 @@ If a refresh fails, DegenView keeps the last data on screen and shows a pill suc
 
 Open **Settings ▸ Network** and read the badge. **Connecting directly** while your VPN or network needs a proxy means DegenView found none: choose **Manual** and enter the proxy's host and port, or start DegenView with `HTTPS_PROXY` set. If a local service stops working, add its host under **Hosts that connect directly**. Live price feeds need an HTTP or SOCKS5 proxy. See [Network and proxy](/settings/network).
 
+## Nothing loads after turning on DNS over HTTPS
+
+Open **Settings ▸ Network** and read the line under **DNS over HTTPS**. If the server cannot be reached, choose another one or turn **Use DNS over HTTPS** off. If only a name inside your company or home network fails, add it under **Names your system looks up**. See [DNS over HTTPS](/settings/network#dns-over-https).
+
 ## A chart from Bybit, Gate.io or another exchange says it is unavailable
 
 A few exchanges refuse requests from some countries, and the chart shows a warning instead of candles. Try a different exchange for the same coin, or a VPN or proxy that exits elsewhere (see [Network and proxy](/settings/network)). Kraken allows one request every few seconds, so its charts refresh slowly between live updates. See [Data sources](/markets/data-sources).

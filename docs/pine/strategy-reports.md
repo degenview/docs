@@ -2,6 +2,8 @@
 
 A strategy places simulated trades on the candles of the chart it runs on. Its results are shown in two places: the **Report** tab of [Pine Studio](/pine/writing-scripts), and **Chart settings ▸ Scripts** under **Backtest**, for a strategy that is on a chart. Both read the same results. The Report tab has the room for everything below; the chart settings keep to a compact summary.
 
+In Pine Studio the strategy runs over the preview's [history range](/pine/writing-scripts#the-preview-chart): 500 bars unless you pick more. Under the figures the report says which dates and how many bars they are of.
+
 ## Figures
 
 | Figure | What it is |

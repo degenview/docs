@@ -12,14 +12,14 @@ Press ⌘, (Ctrl+, on Windows and Linux). On macOS you can also use **Settings�
 
 | Page | What it does |
 |---|---|
-| **Appearance** | Theme (**System**, **Light**, **Dark**), what tabs show and the interface language. See [Appearance and themes](/workspace/appearance) and [Language](/workspace/language). |
+| **Appearance** | Theme (**System**, **Light**, **Dark**), what tabs show, the interface language, the chart time zone and the daily change of crypto and forex markets. See [Appearance and themes](/workspace/appearance) and [Language](/workspace/language). |
 | **Pine Studio** | The look of the code editor: editor themes, font, size and line height. See [Writing scripts](/pine/writing-scripts). |
 | **Alpaca** | Your **API Key ID** and **Secret Key**. Optional: US stocks and ETFs also come from Yahoo Finance without keys. See [Data sources](/markets/data-sources). |
 | **Oanda** | Environment, **Account ID** and **Access Token** for Oanda forex. See [Forex](/markets/forex#oanda). |
 | **Tiingo** | Your Tiingo token, the background history download, and the size of the saved history with **Delete History…**. See [Forex](/markets/forex). |
 | **SEC EDGAR** | Your contact email, needed for company earnings, statements and filings. See [US stocks](/markets/us-stocks). |
 | **CoinMarketCap** | An optional key for higher rate limits. Without one, DegenView uses the public API. **Test Connection** checks a key. |
-| **Network** | Whether DegenView uses a proxy: **System**, **Manual** (HTTP or SOCKS5) or **Off**, and hosts that skip it. See [Network and proxy](/settings/network). |
+| **Network** | Whether DegenView uses a proxy: **System**, **Manual** (HTTP or SOCKS5) or **Off**, and hosts that skip it. Also **DNS over HTTPS**. See [Network, proxy and DNS](/settings/network). |
 | **AI Assistant** | Provider, model and key for the Pine Studio assistant. The key is yours, and the assistant sends your script text to that provider. See [AI assistant](/pine/ai-assistant). |
 | **Notifications** | How price alerts are delivered: delivery on or off, sound, in-app banners and, on macOS, system notifications and the background agent. See [Delivery](/alerts/delivery). |
 | **Webhooks** | Web addresses that alerts can post to. See [Delivery](/alerts/delivery). |

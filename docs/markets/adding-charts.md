@@ -11,7 +11,7 @@ A chart follows one market: a crypto pair, a US stock, a forex pair, a predictio
 
 ![Add Chart sheet before typing, showing crypto suggestions](/images/markets/add-chart-start.png)
 
-Crypto search asks Binance, Coinbase, OKX, Kraken, Bybit, Bitget, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, DEXScreener and CoinGecko together and groups the results by provider. The same symbol from two providers stays two separate charts, so you can keep a Binance chart and a Kraken chart of the same coin side by side.
+Crypto search asks Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, DEXScreener and CoinGecko together and groups the results by provider. The same symbol from two providers stays two separate charts, so you can keep a Binance chart and a Kraken chart of the same coin side by side.
 
 ![Add Chart sheet with search results grouped by provider](/images/markets/add-chart.png)
 
@@ -22,7 +22,7 @@ Markets you picked before show up under **Recent**. Use **Clear**, or right-clic
 | Section | Notes |
 | --- | --- |
 | **Crypto** | Pairs and on-chain tokens. No key needed. |
-| **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys: see [Data sources](/markets/data-sources). |
+| **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys, and [Canadian listings](/markets/symbol-search#canadian-stocks-and-etfs) from Yahoo Finance: see [Data sources](/markets/data-sources). |
 | **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. |
 | **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). Newer builds also list [biquote](/markets/data-sources#biquote), with no key. |
 | **Predictions** | Polymarket and Kalshi. Use the provider dropdown to switch. |

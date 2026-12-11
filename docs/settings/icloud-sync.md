@@ -36,7 +36,7 @@ The **What syncs** switches let you turn off a kind of data for this Mac:
 
 ## What never syncs
 
-Market data caches, the saved [Tiingo history](/markets/forex#history-kept-on-your-computer), portfolio value history, webhook endpoints and their secrets, API keys, MCP access, which windows and tabs are open, the indicators and scripts you used last, and where the favorite-tools bar sits. Alerts you sync arrive switched off on your other Macs, so each alert notifies from one Mac only.
+Market data caches, the saved [Tiingo history](/markets/forex#history-kept-on-your-computer), portfolio value history, webhook endpoints and their secrets, API keys, MCP access, which windows and tabs are open, the indicators and scripts you used last, where the favorite-tools bar sits, and the chart time zone and [date and time format](/charts/settings-templates#dates-and-times). Alerts you sync arrive switched off on your other Macs, so each alert notifies from one Mac only.
 
 ## Things to know
 

@@ -18,7 +18,9 @@ There are three layers, and an assistant gets only what all of them allow.
 
 In the sheet, the **Preset** buttons set everything at once: **Read only**, **Everything** and **None**. Below them, each permission has a switch, and changes apply immediately. A dot marks permissions that can change DegenView. A permission the maximum does not allow reads **Held back: the maximum does not allow this**.
 
-The permissions come in nine groups (eight in the last release):
+An assistant sees every tool DegenView offers, including the ones its credential may not use. Each description ends with the permission the tool needs. If the assistant calls one it may not use, the call is refused and the reply names the permission and each place that is missing it: the client's own switch, **Maximum permissions**, or the **Remote ceiling**. Turn it on there and the assistant can use it on its next call, without reconnecting.
+
+The permissions come in nine groups:
 
 | Group | What it covers |
 |---|---|
@@ -26,11 +28,11 @@ The permissions come in nine groups (eight in the last release):
 | Drawings | Read, draw and edit, delete |
 | Price Alerts | Read, create, edit, pause, delete |
 | Pine Scripts | List, read, edit drafts, save, compile, read inputs, styles, reports and alerts |
-| Markets | Search markets and read quotes |
+| Markets | Search markets, read quotes and, in newer builds, read a US stock's company data |
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
-| Data Sources (newer builds) | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
+| Data Sources | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
 
 Without the permission to read your own data, an assistant gets no value of it from any tool: not from search, quotes, candles, a chart that shows it, or a picture of that chart. No tool can create or change a connection or remove data.
 

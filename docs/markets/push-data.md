@@ -1,9 +1,5 @@
 # Send data from your programs
 
-::: info Newer builds
-Data sources of your own are not in the last release yet.
-:::
-
 A script or bot on the same computer can send values to DegenView, which charts them as `CUSTOM:NAME` symbols like [any other data of yours](/markets/your-own-data).
 
 ## Set it up

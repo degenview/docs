@@ -31,12 +31,29 @@ These are the [same eleven indices you can chart](/markets/symbol-search#indices
 - Below daily, 09:30 to 16:00 New York is read, except for the VIX: it is read over [its whole day](/markets/symbol-search#vix-hours). On a VIX chart, `syminfo.timezone` is `America/Chicago` and `session.ismarket` covers those hours.
 - `volume` is zero where an index has none. The [table of indices](/markets/symbol-search#indices) says which have it, and whether only below daily.
 
+## Crypto market caps and exchange prefixes
+
+A script reads the [crypto market caps](/markets/symbol-search#crypto-market-caps) with the exchange `CRYPTOCAP`, or by their bare ticker:
+
+```pine
+//@version=6
+indicator("BTC dominance vs the market")
+plot(request.security("CRYPTOCAP:BTC.D", "D", close))
+plot(request.security("TOTAL3", "D", close) / request.security("TOTAL", "D", close) * 100)
+```
+
+Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index, and a well-known US stock or fund such as `AAPL` or `SPY` means the share, as on TradingView. Any other bare symbol is a Binance market. Name other stocks with their exchange, such as `NYSE:KO`.
+
+Any exchange the symbol search lists can be written as a prefix, in any case, and so can the US stock exchanges: `NASDAQ:AAPL`, `NYSE:IBM` and `ARCA:SPY` come from Alpaca once your API keys are saved, and from Yahoo Finance without them. An exchange DegenView has no data for (`POLONIEX:BTCUSDT`) is an error that names it.
+
+Inside `request.security`, `syminfo.*` still describes the chart's own symbol, not the one you asked for.
+
 ## Limits
 
 | Limit | Value |
 | --- | --- |
 | Script size | Up to 500,000 characters and 50,000 words and symbols |
-| Run time | 10 seconds per run |
+| Run time | 40 seconds per run |
 | Work per bar | 20 million operations |
 | Function call depth | 64 |
 

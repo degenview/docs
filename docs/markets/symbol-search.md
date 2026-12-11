@@ -16,22 +16,44 @@ With no chart on the tab, the same search adds one.
 
 ## Finding the right market
 
-Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple").
+Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple"). You can also type a [formula](/markets/formulas) such as `ETHUSDT/BTCUSDT`.
 
 Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) comes first, from every exchange that lists it, so you can pick Binance's `BTCUSDT` or Coinbase's `BTC-USD` at a glance. Markets that merely include the asset in another currency, such as `BTCTRY`, follow below them, and unrelated names come last.
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
-- **All, Stocks, Crypto, Forex, Watchlists** (and [**Indices**](#indices) and [**Futures**](#futures-and-currency-pairs)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
+- **All, Stocks, Crypto, Forex, Watchlists** (and [**ETFs**](#etfs), [**Indices**](#indices), [**Futures**](#futures-and-currency-pairs) and [**Options**](#options)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
 - With nothing typed, the list shows markets you picked recently, or a few popular ones if you have none yet.
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, and [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
+
+## ETFs
+
+::: info Newer builds
+The **ETFs** tab is not in the latest release yet.
+:::
+
+The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
+
+Yahoo Finance also lists exchange-traded funds on European exchanges, found by their ticker suffix: `.PA` (Paris), `.AS` (Amsterdam), `.BR` (Brussels), `.DE` (Xetra), `.MI` (Milan), `.MC` (Madrid), `.VI` (Vienna) and `.SW` (Zurich), such as `IWDA.AS` or `SXR8.DE`. A fund is listed only when Yahoo prices it in its exchange's currency (euros, or Swiss francs for `.SW`), and its price shows that currency. Shares on those exchanges are not listed, nor are funds in London, and a European fund has no options, company events or financials.
+
+Yahoo Finance says which of its results are funds. Alpaca does not, so DegenView checks Alpaca's results against the Nasdaq Trader symbol lists, which it downloads once a day. If that download fails, Alpaca's funds appear under **Stocks** until it works again. A fund you picked before this tab existed also stays under **Stocks** until you pick it again.
+
+## Canadian stocks and ETFs
+
+Yahoo Finance lists shares and ETFs on the Toronto Stock Exchange (`.TO`) and the TSX Venture Exchange (`.V`), with no key: for example `RY.TO`, `ENB.TO` or `VDY.TO`. Search by company name or ticker, or type `TSX:RY` or `TSXV:` and a ticker as TradingView writes them. A class or unit is written with a hyphen, as in `BBD-B.TO`.
+
+![The symbol picker listing Royal Bank of Canada in Toronto above its US listing](/images/markets/symbol-picker-canada.png)
+
+Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dollars. Charts follow Toronto's session, 9:30 to 16:00 Eastern, with its own holidays and its early close on 24 December. There is no pre or post market, no options, company events or financials, and Cboe Canada (`.NE`) is not listed.
+
+A [portfolio](/portfolio/overview) holds these listings in Canadian dollars and converts them to the currency it shows, which can be the Canadian dollar.
 
 ## Indices
 
@@ -53,7 +75,7 @@ The **Indices** tab lists these US indices from Yahoo Finance before you type an
 
 ![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
 
-Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
+Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. The tab also lists the [crypto market caps](#crypto-market-caps) under a second heading, **Crypto market cap**. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
 
 An index is a number, not something you own:
 
@@ -74,6 +96,30 @@ The VIX is calculated for longer than stocks trade, so its chart is cut differen
 - There are no candles on exchange holidays.
 - The watchlist and search show the market as open during those hours.
 - **Session statistics** on intraday candles use only those that reach into 09:30 to 16:00.
+
+## Crypto market caps
+
+The crypto market as TradingView counts it under `CRYPTOCAP`: the 125 coins of the greatest market cap, so wrapped, staked and bridged tokens are left out. The figures are made from CoinMarketCap's data, so today's are within about 0.1 % of TradingView's. The **Indices** tab lists them under **Crypto market cap** before you type, and search finds them in **All**, **Crypto** and **Indices**. No key is needed.
+
+| Symbol | What it is | Unit |
+| --- | --- | --- |
+| `TOTAL` | The market cap of the top 125 coins | US dollars |
+| `TOTAL2` | The same without Bitcoin | US dollars |
+| `TOTAL3` | The same without Bitcoin and Ether | US dollars |
+| `BTC.D` | Bitcoin's share of `TOTAL` | percent |
+| `ETH.D` | Ether's share of `TOTAL` | percent |
+| `USDT.D` | Tether's share of `TOTAL` | percent |
+
+Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its own markets first, then its dominance, then the caps that only name it (`TOTAL2` is "excluding BTC"). A cap is written in thousands, millions, billions or trillions of dollars (`1.729T`), a dominance as a percent with two decimals.
+
+- The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
+- The past is CoinMarketCap's whole market, scaled by the share the top 125 coins have of it today. TradingView recalculates its own past when its list of coins changes, so before about 2025 the two can differ by 1 to 3 %.
+- Candles come in any length that is a whole number of 5 minutes, from **5m** up. **1m** and seconds are not offered.
+- Each candle is built from the finest readings that cover it, never from two kinds: candles of up to about six days (a day, 4 hours) from 5-minute readings for the newest week or two, candles up to about eleven weeks (a week, a month) from hourly readings, and quarters, years and anything older from CoinMarketCap's daily snapshot reading or readings of that UTC day, so an old day's high and low come from few samples. A candle keeps how it was built while it is open, when it closes and after a restart, so its high and low do not change at the close. The first picture of a long chart takes a few seconds, as the site is asked about once a second.
+- There is no volume, and the charts refresh slowly: the site is asked about once a second at most.
+- They take indicators and [price alerts](/alerts/price-alerts), and can be put in a [watchlist](/markets/watchlists). They cannot be traded on [paper](/trading/paper-trading) or added to a [portfolio](/portfolio/transactions).
+- A watchlist imports one as `CRYPTOCAP:TOTAL`, and an import from TradingView offers `CRYPTOCAP:TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D` as **Not the same figure**: both count the same 125 coins, but from different data, and DegenView scales the past by today's share, so recent levels agree closely, older ones can differ by a few percent, and a drawing placed on one can land a little off on the other. Its other tickers, such as `USDC.D`, are not matched.
+- [Scripts can read them](/pine/language#crypto-market-caps-and-exchange-prefixes) as `CRYPTOCAP:TOTAL` or just `TOTAL`.
 
 ## Futures and currency pairs
 
@@ -101,9 +147,29 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 
 A watchlist imports one as `YAHOO:GC=F`.
 
+## Options
+
+Yahoo Finance and Alpaca list options on US stocks and ETFs. Yahoo Finance needs no key; Alpaca needs [your keys](/markets/data-sources#set-up-alpaca-for-stocks-optional). Open the search and choose the **Options** tab.
+
+1. Pick a stock or ETF: one of the popular rows, or type a ticker or company name. **Return** shows its options. The row you pick says which source the options come from: the popular rows are Yahoo Finance's unless you choose Alpaca in the pull-down at the right of the tabs.
+2. The pull-down at the right of the tabs sets the **expiry date**; **Calls** and **Puts** sit above the table. Type a number to filter the strikes. The shaded rows are in the money.
+3. Highlight a contract and press **Return** to put it on the chart, or **+** to add it as a new one. **Esc** goes back to the stock.
+
+![The Options tab showing the chain of a stock, with expiry date, calls and puts](/images/markets/symbol-picker-options.png)
+
+The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes. It sends **IV** for only some contracts, so many rows have none.
+
+A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
+
+- **Prices are delayed** and [marked](#delayed-prices) as 15 minutes late.
+- From Yahoo Finance, intraday candles reach back about 30 days and daily candles to the contract's first trade. Alpaca's option history starts in February 2024. A contract that rarely trades has gaps, and may have no intraday candles at all.
+- A [paper account](/trading/paper-trading) trades whole contracts of 100 shares. It does not settle a position when the contract expires, so close it yourself.
+- A contract cannot be added to a [portfolio](/portfolio/transactions), and has no company events or pre and post market price.
+- Greeks are not shown, and options on indices and on markets outside the US are not listed.
+
 ## Delayed prices
 
-Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. DegenView marks them, here with the 15 minutes of an index:
+Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
@@ -133,6 +199,6 @@ The **Watchlists** tab shows your own lists:
 | ⇧Return | Add the highlighted market as a new chart |
 | ⌥Return (Alt+Enter) | Draw the highlighted market over the chart as a [comparison](/charts/compare) and close |
 | Tab | Switch between the tabs |
-| Esc, or a click outside the sheet | Close |
+| Esc, or a click outside the sheet | Close. In an [option chain](#options), Esc first goes back to the stock |
 
 To add prediction markets, CoinMarketCap charts or portfolio cards, use [Add Chart](/markets/adding-charts).

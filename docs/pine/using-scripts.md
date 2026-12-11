@@ -38,6 +38,10 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 
 ![The Style page, with one plot's width, colour and visibility](/images/pine/popover-style.png)
 
+The popover grows with the window, so a script with many inputs needs little scrolling. Turn on **Compact** at the bottom of the **Inputs** page to fit more: inputs become slim rows, and one with a description gets an info icon. Rest the pointer on the icon or the name to read it. DegenView remembers the choice on this computer.
+
+![The Inputs page with Compact turned on](/images/pine/popover-compact.png)
+
 ## Set inputs by clicking the chart
 
 Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.

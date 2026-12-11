@@ -1,6 +1,6 @@
-# Network and proxy
+# Network, proxy and DNS
 
-If your connection goes through a proxy, for example a VPN client in "system proxy" mode, DegenView can follow it. Open **Settings ▸ Network**. Changes save as you make them.
+If your connection goes through a proxy, for example a VPN client in "system proxy" mode, DegenView can follow it. It can also look up host names through an encrypted DNS server: [DNS over HTTPS](#dns-over-https). Open **Settings ▸ Network**. Changes save as you make them.
 
 ## Modes
 
@@ -56,3 +56,33 @@ On macOS, the background agent that keeps [price alerts](/alerts/delivery) runni
 ::: info Not tried everywhere
 The proxy support has been tested against simulated proxies. It has not yet been tried with a real Windows system proxy or a VPN client end to end. If a chart stays empty behind a proxy, see [Troubleshooting](/reference/troubleshooting#data-does-not-load-behind-a-proxy-or-vpn).
 :::
+
+## DNS over HTTPS
+
+Before it can connect to a market data provider, DegenView has to look up the provider's host name. Normally your system does that, so your network or internet provider can see, block or redirect those lookups. With **Use DNS over HTTPS** on, DegenView asks an encrypted DNS server instead. It is off by default and changes nothing for other apps.
+
+![The DNS over HTTPS settings with Google chosen and the server's answer time](/images/settings/network-dns.png)
+
+Choose **Cloudflare**, **Google**, **OpenDNS** or **Custom**. DegenView reaches the three named servers without asking your system's DNS at all. Under **Custom**, enter an `https://` address under **DNS server URL**; with an IP address in place of a name, your system is not asked for it either.
+
+The page tests the server and says how fast it answered, or what is wrong. **Test again** repeats the test. If the server stops answering, DegenView cannot look up names until it does or you turn the setting off: it never falls back to your system's DNS behind your back.
+
+A custom server must accept HTTP/1.1. Some, Quad9 among them, require HTTP/2 and cannot be used.
+
+### Names your system still looks up
+
+An outside server cannot know the names inside your network, so your system looks these up as before:
+
+- local names, such as `nas`, `printer.local` or `server.lan` (also `.internal`, `.home.arpa`, `.home`, `.corp`, `.intranet`, `.private` and `.localdomain`);
+- names in your hosts file;
+- hosts listed under **Hosts that connect directly**;
+- your proxy's own name.
+
+For other private names, such as a company's `corp.example.com`, list them under **Names your system looks up**, separated by commas. A name also covers its subdomains.
+
+### What it does not cover
+
+- While a proxy is in use, the proxy looks up the names, not DegenView.
+- Live trading requests still use your system's DNS.
+- [iCloud Sync](/settings/icloud-sync) uses the system's own networking.
+- DNS over HTTPS hides your lookups, not your connections: your network can still see which servers you connect to. It is not a VPN.

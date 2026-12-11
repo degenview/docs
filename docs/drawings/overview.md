@@ -26,7 +26,7 @@ Below the menus are the **Ruler** and **Zoom in**, then the drawing options:
 | **Ruler** | Measures percent, price, time and bars between two points. It is temporary: it is not saved and not listed in the Object tree. |
 | **Zoom in** | Drag a rectangle to zoom to it. See [Charts & navigation](/charts/charts). |
 | **Magnet** | Cycles Off, Weak and Strong. Strong snaps to the open, high, low or close of the nearest bar. Weak snaps only when you are within 20 pixels. Hold ⌘ (Ctrl on Windows and Linux) to flip it for one placement. It does not affect brush strokes or moving a whole drawing. |
-| **Keep drawing** | On by default: the tool stays armed after each drawing. Turn it off to return to the crosshair each time. |
+| **Keep drawing** | Off by default: after a drawing the tool is put down and the cursor comes back. Turn it on to stay on the tool and draw several in a row. |
 | **Sync new drawings** | The globe. Sets how drawings you make from now on are [shared between charts](#sync-drawings-between-charts): click to cycle **in layout**, **globally** and **no sync**. |
 | **Lock all drawings** | Locks every drawing on the chart. |
 | **Hide all drawings** | Hides every drawing. This is not saved, so drawings reappear after a restart. |
@@ -52,17 +52,18 @@ Star the tools you use most and keep them one click away. Every row in the six m
 
 ![A tool menu with starred rows](/images/drawings/favorites-menu.png)
 
-The first star you add makes a small bar appear over the chart, with one button for each favorite in the order you starred them.
+The first star you add makes a small bar appear over the chart, with one button for each favorite. They start in the order you starred them.
 
 ![The favorites bar](/images/drawings/favorites-bar.png)
 
 - Click a button to pick that tool, exactly as if you had chosen it from its menu. The tool in use is lit, and it stays in step with the strip. Click it again to put the tool down.
-- Drag the dotted grip on the left to move the bar. It stays inside the chart area when you resize the window, and DegenView remembers where you left it.
+- Drag a button along the bar to change the order. A line shows where it will go. Let go away from the bar, or press Esc, to leave the order as it was.
+- Drag the dotted grip on the left to move the bar. You can put it anywhere in the window below the tabs. It stays inside when you resize the window, and DegenView remembers where you left it.
 - Right-click the bar and choose **Hide favorites toolbar** to put it away. Your stars are kept, and starring another tool shows the bar again.
 - Press Esc with the bar's menu open to close the menu. It does not cancel a drawing you are making.
 - Taking a star off the tool you are using does not put the tool down.
 
-Favorites are the same in every tab and window. They sync with [iCloud Sync](/settings/icloud-sync) as part of your preferences, but the bar's position and whether it is hidden stay on each Mac. The Crosshair, Ruler and Zoom in have no menu row, so they have no star.
+Favorites and their order are the same in every tab and window. They sync with [iCloud Sync](/settings/icloud-sync) as part of your preferences, but the bar's position and whether it is hidden stay on each Mac. The Crosshair, Ruler and Zoom in have no menu row, so they have no star.
 
 ## How to draw
 
@@ -112,6 +113,7 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 - A copy stays locked, hidden and synced as the original is.
 
 - Delete or Backspace deletes the selection.
+- A middle click on a drawing deletes it, with any tool or the Eraser selected. On a selected drawing it deletes the whole selection. Click a line or an edge: the inside of a filled shape does not count, and a locked drawing stays. Undo brings deleted drawings back, except a ruler measurement. Where there is no drawing, a middle click [removes the indicator](/charts/indicators) under the pointer.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
 
 ## Sync drawings between charts
