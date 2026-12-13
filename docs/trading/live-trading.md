@@ -37,7 +37,7 @@ The page also holds your choices for trading: whether limit orders and single ca
 
 ## The live panel
 
-Open the trading panel as for paper trading. Once a broker is connected, a **Trade on** switch appears at the top of the panel: **Paper** or the broker. The choice is per tab, and a tab always starts on paper.
+Open the trading panel as for paper trading. Once a broker is connected, a pill at the top left of the panel shows where orders go: **Paper trading** or the broker, with a dot for how the connection is doing. Click it to switch. The choice is per tab, and a tab always starts on paper. Real money is marked **LIVE** in amber.
 
 ![The live trading panel](/images/trading/live-panel.png)
 
@@ -55,10 +55,10 @@ Click **New order** (or **BUY** / **SELL** on a chart, or right-click a chart) t
 ![The live order ticket](/images/trading/live-ticket.png)
 
 1. Choose **Buy** or **Sell** and a type: **Market**, **Limit** or **Stop-limit** (a limit order that is placed once the price reaches the stop).
-2. Enter the size, or what you want to spend for a market buy. The 25–100% buttons round **down** to the market's step.
-3. Enter the prices the type needs. **Use bid / ask** fill them in.
-4. Check the broker's own figures under the form: the total, the fee, and any warning. If the broker would refuse the order, it says why and the order cannot be sent.
-5. Click **Review order**, read the confirmation, then **Place order**.
+2. Enter the size, or what you want to spend for a market buy. The 10–100% buttons round **down** to the market's step.
+3. Enter the prices the type needs. The line above a price field shows the last price, or the ask for a buy and the bid for a sell.
+4. Check the broker's own figures under the form: the value, the fee, the total and any warning. If the broker would refuse the order, it says why and the order cannot be sent.
+5. Click the **Buy** or **Sell** button at the bottom, read the confirmation, then **Place order**.
 
 DegenView never rounds an order for you. If a price or size is not on the market's step, or is below the minimum, the field says so and tells you the nearest valid value; you decide.
 
