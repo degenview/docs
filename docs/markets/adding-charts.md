@@ -50,7 +50,7 @@ Not every data source can draw every length. The picker warns when the charts on
 
 ### Favorite timeframes
 
-Click the star on a timeframe to get a button for it next to the timeframe button. Click the star again to remove it. The star appears when you point at a timeframe. A timeframe you typed gets its star in the **Chart 22m** row, which adds it to the picker and to the toolbar in one click, and **Selected** at the foot of the picker stars the current one. In a narrow window, favorite buttons are the first to be left out.
+Click the star on a timeframe to get a button for it next to the timeframe button. Click the star again to remove it. The star appears when you point at a timeframe. A timeframe you typed gets its star in the **Chart 22m** row, which adds it to the picker and to the toolbar in one click. In a narrow window, favorite buttons are the first to be left out.
 
 ### Customize the list
 
