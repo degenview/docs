@@ -57,7 +57,7 @@ Click the star on a timeframe to get a button for it next to the timeframe butto
 Click **Customize** at the top right of the picker to open the sidebar, and **Done** to close it.
 
 - Every timeframe, the built-in ones too, gets a cross. Click it to take the timeframe out of the picker (and off the toolbar). A removed timeframe stays in the grid, dimmed, with a plus to bring it back. **Restore removed defaults** brings them all back.
-- Under **New timeframe**, enter a number, choose a unit (seconds, minutes, hours, days, weeks or months) and click **Add timeframe**. **Add to favorites** also puts it in the toolbar. Return in the number field adds it too.
+- Under **New timeframe**, enter a number, choose a unit (seconds, minutes, hours, days, weeks or months) and click **Add timeframe**. **Add to favorites** also puts it in the toolbar. You can also type the unit in the number field, such as `22m`, and press Return to add it.
 - **Custom timeframes** lists the ones you added, each with a star and a bin.
 
 You can also right-click a timeframe for **Add to favorites** and **Remove**.
