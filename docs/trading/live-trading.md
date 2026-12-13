@@ -11,6 +11,7 @@ Live trading is new. DegenView checks every order before it is sent and asks bef
 | Broker | Trades | Notes |
 | --- | --- | --- |
 | **Coinbase** | Spot markets on Coinbase Advanced Trade | Orders are placed in the portfolio the API key belongs to. Futures, perpetuals and equities are not supported. |
+| **Binance** | Spot markets on Binance.com | Binance.US, margin, futures and options are not supported. Orders cannot be edited in place: cancel and place a new one. |
 
 More brokers can be added without changing how any of this works.
 
@@ -18,14 +19,15 @@ More brokers can be added without changing how any of this works.
 
 Open **Settings ▸ Brokers**. Each broker has a card with the steps for creating an API key at the broker. In short:
 
-1. Create a key for the portfolio you want to trade.
-2. Give it **View**, and **Trade** only if you want to place orders from DegenView.
-3. **Do not give it Transfer.** DegenView never moves funds, and a key that can is a risk you do not need. If you connect one anyway, DegenView warns you.
-4. Paste the key's name and its private key, then click **Connect**.
+1. Create a key at the broker (for Coinbase, for the portfolio you want to trade; for Binance, a **System generated (HMAC)** key, the other types are not supported).
+2. Give it permission to read, and to trade only if you want to place orders from DegenView.
+3. **Do not give it permission to transfer or withdraw.** DegenView never moves funds, and a key that can is a risk you do not need. If you connect one anyway, DegenView warns you.
+4. On Binance, also restrict the key to your computer's public IP address, so Binance refuses it anywhere else.
+5. Paste what the card asks for (Coinbase: the key name and the private key; Binance: the API key and the secret key), then click **Connect**.
 
 ![Settings ▸ Brokers](/images/trading/live-settings.png)
 
-**Connect** first checks the key by reading your account. Nothing is placed or changed by the check. If the key works, it is saved to your system's secure storage (the Keychain on a Mac), the connection starts, and the fields are cleared: a pasted private key is never left on the screen. A key that can only view is accepted too, and the page says so; you can watch balances and orders but not trade.
+**Connect** first checks the key by reading your account. Nothing is placed or changed by the check. If the key works, it is saved to your system's secure storage (the Keychain on a Mac), the connection starts, and the fields are cleared: a pasted private key or secret is never left on the screen. A key that can only view is accepted too, and the page says so; you can watch balances and orders but not trade.
 
 Your keys never leave your Mac. They are not synced between devices, are not in your layouts or backups, and no script, alert or other program can use them to trade. Each Mac you use connects on its own with its own key.
 
@@ -40,15 +42,15 @@ Open the trading panel as for paper trading. Once a broker is connected, a **Tra
 ![The live trading panel](/images/trading/live-panel.png)
 
 * **Orders**: your working orders, the ones that just finished (dimmed), and any order that was sent and not yet confirmed. Tick rows to cancel several at once, or use **Cancel all**.
-* **History**: finished orders, by status, loaded as you scroll.
-* **Fills**: your recent executions with price, size and fee.
+* **History**: finished orders, by status, loaded as you scroll. On Binance it lists the latest orders of the markets you have placed an order in or have an open order in since connecting; older ones are not available.
+* **Fills**: your recent executions with price, size and fee. On Binance, a fee paid in BNB is shown as 0, not converted.
 * **Balances**: what is available and what is held in open orders, per asset.
 
 Everything here is what the broker last told DegenView, shared by every window. If the connection drops, a banner says what you are looking at may be out of date and new orders are paused until it is back. Your orders are the broker's to confirm: pressing cancel marks an order **Cancel requested** and it stays listed until the broker says it is cancelled. An order can still fill while a cancel is on its way, and the panel says so if it does.
 
 ## Place an order
 
-Click **New order** (or **BUY** / **SELL** on a chart, or right-click a chart) to open the ticket. The ticket is for the market of the chart you are looking at, and only a chart whose data comes from the broker can be traded on it: a Coinbase chart for Coinbase. DegenView never trades a similar market for you.
+Click **New order** (or **BUY** / **SELL** on a chart, or right-click a chart) to open the ticket. The ticket is for the market of the chart you are looking at, and only a chart whose data comes from the broker can be traded on it: a Coinbase chart for Coinbase, a Binance chart for Binance. DegenView never trades a similar market for you.
 
 ![The live order ticket](/images/trading/live-ticket.png)
 
@@ -79,7 +81,7 @@ During a **replay**, live ordering is switched off (the buttons and menu entries
 
 ## Change or cancel an order
 
-The pencil on an order, or dragging its line, edits an **open limit or stop-limit order in place**, using the broker's own edit. It is previewed first, and you confirm it. It is not offered for anything the broker will not edit, and the reason is the tooltip. DegenView never edits by cancelling and placing a new order, because that could leave you exposed between the two steps.
+The pencil on an order, or dragging its line, edits an **open limit or stop-limit order in place**, using the broker's own edit. It is previewed first, and you confirm it. It is not offered for anything the broker will not edit (Binance edits nothing in place, so there you cancel and place a new order), and the reason is the tooltip. DegenView never edits by cancelling and placing a new order, because that could leave you exposed between the two steps.
 
 ## Notifications
 
@@ -87,7 +89,7 @@ When an order is placed, partly filled, filled, cancelled, expired or rejected, 
 
 ## Limits
 
-* Only Coinbase spot markets are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only) and stop-limit orders. Brackets, TWAP, scaled orders and expiry dates are not offered.
+* Only Coinbase and Binance spot markets are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only) and stop-limit orders; Binance also offers immediate-or-cancel. Brackets, TWAP, scaled orders and expiry dates are not offered.
 * DegenView has no way to move funds, and never will through this feature.
 * You need to be online. Orders are not queued for later.
 * The amounts shown use `.` for decimals and `,` for thousands whatever your system language.
