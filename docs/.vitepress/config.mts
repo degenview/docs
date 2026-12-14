@@ -160,6 +160,7 @@ export default defineConfig({
           { text: 'Settings reference', link: '/settings/reference' },
           { text: 'Network, proxy & DNS', link: '/settings/network' },
           { text: 'iCloud Sync', link: '/settings/icloud-sync' },
+          { text: 'Portable backup', link: '/settings/portable-backup' },
           { text: 'Updates', link: '/settings/updates' },
         ],
       },
