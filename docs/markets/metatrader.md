@@ -15,7 +15,7 @@ DegenView never trades on these symbols, and the bridge never places an order.
 
 The sheet says **Waiting for the bridge to connect…** until prices arrive, then **Receiving** with the symbols and how many observations came in. The source stays in **Settings ▸ Data Sources**, where you can look at its details, turn it off or remove it.
 
-The token is shown once. If you lose it, use **More ▸ New token…** on the source. The source is an ordinary [push source](/markets/push-data), so you can also add one by hand with **Add a push source…**.
+The token is shown once. If you lose it, use **More ▸ New token…** on the source. Choosing **Add MetaTrader 5…** again does not add a second source: it gives a source that never received anything a new token, and leaves one that is receiving alone. The source is an ordinary [push source](/markets/push-data), so you can also add one by hand with **Add a push source…**.
 
 DegenView must be open for the whole time: it listens only on this computer, and only while it runs. If it is closed, the bridge keeps trying and sends what it missed when DegenView opens again.
 
