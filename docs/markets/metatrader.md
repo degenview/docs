@@ -51,7 +51,7 @@ The window also has **DegenView address**, **Name prefix** (`MT5_` keeps these s
 - **It cannot connect to MetaTrader 5.** Log in to an account in the terminal first, and leave the terminal64.exe field empty.
 - **It cannot reach DegenView.** Open DegenView, check that the push source is enabled, and that the **DegenView address** is the one in the source's settings.
 - **The token is refused.** Copy it again, or use **More ▸ New token…** on the source.
-- **Candles are hours off.** The **Broker clock** is wrong. Change it, then use **More ▸ Clear data…** on the push source and press **Start** again: candles already sent keep their old times, and the bridge sends the history again.
+- **Candles are hours off.** The **Broker clock** is wrong. Candles already sent keep their old times, so send them again: press **Stop** in the bridge, change the **Broker clock**, use **More ▸ Clear data…** on the source in DegenView, then press **Start**. Clear while the bridge is running and it sends the newest candle at once, so it no longer sends the history.
 - **Nothing is sent.** Check that the symbols are in **Market Watch** and that the terminal shows their prices.
 
 ## Without the window
