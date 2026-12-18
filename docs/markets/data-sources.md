@@ -19,6 +19,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **MEXC** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Its tokenised stocks and commodities are left out of search. |
 | **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). |
 | **Bitstamp** | Crypto | Newer builds. Spot markets in dollars, euros, pounds and stablecoins, no key. History back to 2011 for the oldest pairs. Live prices: a chart's forming candle moves with each trade, its volume and each new candle come with the refresh every few seconds. Its perpetual futures are left out. |
+| **Robinhood** | Crypto | US dollar crypto pairs, no key. No volume and no live stream. History is short: one day of 1m, a week of 5m, a month of 30m, three months of 1h and five years of 1D. See [Robinhood](#robinhood). |
 | **Hyperliquid** | Crypto | [Perpetual futures and spot pairs](#hyperliquid), no key. Live candle updates, except on 1W and 1M. Keeps only about the newest 5,000 candles of a timeframe. |
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
 | **CoinGecko** | Crypto | No volume and no older history. Rate-limited, so it refreshes more slowly. |
@@ -68,6 +69,18 @@ What to know:
 - Funding rate and leverage are not shown, and a perpetual cannot be added to a portfolio as an asset.
 - A numbered pair added from a [watchlist import](/markets/watchlists#import-format) rather than from search is shown by its number.
 - Importing from TradingView does not match Hyperliquid symbols.
+
+## Robinhood
+
+Robinhood's crypto prices in US dollars, written `BTC-USD`. There is nothing to set up and no account is needed.
+
+What to know:
+
+- DegenView reads what Robinhood's own apps read. Robinhood does not document this for other programs, so it can change or stop without notice.
+- Each timeframe reaches back a fixed time: one day of 1m, a week of 5m, a month of 30m, three months of 1h and five years of 1D. There is nothing older to scroll to. The other timeframes are built from these.
+- Robinhood states no volume, so these charts have none.
+- Charts and watchlists refresh every few seconds. The newest candle is up to 15 seconds behind on 1m and about a minute behind on longer timeframes.
+- A watchlist row shows the change over the last 24 hours.
 
 ## biquote
 
