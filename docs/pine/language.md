@@ -89,6 +89,6 @@ If a script fails while running, it stops and keeps the bars it already drew. Wa
 3. **Look for warnings about `na`.** They name the feature that is missing.
 4. **Do not name a variable like a built-in.** Writing `open = 1` gives a warning, or an error if the script already used the built-in.
 5. **Try a smaller version.** Remove parts until it runs, or use the [debugger](/pine/debugger-profiler) to see where values go wrong.
-6. **Ask the assistant.** The [AI assistant](/pine/ai-assistant) can explain an error.
+6. **Ask Doji.** The [AI assistant](/pine/ai-assistant) can explain an error.
 
 Community scripts are the work of their authors. Check a script's licence before you reuse it. Results can differ from TradingView's because the data sources differ.

@@ -38,6 +38,10 @@ Click the bell in a chart's header, choose a price and press **Create Alert**. S
 
 Open the layout menu at the top right, choose **Save layout** and give it a name. The name appears in the tab, and the layout is there next time you open DegenView. See [Layouts](/workspace/layouts).
 
+## Ask Doji
+
+Click the Doji button in the toolbar (or press ⌘J) to ask about your charts, or to have them drawn on for you. It needs your Claude subscription or an API key. See [Doji](/doji/overview).
+
 ## Next steps
 
 - Write your own indicators in [Pine Studio](/pine/overview).

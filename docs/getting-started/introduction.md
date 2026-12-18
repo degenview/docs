@@ -21,7 +21,7 @@ There is no DegenView account and no DegenView cloud. Your layouts, watchlists, 
 Some things do leave your machine, and only when you use them:
 
 - **Market data.** DegenView asks the data providers you chart for prices and candles.
-- **Pine Studio's AI assistant** sends your script to the AI provider you configure, with your own API key. See [AI assistant](/pine/ai-assistant).
+- **[Doji](/doji/overview), the AI assistant,** sends your messages and what it reads (prices, drawings, scripts, chart pictures) to the AI you set it up with: your Claude subscription, or a provider with your own API key.
 - **Snapshot sharing** uploads a chart image to a host you set up. See [Snapshots](/charts/snapshots).
 - **iCloud Sync** (macOS, only in builds that include it) syncs your data through your Apple Account. See [iCloud Sync](/settings/icloud-sync).
 - **Update checks** ask GitHub for new releases. See [Updates](/settings/updates).

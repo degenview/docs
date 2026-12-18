@@ -27,7 +27,7 @@ The permissions come in nine groups:
 | Charts | Read charts and candles, add charts and indicators, apply scripts, change timeframe and chart type, remove charts, control replay, take pictures |
 | Drawings | Read, draw and edit, delete |
 | Price Alerts | Read, create, edit, pause, delete |
-| Pine Scripts | List, read, edit drafts, save, compile, read inputs, styles, reports and alerts |
+| Pine Scripts | List, read, create new scripts, edit drafts, save, compile, read inputs, styles, reports and alerts |
 | Markets | Search markets, read quotes and candles, read the Fear & Greed Index and, in newer builds, read a US stock's company data |
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
