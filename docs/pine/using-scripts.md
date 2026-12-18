@@ -100,7 +100,7 @@ If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine 
 
 ## Strategies
 
-A strategy places simulated trades on the chart's bars. Choose **Strategy report** from its menu to read the results in a panel under the charts, or open **Chart settings ▸ Scripts**, where **Backtest** shows figures, an equity curve and the trade list. Click a trade in the report to take the chart to it. Its capital, order size, commission and the rest come from the [Properties](#strategy-properties) page. The numbers come from candles only. There is no margin model, so a strategy is never margin-called. The Report tab in Pine Studio goes further, with a Monte Carlo simulation of the trades. See [Strategy reports](/pine/strategy-reports) and [What Pine supports](/pine/language).
+A strategy places simulated trades on the chart's bars. Choose **Strategy report** from its menu to read the results in a panel under the charts, or open **Chart settings ▸ Scripts**, where **Backtest** shows figures, an equity curve and the trade list. Hover a trade in the list and click the target beside its entry or exit price to take the chart to that bar. Its capital, order size, commission and the rest come from the [Properties](#strategy-properties) page. The numbers come from candles only. There is no margin model, so a strategy is never margin-called. The Report tab in Pine Studio goes further, with a Monte Carlo simulation of the trades. See [Strategy reports](/pine/strategy-reports) and [What Pine supports](/pine/language).
 
 ## Alerts
 

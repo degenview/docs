@@ -31,7 +31,7 @@ Green is a gain and red a loss. Nothing else on the page is coloured.
 
 ## Equity and trades
 
-The **Equity** curve follows the account bar by bar, with a dashed line at the initial capital. The **Trades** list shows the latest 100 closed trades, newest first, with side, entry and exit price and profit. Hover a trade to see its order ids, its size and the comments of the orders that opened and closed it. Click a trade to take its chart to it: the chart scrolls so the whole trade is in the middle, or only its entry when the trade is longer than the visible range, and marks the entry bar. A trade still open goes to its entry. This works in the panel under the chart and in Pine Studio's Report tab, where the preview chart moves.
+The **Equity** curve follows the account bar by bar, with a dashed line at the initial capital. The **Trades** list shows the latest 100 closed trades, newest first, with side, entry and exit price and profit. Hover a trade to see its order ids, its size and the comments of the orders that opened and closed it. Hovering a trade also shows a target beside its entry price and its exit price. Click one to take the chart to that bar: it moves to the middle of the chart and is marked for a few seconds. The zoom stays as it is, and a price scale you have set by hand is refitted to the bars now in view. This works in the panel under the chart and in Pine Studio's Report tab, where the preview chart moves.
 
 ::: warning Price-based charts
 On a Heikin Ashi, Renko, Kagi, Line Break, Point & Figure or Range chart, a strategy fills at that chart's constructed prices, which no market traded at. The report says so above the figures. Treat those results as indicative only.
