@@ -6,7 +6,7 @@ Doji needs an AI to answer it. Pick one of two: your Claude subscription, or an 
 
 ## Use your Claude subscription
 
-If you have a Claude Pro or Max plan, Doji can answer through [Claude Code](https://code.claude.com/docs/en/setup), Anthropic's own program, on your computer. No API key is needed. This is available on macOS and Linux, but not on Windows or in the Flatpak.
+If you have a personal Claude Pro or Max plan, Doji can answer through [Claude Code](https://code.claude.com/docs/en/setup), Anthropic's own program, on your computer. No API key is needed. This is available on macOS and Linux, but not on Windows or in the Flatpak.
 
 1. Install Claude Code, or update it with `claude update`.
 2. In a terminal, run `claude auth login` and sign in with your Claude account.
@@ -20,7 +20,7 @@ If you have a Claude Pro or Max plan, Doji can answer through [Claude Code](http
 | **Not installed** | Install Claude Code, then check again. |
 | **Not signed in** | Run `claude auth login`, then check again. |
 | **Needs an update** | Run `claude update`, then check again. |
-| **Not your subscription** | Claude Code is set to answer through a cloud provider, a gateway or an API key. Remove that setup, run `claude auth login` with your Claude account, then check again. |
+| **Not your subscription** | Claude Code would not answer straight through a personal Pro or Max plan: it uses a cloud provider, a gateway, an API key, or a Team or Enterprise account. Remove that setup, run `claude auth login` with your personal Claude account, then check again. |
 
 DegenView never sees or keeps your Claude sign-in. Anthropic decides what a subscription may be used for. If in doubt, use an API key instead.
 
