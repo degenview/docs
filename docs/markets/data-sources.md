@@ -78,7 +78,7 @@ Robinhood's crypto prices in US dollars, written `BTC-USD`. There is nothing to 
 What to know:
 
 - DegenView reads what Robinhood's own apps read. Robinhood does not document this for other programs, so it can change or stop without notice.
-- Each timeframe reaches back a fixed time: one day of 1m, a week of 5m, a month of 30m, three months of 1h and five years of 1D. There is nothing older to scroll to. The other timeframes are built from these.
+- History reaches back about a month on 1m, about a year on 5m, 30m and 1h, and to 2018 on 1D. Scroll left to load it. The other timeframes are built from these.
 - Robinhood states no volume, so these charts have none.
 - Charts and watchlists refresh every few seconds. The newest candle is up to 15 seconds behind on 1m and about a minute behind on longer timeframes.
 - A watchlist row shows the change over the last 24 hours.
