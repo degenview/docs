@@ -58,6 +58,8 @@ If the stream has a web address for past data, enter it as the **History address
 
 Some servers close a connection when the client says nothing for a while (dxFeed's does after a minute). Under **Advanced options**, type the message that keeps it open, such as `{"type":"KEEPALIVE"}`, as **Message to send now and then**, and how many seconds apart to send it (30 unless you change it). Leave it empty for servers that do not need one.
 
+For dxFeed there is a ready-made card, **Add dxFeed…**: see [dxFeed candles](/markets/dxfeed).
+
 ## Chart a database
 
 **Add a source ▸ Add a database…** reads a SQLite file or a PostgreSQL server with one query of your own:
