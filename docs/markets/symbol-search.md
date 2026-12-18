@@ -16,7 +16,7 @@ With no chart on the tab, the same search adds one.
 
 ## Finding the right market
 
-Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple").
+Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple"). You can also type a [formula](/markets/formulas) such as `ETHUSDT/BTCUSDT`.
 
 Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) comes first, from every exchange that lists it, so you can pick Binance's `BTCUSDT` or Coinbase's `BTC-USD` at a glance. Markets that merely include the asset in another currency, such as `BTCTRY`, follow below them, and unrelated names come last.
 
@@ -29,7 +29,7 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). The Moscow Exchange lists [Russian shares and ETFs](#russian-shares-and-etfs), also with no setup. See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
@@ -39,7 +39,7 @@ Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free
 The **ETFs** tab is not in the latest release yet.
 :::
 
-The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
+The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance, the [Moscow Exchange](#russian-shares-and-etfs) and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
 
 Yahoo Finance also lists exchange-traded funds on European exchanges, found by their ticker suffix: `.PA` (Paris), `.AS` (Amsterdam), `.BR` (Brussels), `.DE` (Xetra), `.MI` (Milan), `.MC` (Madrid), `.VI` (Vienna) and `.SW` (Zurich), such as `IWDA.AS` or `SXR8.DE`. A fund is listed only when Yahoo prices it in its exchange's currency (euros, or Swiss francs for `.SW`), and its price shows that currency. Shares on those exchanges are not listed, nor are funds in London, and a European fund has no options, company events or financials.
 
@@ -54,6 +54,26 @@ Yahoo Finance lists shares and ETFs on the Toronto Stock Exchange (`.TO`) and th
 Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dollars. Charts follow Toronto's session, 9:30 to 16:00 Eastern, with its own holidays and its early close on 24 December. There is no pre or post market, no options, company events or financials, and Cboe Canada (`.NE`) is not listed.
 
 A [portfolio](/portfolio/overview) holds these listings in Canadian dollars and converts them to the currency it shows, which can be the Canadian dollar.
+
+## Saudi stocks
+
+Yahoo Finance lists shares and funds on the Saudi Exchange (Tadawul) under the suffix `.SR`, with no key: for example `2222.SR` (Saudi Aramco), `1120.SR` (Al Rajhi Bank) or `2010.SR` (SABIC). Search by company name or by the four-digit code, or type `TADAWUL:2222` as TradingView writes it.
+
+- Prices are in Saudi riyals.
+- The exchange trades Sunday to Thursday, 10:00 to 15:00 Riyadh time. Charts have no bars on Fridays and Saturdays, weekly candles start on Sunday as on TradingView, and a price reads as live only in those hours. The exchange's holidays are not taken into account.
+- Candles come in 1m, 5m, 15m, 30m and 1D; other lengths are built from them. Candles of 2, 3 or 4 hours are cut from midnight in Riyadh, not from the 10:00 open.
+- There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold them yet, because it cannot convert riyals.
+
+## Russian shares and ETFs
+
+The Moscow Exchange (MOEX) lists the shares, depositary receipts and ETFs of its main board, with no key. They are under **Stocks**, **ETFs** and **All**, grouped as **Moscow Exchange**. Search by ticker or by company name, in Latin or Russian letters: `sber`, `gazprom` or `Сбербанк`. A watchlist imports one as `MOEX:SBER`.
+
+- Prices are in roubles, and 15 minutes late. DegenView [marks them as delayed](#delayed-prices).
+- Candles come in 1m, 10m, 1h, 1D, 1W, 1M and 3M; other lengths are built from them. Days, weeks and months are cut on the Moscow clock, and weekends are drawn because the exchange trades on them. Older history loads as you scroll back: daily candles reach 2007, shorter ones late 2011.
+- The market reads as open on weekdays from 06:50 to 23:50 and on Saturdays and Sundays from 09:50 to 19:00, Moscow time, with short breaks on weekdays. The exchange's holidays are not taken into account. A chart refreshes about every 20 seconds while it is open; there is no live stream.
+- Units of open mutual funds, which the board names by ISIN, are not listed.
+- Indices such as IMOEX and RTSI, bonds and futures cannot be charted.
+- A share is priced in roubles, so it cannot be added to a [portfolio](/portfolio/transactions). It has no options, company events or financials.
 
 ## Indices
 
@@ -141,6 +161,7 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 - Treasury prices are written as decimals to five places, not in thirty-seconds: `105.84375` is 105 and 27/32.
 - Around the time Yahoo moves a future to its next contract month, its daily candles can stay on the old month for a few weeks while the intraday candles and the price are already on the new one. The two then differ.
 - Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
+- Index, metal, energy and Treasury futures and currency pairs have Yahoo's own 1h candles, so their 1h, 2h and 4h charts reach back about two years. Shorter ones reach back about 59 days. Grains build their hours from 30 minutes, so those reach back about 59 days too. On a future, the volume of the hour after the daily break (18:00 New York) is only known for the last 59 days, so older 2h and 4h candles that open then show less volume.
 - Currency pairs have no volume. Grains have it on intraday candles only.
 - A currency pair's daily candle is Yahoo's own, which starts at midnight UTC in winter, not at 17:00 New York.
 - They have no company events or pre and post market price, and cannot be added to a [portfolio](/portfolio/transactions).
@@ -152,12 +173,16 @@ A watchlist imports one as `YAHOO:GC=F`.
 Yahoo Finance and Alpaca list options on US stocks and ETFs. Yahoo Finance needs no key; Alpaca needs [your keys](/markets/data-sources#set-up-alpaca-for-stocks-optional). Open the search and choose the **Options** tab.
 
 1. Pick a stock or ETF: one of the popular rows, or type a ticker or company name. **Return** shows its options. The row you pick says which source the options come from: the popular rows are Yahoo Finance's unless you choose Alpaca in the pull-down at the right of the tabs.
-2. The pull-down at the right of the tabs sets the **expiry date**; **Calls** and **Puts** sit above the table. Type a number to filter the strikes. The shaded rows are in the money.
-3. Highlight a contract and press **Return** to put it on the chart, or **+** to add it as a new one. **Esc** goes back to the stock.
+2. The pull-down at the right of the tabs sets the **expiry date**; each date says how long is left, and the bar above the table says it for the date on screen ("Expires in 5 days"). The table lists one row per strike, the **Calls** at the left of the strike and the **Puts** at the right. Type a number to filter the strikes. The shaded halves are in the money, and a line across the table marks the stock's price.
+3. Move over a call or a put to choose it: its figures appear in the panel at the right. Press **Return** to put it on the chart, or **+** to add it as a new one. **←** and **→** switch between the call and the put of a strike. **Esc** goes back to the stock.
 
-![The Options tab showing the chain of a stock, with expiry date, calls and puts](/images/markets/symbol-picker-options.png)
+![The Options tab showing the chain of a stock, with calls and puts either side of the strikes](/images/markets/symbol-picker-options.png)
 
-The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes. It sends **IV** for only some contracts, so many rows have none.
+The sheet grows wider while a chain is open. Each side shows, from the outside in, **Delta**, **Breakeven**, **IV** (implied volatility), **Last**, **Bid**, **Ask**, **Distance** (how far the strike is from the stock's price), **Volume** and **Open int.** A narrow window leaves some columns out, the less useful first; the panel at the right lists the chosen contract's figures whatever the width. Under the volume is the volume divided by the open interest, and a bar under the open interest shows its share of the largest on that date.
+
+**Delta**, **Breakeven** and the panel's **Theo price** are worked out by DegenView, since neither source sends them. It uses the Black–Scholes model with the contract's **IV**, the stock's price and the time left until the market closes on the expiry date (counted from the last close while the market is shut), assuming a 4% interest rate and no dividends. The **Theo price** is the model's price for the contract, **Breakeven** is the strike plus it for a call and minus it for a put, and they are empty for a contract with no **IV**. Other platforms assume other rates and work out their volatility their own way, so their figures differ a little.
+
+The **IV** shown is the one the middle of the bid and ask implies, the same model and time as the figures above, so it follows the prices in the row. A contract with no usable bid and ask (none, or a crossed pair) shows its source's own **IV** when it sends one. Before the market opens Yahoo has no bid or ask, so those are empty, many rows have no **IV**, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes.
 
 A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
 
@@ -165,11 +190,11 @@ A contract is a market like any other: it can go on a chart, a [watchlist](/mark
 - From Yahoo Finance, intraday candles reach back about 30 days and daily candles to the contract's first trade. Alpaca's option history starts in February 2024. A contract that rarely trades has gaps, and may have no intraday candles at all.
 - A [paper account](/trading/paper-trading) trades whole contracts of 100 shares. It does not settle a position when the contract expires, so close it yourself.
 - A contract cannot be added to a [portfolio](/portfolio/transactions), and has no company events or pre and post market price.
-- Greeks are not shown, and options on indices and on markets outside the US are not listed.
+- **Delta** is the only greek shown, and options on indices and on markets outside the US are not listed.
 
 ## Delayed prices
 
-Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
+Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) and [Russian shares and ETFs](#russian-shares-and-etfs) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;

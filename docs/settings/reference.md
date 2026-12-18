@@ -19,9 +19,9 @@ Press ⌘, (Ctrl+, on Windows and Linux). On macOS you can also use **Settings�
 | **Tiingo** | Your Tiingo token, the background history download, and the size of the saved history with **Delete History…**. See [Forex](/markets/forex). |
 | **SEC EDGAR** | Your contact email, needed for company earnings, statements and filings. See [US stocks](/markets/us-stocks). |
 | **CoinMarketCap** | An optional key for higher rate limits. Without one, DegenView uses the public API. **Test Connection** checks a key. |
-| **Network** | Whether DegenView uses a proxy: **System**, **Manual** (HTTP or SOCKS5) or **Off**, and hosts that skip it. See [Network and proxy](/settings/network). |
-| **AI Assistant** | Provider, model and key for the Pine Studio assistant. The key is yours, and the assistant sends your script text to that provider. See [AI assistant](/pine/ai-assistant). |
-| **Notifications** | How price alerts are delivered: delivery on or off, sound, in-app banners and, on macOS, system notifications and the background agent. See [Delivery](/alerts/delivery). |
+| **Network** | Whether DegenView uses a proxy: **System**, **Manual** (HTTP or SOCKS5) or **Off**, and hosts that skip it. Also **DNS over HTTPS**. See [Network, proxy and DNS](/settings/network). |
+| **AI Assistant** | Who answers [Doji](/doji/overview): your Claude subscription, or a provider, model and API key of your own. Also whether it asks before changing things. See [Set up Doji](/doji/setup). |
+| **Notifications** | Price alert delivery and in-app banners. On macOS, this page also controls alert sounds, desktop notifications and the background agent. See [Delivery](/alerts/delivery). |
 | **Webhooks** | Web addresses that alerts can post to. See [Delivery](/alerts/delivery). |
 | **Snapshots** | The host for shared chart pictures, an optional access token, whether pictures include orders and positions, and the resolution. See [Snapshots](/charts/snapshots). |
 | **MCP Server** | Lets AI assistants inspect and control DegenView. See [MCP server setup](/mcp/setup). |
@@ -35,5 +35,5 @@ On macOS, keys and secrets go to the Keychain. On Linux they go to the system's 
 
 ## Good to know
 
-- Your data stays on your computer, except where you choose otherwise: iCloud Sync, snapshot hosting, webhooks, remote MCP connections, and the AI assistant, which sends script text to the provider you pick.
+- Your data stays on your computer, except where you choose otherwise: iCloud Sync, snapshot hosting, webhooks, remote MCP connections, and [Doji](/doji/overview), which sends your messages and what it reads to the AI provider you pick.
 - **Clear Cache…** only removes things DegenView can download again.

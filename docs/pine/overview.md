@@ -8,7 +8,7 @@ Pine Script is TradingView's scripting language. DegenView runs Pine Script v6 a
 
 ## What stays on your computer
 
-Scripts are evaluated locally. Your code is not uploaded anywhere. The one exception is the [AI assistant](/pine/ai-assistant): if you use it, the open script and your message are sent to the AI provider you chose. If you never open the assistant, nothing is sent.
+Scripts are evaluated locally. Your code is not uploaded anywhere. The one exception is [Doji](/pine/ai-assistant), the AI assistant: if you use it, the open script and your message are sent to the AI provider you chose. If you never send it a message, nothing is sent.
 
 You need no account to use Pine Studio. The preview chart still loads candles from the market's data source, as any chart does.
 
@@ -61,5 +61,5 @@ Because scripts are plain files, you can also vibe-code them with a coding agent
 - [Writing scripts](/pine/writing-scripts): the editor, the preview chart and the drawer tabs.
 - [Using scripts on charts](/pine/using-scripts): add a script to a chart and change its settings.
 - [Debugger and profiler](/pine/debugger-profiler): find bugs and slow lines.
-- [AI assistant](/pine/ai-assistant): ask a model to explain or change a script.
+- [Doji](/pine/ai-assistant): ask the AI assistant to explain or change a script.
 - [What Pine supports](/pine/language): what works, and what does not.

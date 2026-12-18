@@ -25,7 +25,7 @@ hero:
 
 features:
   - title: Markets in one place
-    details: Search Binance, Bybit and Bitget spot and perpetual futures, Coinbase, OKX, Kraken, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Hyperliquid, CoinGecko, DEXScreener, Yahoo Finance and Alpaca stocks, Tiingo and Oanda forex, Polymarket, Kalshi, the crypto market caps (`TOTAL`, `BTC.D` and more) and CoinMarketCap indices from one box.
+    details: Search Binance, Bybit and Bitget spot and perpetual futures, Coinbase, OKX, Kraken, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Hyperliquid, CoinGecko, DEXScreener, Yahoo Finance and Alpaca stocks, Moscow Exchange shares, Tiingo and Oanda forex, Polymarket, Kalshi, the crypto market caps (`TOTAL`, `BTC.D` and more) and CoinMarketCap indices from one box.
     link: /markets/adding-charts
   - title: Charts you control
     details: 18 chart types, 25 built-in indicators, four price scales, linked charts, templates and one-click snapshots.
@@ -34,7 +34,7 @@ features:
     details: Lines, Fibonacci, Gann, patterns, Elliott waves, forecasts, measurers, notes and more, all anchored to time and price.
     link: /drawings/overview
   - title: Pine Script on your machine
-    details: Write and run Pine Script v6 and v5 locally in Pine Studio, with a step debugger, profiler and optional AI assistant.
+    details: Write and run Pine Script v6 and v5 locally in Pine Studio, with a step debugger, profiler and Doji, an optional AI assistant that also works on your charts.
     link: /pine/overview
   - title: Watchlists and layouts
     details: Keep several watchlists, save chart layouts by name and pick up where you left off in tabs and windows.

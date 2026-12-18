@@ -67,9 +67,13 @@ When you scroll back, the price axis and script panes fit what is on screen.
 
 Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**, **Scroll to the left**, **Scroll to the right** and **Reset chart view**. Like the time axis, they zoom around the newest bar. The scroll buttons stop at the newest bar; only dragging goes on into empty space. Show or hide them with the **Navigation** row in **Chart settings ▸ Canvas ▸ Buttons** (**Always visible**, **Visible on mouse over** or **Never visible**). They show on mouse over by default. Hiding them does not disable the wheel, the pinch or the trackpad.
 
+## Scroll to the most recent bar
+
+When you scroll back and the newest bar leaves the screen, a **»** button appears at the bottom right of the plot, in the row of the navigation buttons. Click it, or press ⌥⇧→ (Alt+Shift+→ on Windows and Linux), to jump back to the newest bar. The zoom and the price range stay as they are. It follows the same **Navigation** setting as the buttons above, and it moves away from a Pine table sitting in that corner.
+
 ## Older history
 
-Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, Oanda and Tiingo do this. Tiingo reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
+Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, the Moscow Exchange, Oanda and Tiingo do this. Tiingo reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 
@@ -103,7 +107,7 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 - On Alpaca's free plan, bars outside regular hours are 15 minutes late.
 - The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
 - A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
-- A script alert keeps the session it was created on. Switch the chart to other hours and the alert list reads **Other session on chart**; the alert runs again when you switch back.
+- A [script alert](/alerts/script-alerts) keeps its own session. To monitor different trading hours, edit the alert in the Alerts window.
 - A day starts with the session: with **24 hours** at 20:00 the evening before. Event markers for dividends, splits and earnings sit on the bar they belong to, before the open or after the close included.
 - Session statistics count 09:30 to 16:00 only. On bars longer than 30 minutes they ask for the regular session.
 

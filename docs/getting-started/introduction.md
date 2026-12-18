@@ -6,7 +6,7 @@ DegenView is a free, open-source market dashboard for macOS, Windows and Linux. 
 
 ## What you can do
 
-- **Watch markets.** Crypto from Binance (spot and perpetual futures), Coinbase, OKX, Kraken, Bybit (spot and perpetual futures), Bitget (spot and perpetual futures), KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid (spot and perpetual futures), CoinGecko and DEXScreener, US stocks and ETFs from Alpaca, forex, metals and index CFDs from [Tiingo and Oanda](/markets/forex), prediction markets from Polymarket and Kalshi, and CoinMarketCap's Altcoin Season and Fear & Greed indices. See [Adding charts](/markets/adding-charts).
+- **Watch markets.** Crypto from Binance (spot and perpetual futures), Coinbase, OKX, Kraken, Bybit (spot and perpetual futures), Bitget (spot and perpetual futures), KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid (spot and perpetual futures), CoinGecko and DEXScreener, US stocks and ETFs from Alpaca, Russian shares and ETFs from the Moscow Exchange, forex, metals and index CFDs from [Tiingo and Oanda](/markets/forex), prediction markets from Polymarket and Kalshi, and CoinMarketCap's Altcoin Season and Fear & Greed indices. See [Adding charts](/markets/adding-charts).
 - **Analyse.** 18 chart types, indicators, drawing tools and linked charts. See [Charts](/charts/charts) and [Drawing basics](/drawings/overview).
 - **Script.** Write [Pine Script](/pine/overview) v6 or v5 in Pine Studio and run it on your own machine.
 - **Get alerted.** [Price alerts](/alerts/price-alerts), [script alerts](/alerts/script-alerts), desktop notifications and webhooks.
@@ -21,7 +21,7 @@ There is no DegenView account and no DegenView cloud. Your layouts, watchlists, 
 Some things do leave your machine, and only when you use them:
 
 - **Market data.** DegenView asks the data providers you chart for prices and candles.
-- **Pine Studio's AI assistant** sends your script to the AI provider you configure, with your own API key. See [AI assistant](/pine/ai-assistant).
+- **[Doji](/doji/overview), the AI assistant,** sends your messages and what it reads (prices, drawings, scripts, chart pictures) to the AI you set it up with: your Claude subscription, or a provider with your own API key.
 - **Snapshot sharing** uploads a chart image to a host you set up. See [Snapshots](/charts/snapshots).
 - **iCloud Sync** (macOS, only in builds that include it) syncs your data through your Apple Account. See [iCloud Sync](/settings/icloud-sync).
 - **Update checks** ask GitHub for new releases. See [Updates](/settings/updates).

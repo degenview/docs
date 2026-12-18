@@ -13,6 +13,7 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Next tab | ⌃Tab | Ctrl+Tab |
 | Previous tab | ⌃⇧Tab | Ctrl+Shift+Tab |
 | Open Settings | ⌘, | Ctrl+, |
+| Open or close [Doji](/doji/overview), the AI assistant | ⌘J | Ctrl+J |
 | Save the layout (or the script in Pine Studio) | ⌘S | Ctrl+S |
 | Search for a symbol (change the focused chart's market) | ⌘K | Ctrl+K |
 | Undo | ⌘Z | Ctrl+Z |
@@ -45,8 +46,9 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Copy chart picture | ⇧⌘S | Ctrl+Shift+S |
 | Copy chart picture link | ⌥S | Alt+S |
 | Reset chart view | ⌥R | Alt+R |
+| Scroll to the most recent bar | ⌥⇧→ | Alt+Shift+→ |
 
-Charts have no keyboard shortcuts for panning or zooming (only the reset above), but the pointer has modifiers:
+Charts have no keyboard shortcuts for panning or zooming (only the reset and the jump to the newest bar above), but the pointer has modifiers:
 
 | Action | macOS | Windows and Linux |
 |---|---|---|

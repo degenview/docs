@@ -5,6 +5,7 @@ DegenView's interface is available in these languages:
 - English
 - Deutsch (German)
 - Español (Spanish)
+- हिन्दी (Hindi)
 - Русский (Russian)
 - 简体中文 (Simplified Chinese)
 
@@ -28,6 +29,7 @@ If the app is in a language you cannot read, open Settings with the shortcut abo
 | English | Appearance | Language | Interface language |
 | Deutsch | Erscheinungsbild | Sprache | Oberflächensprache |
 | Español | Apariencia | Idioma | Idioma de la interfaz |
+| हिन्दी | दिखावट | भाषा | इंटरफ़ेस की भाषा |
 | Русский | Вид | Язык | Язык интерфейса |
 | 简体中文 | 外观 | 语言 | 界面语言 |
 
@@ -40,4 +42,5 @@ Symbols and tickers, market data from providers, Pine Script code and its errors
 - Regional variants use the closest language: a computer set to Mexican Spanish gets Spanish, and one set to Austrian German gets German.
 - Chinese is Simplified only. A computer set to Traditional Chinese gets English.
 - Chinese needs a Chinese font on your system. macOS and Windows have one. On Linux, if you see empty boxes instead of characters, install one such as Noto Sans CJK.
+- Hindi comes with its own font, so it needs nothing installed.
 - The language is saved on this computer only.

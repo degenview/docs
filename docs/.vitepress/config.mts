@@ -66,10 +66,14 @@ export default defineConfig({
         items: [
           { text: 'Adding charts', link: '/markets/adding-charts' },
           { text: 'Changing a chart\'s symbol', link: '/markets/symbol-search' },
+          { text: 'Formula charts', link: '/markets/formulas' },
           { text: 'Watchlists', link: '/markets/watchlists' },
           { text: 'US stock events & financials', link: '/markets/us-stocks' },
           { text: 'Forex, metals & index CFDs', link: '/markets/forex' },
           { text: 'Data sources & API keys', link: '/markets/data-sources' },
+          { text: 'Your own data', link: '/markets/your-own-data' },
+          { text: 'Send data from your programs', link: '/markets/push-data' },
+          { text: 'MetaTrader 5 prices', link: '/markets/metatrader' },
         ],
       },
       {
@@ -106,8 +110,15 @@ export default defineConfig({
           { text: 'Libraries', link: '/pine/libraries' },
           { text: 'Strategy reports', link: '/pine/strategy-reports' },
           { text: 'Debugger & profiler', link: '/pine/debugger-profiler' },
-          { text: 'AI assistant', link: '/pine/ai-assistant' },
+          { text: 'Doji in Pine Studio', link: '/pine/ai-assistant' },
           { text: 'What Pine supports', link: '/pine/language' },
+        ],
+      },
+      {
+        text: 'Doji, the AI assistant',
+        items: [
+          { text: 'Using Doji', link: '/doji/overview' },
+          { text: 'Set up Doji', link: '/doji/setup' },
         ],
       },
       {
@@ -131,6 +142,7 @@ export default defineConfig({
         text: 'Trading & replay',
         items: [
           { text: 'Paper trading', link: '/trading/paper-trading' },
+          { text: 'Live trading', link: '/trading/live-trading' },
           { text: 'Historical replay', link: '/trading/replay' },
         ],
       },
@@ -154,7 +166,7 @@ export default defineConfig({
         text: 'Settings & updates',
         items: [
           { text: 'Settings reference', link: '/settings/reference' },
-          { text: 'Network & proxy', link: '/settings/network' },
+          { text: 'Network, proxy & DNS', link: '/settings/network' },
           { text: 'iCloud Sync', link: '/settings/icloud-sync' },
           { text: 'Updates', link: '/settings/updates' },
         ],

@@ -37,8 +37,9 @@ The **…** button in the header opens **Watchlist options**.
 | Item | What it does |
 | --- | --- |
 | **Add Section…** | Groups rows under a heading you can collapse. |
-| **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, and Descending. Column headings sort too. |
-| **Columns** | Last, Change, Change percent, Volume, Exchange, Market status. |
+| **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, Extended hours, and Descending. Column headings sort too. |
+| **Columns** | Last, Change, Change percent, Volume, [Extended hours](#pre-market-and-post-market-prices), Exchange, Market status. |
+| **Symbol Display** | *(Newer builds)* Choose **Company Name** (default) or **Ticker Symbol** to show only tickers on rows instead of company names. Saved per list. |
 | **Filter by Flag** | Shows only one flag colour. **Show All** clears it. |
 | **Show Details** | A panel under the list with price, volume, status, last update and the lists that hold the selected row. |
 | **Import Symbols…**, **Export to File…**, **Copy as Text** | Move a list in or out. |
@@ -52,11 +53,15 @@ The details panel shows the market's logo and the day's volume against its 30-da
 While the US stock market's regular session is shut, a stock has two prices:
 
 - **Last** and the change on the row are the regular session's close and its move that day. A dot beside the name says a newer price exists: orange before the open, blue after the close.
+- A line under **Last** gives that price, after a sun before the open or a moon after the close (point at it to read which session it is), and its change since the close sits under the **Chg%** column. With **Show Symbol Subtitle** off, rows have no room for it and show the dot alone.
 - The details panel adds that price under the close, with its change since the close, **Pre-market** or **Post-market**, and when it traded.
+- To line those changes up and sort by them, tick **Columns ▸ Extended hours**. The **Ext** column shows each stock's change since the close, and the percentage then shows there instead of under **Chg%**. A market with no extended price has an empty cell and sorts last.
+
+![Watchlist rows with pre-market prices and changes under the day's figures](/images/markets/watchlist-ext-column.png)
 
 Its chart shows the same price as a second tag on the price axis, marked **Pre** or **Post**, and the badge beside the name. The candles cover the regular session unless the chart shows [extended or overnight hours](/charts/charts#extended-and-overnight-hours), where the candles carry the price themselves and there is no second tag.
 
-US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York is marked **Overnight** (on the price axis too), with a purple dot, and its change is counted from the last regular close.
+US exchanges also trade at night, from Sunday evening to Friday evening New York time. A price traded between 20:00 and 04:00 New York has a purple moon and a purple dot, is marked **Overnight** on the price axis, and its change is counted from the last regular close.
 
 The extended price comes from the consolidated US feed and is 15 minutes late. It works with a free Alpaca account. Price alerts and paper trading do not use it.
 
@@ -73,7 +78,7 @@ Stocks already change from the previous close, so they do not change. CoinGecko,
 
 ## Import format
 
-Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` or `BYBIT:BTCUSDT.P`. Bitget is written `BITGET:BTCUSDT` or `BITGET:BTCUSDT.P`. A KuCoin market is written `KUCOIN:BTC-USDT`. A Bitvavo market is written `BITVAVO:BTC-EUR`, and in newer builds a Bitstamp market `BITSTAMP:BTCUSD`. [Hyperliquid](/markets/data-sources#hyperliquid) is written `HYPERLIQUID:BTC`, `HYPERLIQUID:xyz:SP500` or `HYPERLIQUID:PURR/USDC`, with its capitals and small letters kept. Forex is written `OANDA:EUR_USD`, `TIINGO:EURUSD` or, in newer builds, `BIQUOTE:EURUSD`. The [crypto market caps](/markets/symbol-search#crypto-market-caps) are written `CRYPTOCAP:TOTAL`, `CRYPTOCAP:TOTAL2`, `CRYPTOCAP:TOTAL3`, `CRYPTOCAP:BTC.D`, `CRYPTOCAP:ETH.D` and `CRYPTOCAP:USDT.D`. A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, BITGET, KUCOIN, GATEIO, MEXC, BITVAVO, BITSTAMP (newer builds), HYPERLIQUID, COINGECKO, DEXSCREENER, CRYPTOCAP, ALPACA, YAHOO, OANDA, TIINGO, BIQUOTE (newer builds), POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
+Use one market per line as `SOURCE:SYMBOL`, for example `BINANCE:BTCUSDT` or `COINBASE:ETH-USD`. A perpetual is written `BINANCE:BTCUSDT.P` or `BYBIT:BTCUSDT.P`. Bitget is written `BITGET:BTCUSDT` or `BITGET:BTCUSDT.P`. A KuCoin market is written `KUCOIN:BTC-USDT`, and a Moscow Exchange share `MOEX:SBER`. A Bitvavo market is written `BITVAVO:BTC-EUR`, and in newer builds a Bitstamp market `BITSTAMP:BTCUSD`. [Hyperliquid](/markets/data-sources#hyperliquid) is written `HYPERLIQUID:BTC`, `HYPERLIQUID:xyz:SP500` or `HYPERLIQUID:PURR/USDC`, with its capitals and small letters kept. Forex is written `OANDA:EUR_USD`, `TIINGO:EURUSD` or, in newer builds, `BIQUOTE:EURUSD`. The [crypto market caps](/markets/symbol-search#crypto-market-caps) are written `CRYPTOCAP:TOTAL`, `CRYPTOCAP:TOTAL2`, `CRYPTOCAP:TOTAL3`, `CRYPTOCAP:BTC.D`, `CRYPTOCAP:ETH.D` and `CRYPTOCAP:USDT.D`. A line starting with `###` becomes a section. Sources are BINANCE, COINBASE, OKX, KRAKEN, BYBIT, BITGET, KUCOIN, GATEIO, MEXC, BITVAVO, BITSTAMP (newer builds), HYPERLIQUID, COINGECKO, DEXSCREENER, CRYPTOCAP, ALPACA, YAHOO, MOEX, OANDA, TIINGO, BIQUOTE (newer builds), POLYMARKET, KALSHI and CMC. A comma-separated TradingView-style line also works. Unsupported markets are skipped and reported.
 
 ## Prices
 

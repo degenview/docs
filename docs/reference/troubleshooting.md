@@ -10,6 +10,10 @@ If a refresh fails, DegenView keeps the last data on screen and shows a pill suc
 
 Open **Settings ▸ Network** and read the badge. **Connecting directly** while your VPN or network needs a proxy means DegenView found none: choose **Manual** and enter the proxy's host and port, or start DegenView with `HTTPS_PROXY` set. If a local service stops working, add its host under **Hosts that connect directly**. Live price feeds need an HTTP or SOCKS5 proxy. See [Network and proxy](/settings/network).
 
+## Nothing loads after turning on DNS over HTTPS
+
+Open **Settings ▸ Network** and read the line under **DNS over HTTPS**. If the server cannot be reached, choose another one or turn **Use DNS over HTTPS** off. If only a name inside your company or home network fails, add it under **Names your system looks up**. See [DNS over HTTPS](/settings/network#dns-over-https).
+
 ## A chart from Bybit, Gate.io or another exchange says it is unavailable
 
 A few exchanges refuse requests from some countries, and the chart shows a warning instead of candles. Try a different exchange for the same coin, or a VPN or proxy that exits elsewhere (see [Network and proxy](/settings/network)). Kraken allows one request every few seconds, so its charts refresh slowly between live updates. See [Data sources](/markets/data-sources).
@@ -26,9 +30,9 @@ Tiingo needs a token in **Settings ▸ Tiingo**, and its free plan allows only s
 
 Check that the alert is **Active**, not **Paused**, and that **Price Alert Delivery** is on in **Settings ▸ Notifications**. An alert fires when the price crosses your level, not when it already sits beyond it. DegenView can only check while it is running, except on macOS with the background agent. See [Delivery](/alerts/delivery) and [Price alerts](/alerts/price-alerts).
 
-## My script alert is paused
+## My script alert did not fire
 
-Editing a script pauses its alerts until you re-arm them. Open the Alerts window, go to **Scripts**, and re-arm it. A script alert also fires only while a chart shows the same symbol and timeframe with its live feed running. See [Script alerts](/alerts/script-alerts).
+Open **Scripts** in the Alerts window and check its status. Resume a paused alert, review one marked **Review required**, or open an expired alert to choose a new expiration. If it is waiting for data, check the market and data source. If an alert still runs the source it was created with, choose **Update Script…** to use the saved source. On macOS, check the background agent if you expect alerts while DegenView is closed. See [Script alerts](/alerts/script-alerts).
 
 ## My API keys are not saved on Windows
 

@@ -25,6 +25,7 @@ Each script on a chart gets a row in the [legend](/charts/indicators#the-legend)
 | **Hide** / **Show** | Hides or shows the script on this chart. |
 | **Settings…** | Opens the inputs and style popover. |
 | **Pine logs** | Opens the script's log messages on the chart. |
+| **Create Alert** | Opens the script alert editor with this chart's market and the script's inputs. |
 | **Reset points…** | For scripts with time or price inputs: click them on the chart again. |
 | **Remove** | Takes the script off this chart. |
 
@@ -41,6 +42,14 @@ In **Chart settings ▸ Scripts**, right-click a row for more: **Visual Order** 
 The popover grows with the window, so a script with many inputs needs little scrolling. Turn on **Compact** at the bottom of the **Inputs** page to fit more: inputs become slim rows, and one with a description gets an info icon. Rest the pointer on the icon or the name to read it. DegenView remembers the choice on this computer.
 
 ![The Inputs page with Compact turned on](/images/pine/popover-compact.png)
+
+### Apply as you go, move it, or dock it
+
+By default the script reruns only when you click **Apply**. Turn on **Auto apply** at the bottom of the popover and each edit reaches the chart as you make it; the buttons become a single **Close**. DegenView remembers the choice on this computer.
+
+Drag the popover by its title to move it away from the chart. Once moved it points at nothing and stays open when you click elsewhere, until you press Esc or its **✕**.
+
+The pin next to the title docks the settings as a panel beside the charts, as TradingView does. A docked panel always applies edits as you make them, and when you open another script's **Settings…** it switches to that script. Drag its left edge to resize it; click the pin again to undock.
 
 ## Set inputs by clicking the chart
 
@@ -66,4 +75,4 @@ A strategy places simulated trades on the chart's bars. Its results appear in **
 
 ## Alerts
 
-To get notified when a script fires, see [Script alerts](/alerts/script-alerts).
+Choose **Create Alert** from the script's legend menu to monitor its signals. The alert keeps the script and chart settings you save in its editor. See [Script alerts](/alerts/script-alerts).

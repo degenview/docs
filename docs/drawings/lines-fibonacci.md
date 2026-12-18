@@ -17,7 +17,11 @@ Use these tools to mark support and resistance, trends, channels and the classic
 - **Parallel channel**, **Flat top/bottom** and **Disjoint channel** take three clicks: the first edge, then the second.
 - **Regression trend** fits a line through the price over the bars you choose, with bands around it.
 - Pitchforks take three points.
-- Lines can carry text. Select one and use **Add text** in the floating toolbar.
+- Lines can carry text. Select one and use **Add text** in the floating toolbar. In the **Text** tab, **Alignment** moves the text along the line and **Position** sets it above (**Top**), on (**Middle**) or below (**Bottom**) the line. Text set on a line cuts the line behind it and leaves a small gap on each side, as TradingView does. A dashed line starts its pattern again after the gap.
+
+![Text set on a sloped and a horizontal line, which are cut behind it](/images/drawings/line-text.png)
+
+- On a **Vertical line**, **Alignment** picks the side of the line and **Position** moves the text along it. **Center** puts the text on the line, which cuts it.
 
 ![Example channels on made-up sample candles](/images/drawings/channels.png)
 
@@ -50,6 +54,18 @@ Use **Add level** for more and **Restore defaults** to go back. A list holds up 
 ::: info How levels are placed
 Levels come from the drawing's stored prices, so they are the same on every [price scale](/charts/price-scale) mode. A Gann angle is a ratio of price to time, not an angle on your screen. **Gann square fixed** stays square on screen.
 :::
+
+### Level labels
+
+A level's label shows its ratio and price beside its line. In the **Style** tab, **Label position** sets where along the level the label sits:
+
+- **Left** and **Right** put the label just outside that end of the level, as TradingView does. A label whose end is out of view is not shown.
+- **Center** puts the label in the middle of the level.
+- When a level runs on to the edge of the chart, the label sits at that edge instead and the line carries on after it.
+
+**Label placement** sets the label sitting on its line (**Bottom**), across it (**Middle**) or hanging under it (**Top**). A label set across a level cuts the level behind it, with a small gap on each side. A **Fib channel** keeps its labels at the ends of its levels, even when the levels are extended.
+
+![Fib retracement labels set outside the left end of the levels](/images/drawings/fib-labels-outside.png)
 
 ![A Gann fan on made-up sample candles](/images/drawings/gann-fan.png)
 

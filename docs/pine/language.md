@@ -61,7 +61,7 @@ plot(request.security("CRYPTOCAP:BTC.D", "D", close))
 plot(request.security("TOTAL3", "D", close) / request.security("TOTAL", "D", close) * 100)
 ```
 
-Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index; any other bare symbol is a Binance market, as before.
+Caps are in US dollars and dominances in percent. A bare `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` or `USDT.D` means the index, and a well-known US stock or fund such as `AAPL` or `SPY` means the share, as on TradingView. Any other bare symbol is a Binance market. Name other stocks with their exchange, such as `NYSE:KO`.
 
 Any exchange the symbol search lists can be written as a prefix, in any case, and so can the US stock exchanges: `NASDAQ:AAPL`, `NYSE:IBM` and `ARCA:SPY` come from Alpaca once your API keys are saved, and from Yahoo Finance without them. An exchange DegenView has no data for (`POLONIEX:BTCUSDT`) is an error that names it.
 
@@ -108,6 +108,6 @@ If a script fails while running, it stops and keeps the bars it already drew. Wa
 3. **Look for warnings about `na`.** They name the feature that is missing.
 4. **Do not name a variable like a built-in.** Writing `open = 1` gives a warning, or an error if the script already used the built-in.
 5. **Try a smaller version.** Remove parts until it runs, or use the [debugger](/pine/debugger-profiler) to see where values go wrong.
-6. **Ask the assistant.** The [AI assistant](/pine/ai-assistant) can explain an error.
+6. **Ask Doji.** The [AI assistant](/pine/ai-assistant) can explain an error.
 
 Community scripts are the work of their authors. Check a script's licence before you reuse it. Results can differ from TradingView's because the data sources differ.
