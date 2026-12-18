@@ -104,7 +104,7 @@ The **Indices** tab lists these US indices from Yahoo Finance before you type an
 
 ![The Indices tab listing US indices, with the S&P 500 previewed](/images/markets/symbol-picker-indices.png)
 
-Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. The tab also lists the [crypto market caps](#crypto-market-caps) under a second heading, **Crypto market cap**. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`.
+Search by name or by the usual ticker: `SPX` finds `^GSPC`, `US100` finds `^NDX`. Typing also finds the index CFDs of [Oanda and Tiingo](/markets/forex), if you have them set up. The tab also lists the [crypto market caps](#crypto-market-caps) under a second heading, **Crypto market cap**. Indices also show under **All**. A coin with the same ticker is listed first there, so use the **Indices** tab for `SPX`. [Deriv's synthetic indices](/markets/data-sources#deriv) are listed here and under **All** too.
 
 An index is a number, not something you own:
 
