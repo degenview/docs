@@ -111,8 +111,15 @@ export default defineConfig({
           { text: 'Libraries', link: '/pine/libraries' },
           { text: 'Strategy reports', link: '/pine/strategy-reports' },
           { text: 'Debugger & profiler', link: '/pine/debugger-profiler' },
-          { text: 'AI assistant', link: '/pine/ai-assistant' },
+          { text: 'Doji in Pine Studio', link: '/pine/ai-assistant' },
           { text: 'What Pine supports', link: '/pine/language' },
+        ],
+      },
+      {
+        text: 'Doji, the AI assistant',
+        items: [
+          { text: 'Using Doji', link: '/doji/overview' },
+          { text: 'Set up Doji', link: '/doji/setup' },
         ],
       },
       {

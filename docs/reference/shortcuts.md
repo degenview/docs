@@ -13,6 +13,7 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Next tab | ⌃Tab | Ctrl+Tab |
 | Previous tab | ⌃⇧Tab | Ctrl+Shift+Tab |
 | Open Settings | ⌘, | Ctrl+, |
+| Open or close [Doji](/doji/overview), the AI assistant | ⌘J | Ctrl+J |
 | Save the layout (or the script in Pine Studio) | ⌘S | Ctrl+S |
 | Search for a symbol (change the focused chart's market) | ⌘K | Ctrl+K |
 | Undo | ⌘Z | Ctrl+Z |
