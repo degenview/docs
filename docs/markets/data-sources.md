@@ -28,12 +28,13 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account from the US, Canada, the UK, Australia, Singapore or Japan; EU and Global Markets accounts don't have the API. See [Forex](/markets/forex#oanda). |
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
+| **Deriv** | Indices | Deriv's synthetic indices (Volatility, Boom, Crash, Jump, Step, Range Break, Bull and Bear, and the baskets), no key or account. Live candles and prices. No volume. About a year of history. See [Deriv synthetic indices](#deriv). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
 | **Kalshi** | Predictions | Drawn as a probability line. |
 | **CRYPTOCAP** | Indices | The [crypto market caps](/markets/symbol-search#crypto-market-caps) `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`, from CoinMarketCap's website data: no key, not an official feed. Candles from 5m up, no volume, no older history to scroll back to, and a chart refreshes slowly. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, the Moscow Exchange, Oanda and biquote. CoinGecko and Tiingo have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, the Moscow Exchange, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -90,9 +91,26 @@ What to know:
 - A watchlist row shows the change since the previous day's close, and **Market closed** when biquote says the market is shut.
 - Crypto and share tokens written with `USDT` (such as `BTCUSDT` or `AAPLUSDT`) are listed under **Crypto**.
 
+## Deriv synthetic indices {#deriv}
+
+A synthetic index is a price series that [Deriv](https://deriv.com) generates from random numbers, such as **Volatility 75** or **Boom 1000**. It is traded only at Deriv and follows no market, so it cannot be charted from any other source. No key or account is needed.
+
+![A Volatility 75 chart beside a watchlist of Deriv indices](/images/markets/deriv-chart.png)
+
+Search by name (`volatility 75`, `boom`) or by Deriv's code (`R_75`, `BOOM1000`, `stpRNG`). They are under **All** and **Indices**, grouped as **Synthetic indices**; typing `deriv:` in front searches Deriv alone. A watchlist imports one as `DERIV:R_75`, with the code's capitals and small letters kept.
+
+What to know:
+
+- Candles come in 1m, 2m, 3m, 5m, 10m, 15m, 30m, 1h, 2h, 4h, 8h and 1D; longer ones are built from these. There are no seconds.
+- History goes back about a year, on every timeframe.
+- Prices are index points, not money, and there is no volume.
+- Most indices run day and night, every day. The currency and gold **baskets** close at weekends and show no countdown to the bar's close.
+- Days and weeks start at midnight UTC, and 4h and 8h candles on UTC hours, as Deriv's own do. TradingView's `DERIV:` symbols start theirs at 17:00 New York, and its prices sit slightly below Deriv's, so the two charts are close but not identical.
+- The other markets Deriv offers, such as its forex and stock indices, are not included.
+
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. In newer builds Bitstamp streams trades to charts and watchlists. Coinbase, OKX, Kraken, Bybit (spot), Bitget, KuCoin, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. In newer builds Bitstamp streams trades to charts and watchlists. Coinbase, OKX, Kraken, Bybit (spot), Bitget, KuCoin, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Deriv streams candles to charts and prices to watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 
