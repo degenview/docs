@@ -1,8 +1,18 @@
 # Strategy reports
 
-A strategy places simulated trades on the candles of the chart it runs on. Its results are shown in two places: the **Report** tab of [Pine Studio](/pine/writing-scripts), and **Chart settings ▸ Scripts** under **Backtest**, for a strategy that is on a chart. Both read the same results. The Report tab has the room for everything below; the chart settings keep to a compact summary.
+A strategy places simulated trades on the candles of the chart it runs on. Its results are shown in three places: the **Strategy report** panel under the chart, the **Report** tab of [Pine Studio](/pine/writing-scripts), and **Chart settings ▸ Scripts** under **Backtest**, for a strategy that is on a chart. The panel and the Report tab show everything below; the chart settings keep to a compact summary.
 
 In Pine Studio the strategy runs over the preview's [history range](/pine/writing-scripts#the-preview-chart): 500 bars unless you pick more. Under the figures the report says which dates and how many bars they are of.
+
+On a chart, the strategy trades with the capital, order size, commission, slippage and pyramiding set on its [Properties](/pine/using-scripts#strategy-properties) page, which start as the script's own. The line under the figures also says whether the [bar magnifier](/pine/using-scripts#bar-magnifier) was used.
+
+## The report under the chart
+
+Choose **Strategy report** from a strategy's menu in the [legend](/charts/indicators#the-legend), or from its pane's menu, to open the full report in a panel under the charts, as TradingView's Strategy Tester sits under its chart. The chart stays in view, so you can draw on it, change inputs and read the result together. The figures follow each run as it finishes: change an input or a [property](/pine/using-scripts#strategy-properties) and the panel shows the new result.
+
+![The Strategy report panel under a chart](/images/pine/strategy-report-panel.png)
+
+The panel's header shows the chart's market and timeframe, a menu of the chart's strategies when it has more than one, a gear that opens the strategy's [Properties](/pine/using-scripts#strategy-properties), and a close button. Drag its top edge to change its height. Instead of a report, the panel says when the strategy is still running, has failed (with the error), is hidden, or has been taken off the chart. Closing the chart closes the panel.
 
 ## Figures
 
@@ -21,7 +31,7 @@ Green is a gain and red a loss. Nothing else on the page is coloured.
 
 ## Equity and trades
 
-The **Equity** curve follows the account bar by bar, with a dashed line at the initial capital. The **Trades** list shows the latest 100 closed trades, newest first, with side, entry and exit price and profit. Hover a trade to see its order ids, its size and the comments of the orders that opened and closed it.
+The **Equity** curve follows the account bar by bar, with a dashed line at the initial capital. The **Trades** list shows the latest 100 closed trades, newest first, with side, entry and exit price and profit. Hover a trade to see its order ids, its size and the comments of the orders that opened and closed it. Click a trade to take its chart to it: the chart scrolls so the whole trade is in the middle, or only its entry when the trade is longer than the visible range, and marks the entry bar. A trade still open goes to its entry. This works in the panel under the chart and in Pine Studio's Report tab, where the preview chart moves.
 
 ::: warning Price-based charts
 On a Heikin Ashi, Renko, Kagi, Line Break, Point & Figure or Range chart, a strategy fills at that chart's constructed prices, which no market traded at. The report says so above the figures. Treat those results as indicative only.
