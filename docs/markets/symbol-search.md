@@ -29,7 +29,7 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). The Moscow Exchange lists [Russian shares and ETFs](#russian-shares-and-etfs), also with no setup. See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian](#canadian-stocks-and-etfs), [Saudi](#saudi-stocks) and [Colombian](#colombian-stocks-and-etfs) listings and [US indices](#indices). The Moscow Exchange lists [Russian shares and ETFs](#russian-shares-and-etfs), also with no setup. See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
@@ -63,6 +63,15 @@ Yahoo Finance lists shares and funds on the Saudi Exchange (Tadawul) under the s
 - The exchange trades Sunday to Thursday, 10:00 to 15:00 Riyadh time. Charts have no bars on Fridays and Saturdays, weekly candles start on Sunday as on TradingView, and a price reads as live only in those hours. The exchange's holidays are not taken into account.
 - Candles come in 1m, 5m, 15m, 30m and 1D; other lengths are built from them. Candles of 2, 3 or 4 hours are cut from midnight in Riyadh, not from the 10:00 open.
 - There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold them yet, because it cannot convert riyals.
+
+## Colombian stocks and ETFs
+
+Yahoo Finance lists shares and ETFs on the Colombian exchange (Bolsa de Valores de Colombia) under the suffix `.CL`, with no key: for example `ECOPETROL.CL` (Ecopetrol), `PFCIBEST.CL` (Grupo Cibest preference shares) or `ICOLCAP.CL` (an ETF on the COLCAP index). Search by company name or ticker, or type `BVC:ECOPETROL` as TradingView writes it.
+
+- Prices are in Colombian pesos.
+- The exchange trades on weekdays from 09:30 to 16:00 **New York** time, so in Bogotá from 08:30 to 15:00 while the US is on summer time and from 09:30 to 16:00 the rest of the year. A price reads as live only in those hours. The exchange's holidays are not taken into account.
+- Candles come in 1m, 5m, 15m, 30m and 1D; other lengths are built from them. Candles of 2, 3 or 4 hours are cut from midnight in Bogotá, not from the open.
+- There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold them yet, because it cannot convert Colombian pesos.
 
 ## Russian shares and ETFs
 
