@@ -12,7 +12,7 @@ The first time you open it, DegenView creates an account called **Paper Trading*
 | --- | --- |
 | **Account name** | Any name |
 | **Starting balance** | Any amount above zero |
-| **Currency** | USD, EUR, GBP, JPY, USDT or USDC |
+| **Currency** | USD, EUR, GBP, JPY, VND, USDT or USDC |
 | **Leverage** | From 1× (no borrowing) to 1000×, the same for every market |
 | **Commission** | **None**, **Fixed**, **Percent** or **Per contract** |
 
@@ -21,6 +21,12 @@ The account menu also has **Export Trading Data…**, **Reset Account…** (a fr
 ![The Paper Trading panel](/images/trading/paper-panel.png)
 
 Paper trading converts no currencies. A market trades only in an account of the currency it is priced in: `BTC-EUR` needs a EUR account, `USD_JPY` a JPY account. USD, USDT and USDC accounts all trade markets priced in dollars or a dollar stablecoin. Markets priced in anything else, such as CHF, TRY or BTC, cannot be paper traded; the order ticket says why.
+
+## Futures
+
+A futures order is in whole contracts, and each contract has the exchange's size. A one-point move in `ES=F` (E-mini S&P 500) is 50 USD a contract, in `GC=F` (gold) 100 USD. Corn, wheat, soybeans and soybean oil are priced in US cents and traded in a USD account: one cent in `ZC=F` (corn) is 50 USD a contract.
+
+Margin is the contract's full value divided by the account's leverage. At 1× one `ES=F` contract at 6,800 needs 340,000 USD, more than the first account holds, so raise the leverage or start with a larger balance.
 
 ## Place an order
 
