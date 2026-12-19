@@ -2,6 +2,8 @@
 
 A script or bot on the same computer can send values to DegenView, which charts them as `CUSTOM:NAME` symbols like [any other data of yours](/markets/your-own-data).
 
+For MetaTrader 5 you need no program of your own: see [MetaTrader 5 prices](/markets/metatrader).
+
 ## Set it up
 
 1. **Settings ▸ Data Sources ▸ Add a source ▸ Add a push source…**
