@@ -1,6 +1,6 @@
 # Economic events
 
-Charts of crypto, forex and futures markets mark important economic releases, such as inflation figures and interest rate decisions, along the bottom.
+Charts of crypto, forex, futures and index CFD markets, the dollar index and crypto market caps included, mark important economic releases, such as inflation figures and interest rate decisions, along the bottom.
 
 ![BTCUSDT daily chart with economic event markers and an open popup of CPI figures](/images/charts/economic-events.png)
 
@@ -14,8 +14,11 @@ A chart follows the economies of the currencies in its market:
 | **BTCUSD**, **BTCUSDT**, **XAUUSD** | United States |
 | **BTCEUR** | Euro area |
 | **ETHBTC** | None |
+| **US500**, **DXY**, **TOTAL** | United States |
+| **DE30** | Euro area |
+| **UK100** | United Kingdom |
 
-Only releases of high importance are marked. A single release shows its country's flag; several in one place show their number. Stocks and indices have no economic events; US stocks mark [company events](/markets/us-stocks#events-on-the-chart) instead.
+Only releases of high importance are marked. A single release shows its country's flag; several in one place show their number. Stocks, and indices published by an exchange such as the S&P 500 (`^GSPC`), have no economic events; US stocks mark [company events](/markets/us-stocks#events-on-the-chart) instead.
 
 ## Reading a release
 
