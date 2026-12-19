@@ -152,7 +152,7 @@ Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominanc
 
 ## Futures and currency pairs
 
-Yahoo Finance charts these with no key. The **Futures** tab lists the futures, and the currency pairs are under **Forex**.
+Yahoo Finance charts these with no key. The **Futures** tab lists the futures, including [Vietnam's index futures](#vietnam-s-index-futures), and the currency pairs are under **Forex**.
 
 | Group | Symbols | Trading hours (New York) |
 | --- | --- | --- |
@@ -176,6 +176,27 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 - They have no company events or pre and post market price, and cannot be added to a [portfolio](/portfolio/transactions).
 
 A watchlist imports one as `YAHOO:GC=F`.
+
+### Vietnam's index futures
+
+Vietcap (VCI) charts the futures on Vietnam's VN30 and VN100 indices, traded on the Hanoi exchange, with no key. They are on the **Futures** tab and in **All**.
+
+![The Futures tab searching for vn30f, listing the four VN30 contracts from Vietcap](/images/markets/symbol-picker-vietnam-futures.png)
+
+| Contract month | VN30 | VN100 |
+| --- | --- | --- |
+| 1st month | `VN30F1M` | `VN100F1M` |
+| 2nd month | `VN30F2M` | `VN100F2M` |
+| 1st quarter after those | `VN30F1Q` | `VN100F1Q` |
+| 2nd quarter after those | `VN30F2Q` | `VN100F2Q` |
+
+- Each name follows its contract month: at expiry, Vietcap moves it to the next contract by itself.
+- Prices are index points with one decimal, not dong. A point of one contract is worth 100,000 ₫, which a [paper account](/trading/paper-trading) counts, in whole contracts.
+- They keep the hours of Vietnam's exchanges: weekdays 09:00 to 11:30 and 13:00 to 14:45 (Ho Chi Minh time). Holidays are not taken into account.
+- The watchlist's change is measured from the exchange's reference price for the current contract. It can differ from the chart's change: the day after an expiry, for example, the candle before is still the old contract's.
+- They have no company events, and cannot be added to a [portfolio](/portfolio/transactions).
+
+A watchlist imports one as `VCI:VN30F1M`.
 
 ## Options
 
