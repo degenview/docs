@@ -64,7 +64,7 @@ Scripts run on the [timeframe](/markets/adding-charts#timeframe) of the chart. N
 When a script uses a data feed DegenView does not have, it gets `na` and a warning in **Problems**. Most other unsupported settings warn too.
 
 - No data feed for `request.seed`, `request.dividends`, `request.earnings`, `request.economic`, `request.financial`, `request.quandl` or `request.splits`. `request.currency_rate` gives 1 for the same currency and `na` for any other. Many symbol-info values for dividends and earnings are also `na`.
-- Strategies have no margin model, so there are no margin calls. The bar magnifier and `calc_on_order_fills` are ignored, with a warning. `strategy.convert_to_account` and `strategy.convert_to_symbol` return the amount unchanged.
+- The bar magnifier and `calc_on_order_fills` are ignored, with a warning. `strategy.convert_to_account` and `strategy.convert_to_symbol` return the amount unchanged.
 - On stocks, calendar values such as the hour or day of week use UTC, not the exchange's time zone.
 - Font family, bold and italic on labels, boxes and table cells are accepted but ignored.
 

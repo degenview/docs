@@ -6,6 +6,20 @@ In Pine Studio the strategy runs over the preview's [history range](/pine/writin
 
 On a future or an option a point of the price counts at the contract's size, which a script reads as `syminfo.pointvalue`: one `ES=F` contract that gains 10 points makes 500 dollars. A market priced in US cents, such as corn, reports in cents; declare `currency=currency.USD` in `strategy()` to count dollars.
 
+## Order sizes and margin
+
+An order's size is cut down to whole shares, contracts or units of currency, and to hundredths on CFDs such as metals and index CFDs. Coins are not cut. A script reads the step as `syminfo.mincontract`. A close that asks for part of one step closes one: 33% of a single contract closes it.
+
+A default size set as a share of equity or a sum of cash is worked out when the order is placed, at the bar's close, or at the order's limit or stop price. A share of equity leaves room for the commission; a sum of cash does not.
+
+`margin_long` and `margin_short` in `strategy()` say how much of a position's value the account must hold, 100% by default:
+
+- An entry the account cannot afford, at the close it was placed on or at the price it would fill at, is dropped. A reversal it cannot afford still closes the old position.
+- When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar. A short can be called at 100%, and a fully invested long can be called for its commission.
+- `margin_long=0` or `margin_short=0` turns the checks off for that side.
+
+`strategy.margin_liquidation_price` gives the price at which the open position would be called.
+
 ## Figures
 
 | Figure | What it is |
