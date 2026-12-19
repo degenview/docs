@@ -47,7 +47,7 @@ By default the price axis fits everything the chart draws on it: the candles, co
 
 Each line a Pine script or bundled indicator draws is tagged on the price scale with its last value on screen, in the line's colour. Lines drawn on the price are tagged on the chart's axis, and lines in a pane of their own on that pane's axis. Tags move apart so they do not cover each other or the last price.
 
-A script keeps a line off the scale by leaving `display.price_scale` out of its `display`, for example `plot(x, display = display.all - display.price_scale)`. A hidden line has no tag.
+A script keeps a line off the scale by leaving `display.price_scale` out of its `display`, for example `plot(x, display = display.all - display.price_scale)`. A hidden line has no tag, and neither does a script on a scale of its own that no axis shows (`scale = scale.none`).
 
 ![Indicator values tagged on the price axis and on the RSI and MACD panes](/images/charts/indicator-values-axis.png)
 
