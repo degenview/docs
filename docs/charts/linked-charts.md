@@ -60,7 +60,7 @@ Renko, Kagi, Line Break, Point & Figure and Range charts have no evenly spaced t
 
 The crosshair is shared whether or not you link. Hover over one chart and a vertical line shows at the same point in time on every other chart in the tab, whatever its zoom or timeframe. A chart that does not have that time on screen shows no vertical line.
 
-Renko, Kagi, Line Break, Point & Figure and Range charts take part too. Such a chart marks the bar that covers the time you are hovering, and hovering one of its bars shows the date that bar starts on the other charts.
+Renko, Kagi, Line Break, Point & Figure and Range charts take part too. Such a chart marks its first bar dated at or after the time you are hovering, and hovering one of its bars shows that bar's date on the other charts.
 
 The horizontal line is shared too, by price: every other chart draws it at the same price on its own scale, with its price tag, whenever that price is on its plot. A different market often has no room for that price, so no line shows there. A value read in an indicator pane stays on the chart you are hovering.
 
