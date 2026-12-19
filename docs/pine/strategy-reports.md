@@ -4,6 +4,8 @@ A strategy places simulated trades on the candles of the chart it runs on. Its r
 
 In Pine Studio the strategy runs over the preview's [history range](/pine/writing-scripts#the-preview-chart): 500 bars unless you pick more. Under the figures the report says which dates and how many bars they are of.
 
+On a future or an option a point of the price counts at the contract's size, which a script reads as `syminfo.pointvalue`: one `ES=F` contract that gains 10 points makes 500 dollars. A market priced in US cents, such as corn, reports in cents; declare `currency=currency.USD` in `strategy()` to count dollars.
+
 ## Figures
 
 | Figure | What it is |
