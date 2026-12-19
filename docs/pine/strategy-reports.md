@@ -20,6 +20,12 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 `strategy.margin_liquidation_price` gives the price at which the open position would be called.
 
+## Which trade closes
+
+`strategy.close` and `strategy.exit` close the oldest open contracts first, whichever entry they name: with entries `u` then `v`, closing `v` takes `u`'s contracts, and the trade list shows `u`. The quantity is still the named entry's, so `v` cannot be closed a second time. Reductions that name no entry, such as `strategy.order` or a reversal, use up the oldest entries' quantity.
+
+With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named entry's own trade.
+
 ## Partial exits
 
 `strategy.exit` closes each entry once per exit ID. After it has filled, issuing it again, changing it or cancelling and re-issuing it does nothing for that entry; a new entry can be closed by it again.
