@@ -54,12 +54,14 @@ Position and zoom linking work across timeframes, because charts are matched by 
 
 ## Charts that are not linked
 
-Renko, Kagi, Line Break, Point & Figure and Range charts have no shared time axis. The menu lists them under **Time not linked**, and panning or zooming leaves them alone. See [Chart types](/charts/chart-types).
+Renko, Kagi, Line Break, Point & Figure and Range charts have no evenly spaced time axis. The menu lists them under **Time not linked**, and panning or zooming leaves them alone. They still share the crosshair. See [Chart types](/charts/chart-types).
 
 ## The shared crosshair
 
-The crosshair is shared whether or not you link. Hover over one chart and a vertical line shows at the same point in time on every other chart in the tab, whatever its zoom or timeframe. A chart that does not have that time on screen, or has no time axis to share, shows no vertical line.
+The crosshair is shared whether or not you link. Hover over one chart and a vertical line shows at the same point in time on every other chart in the tab, whatever its zoom or timeframe. A chart that does not have that time on screen shows no vertical line.
 
-The horizontal line is shared too, by price: every other chart draws it at the same price on its own scale, with its price tag, whenever that price is on its plot. This also works on price-based charts such as Renko. A different market often has no room for that price, so no line shows there. A value read in an indicator pane stays on the chart you are hovering.
+Renko, Kagi, Line Break, Point & Figure and Range charts take part too. Such a chart marks the bar that covers the time you are hovering, and hovering one of its bars shows the date that bar starts on the other charts.
+
+The horizontal line is shared too, by price: every other chart draws it at the same price on its own scale, with its price tag, whenever that price is on its plot. A different market often has no room for that price, so no line shows there. A value read in an indicator pane stays on the chart you are hovering.
 
 Zooming with the **Zoom in** tool moves linked charts in time only. See [Charts & navigation](/charts/charts).
