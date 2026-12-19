@@ -23,6 +23,19 @@ Click a marker to list its releases with their time, **Actual**, **Forecast** an
 
 Releases are marked for about three months back and three months ahead.
 
+## The economic calendar
+
+**See all economic events**, at the foot of a release's list, opens the calendar beside the chart at that release's week and day.
+
+![The economic calendar beside a BTCUSDT daily chart](/images/charts/economic-calendar.png)
+
+It lists one week of releases, day by day, with their time, country, importance (one to three bars), **Actual**, **Forecast** and **Prior**. Unlike the chart's markers it includes releases of every importance, and holidays.
+
+- The **week button** opens a month: click a day to show its week, or **Today** to come back to this week.
+- The **filter button** narrows the list to **Only high importance**, to **Categories** such as Jobs or Prices, and to **Countries**. It starts with the **Top 20 economies**. **Reset** puts the filters back. They are kept on this computer and apply to every tab.
+
+The calendar reaches about three months back and three months ahead. During [replay](/trading/replay) it shows no actual figure for releases that had not come out yet.
+
 ## Settings
 
 Open **Chart settings ▸ Events**. Each chart has its own settings.
