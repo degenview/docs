@@ -18,7 +18,7 @@ A chart follows the economies of the currencies in its market:
 | **DE30** | Euro area |
 | **UK100** | United Kingdom |
 
-Only releases of high importance are marked. A single release shows its country's flag; several in one place show their number. Stocks, and indices published by an exchange such as the S&P 500 (`^GSPC`), have no economic events; US stocks mark [company events](/markets/us-stocks#events-on-the-chart) instead.
+Only releases of high importance are marked. A single release shows its country's flag; several in one place show their number. Stocks, and indices published by an exchange such as the S&P 500 (`^GSPC`), mark no releases until you turn **Economic events** on in their chart settings. They follow the economy of their currency: **AAPL** the United States, **SAP.DE** the euro area. US stocks also mark [company events](/markets/us-stocks#events-on-the-chart).
 
 ## Reading a release
 
@@ -47,7 +47,7 @@ Open **Chart settings ▸ Events**. Each chart has its own settings.
 
 | Setting | What it does |
 | --- | --- |
-| **Economic events** | Shows the markers. On by default. |
+| **Economic events** | Shows the markers. On by default; off on stocks and exchange indices. |
 | **Only future events** | Marks only releases still to come. On by default; turn it off to see past ones. |
 | **Events breaks** | Draws a line down the chart at each marker, with your choice of colour and dash. Off by default. |
 
