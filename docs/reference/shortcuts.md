@@ -36,6 +36,7 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Copy selected drawings | ⌘C | Ctrl+C |
 | Paste drawings | ⌘V | Ctrl+V |
 | Duplicate selected drawings | ⌘D | Ctrl+D |
+| [Move selected drawings](/drawings/overview) | Arrow keys | Arrow keys |
 | Delete selected drawings | Delete or Backspace | Delete or Backspace |
 | Delete the drawing or indicator under the pointer | Middle click | Middle click |
 | Abandon a drawing, or deselect | Esc | Esc |
