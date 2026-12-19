@@ -58,6 +58,7 @@ DegenView charts Hyperliquid's own perpetuals, its spot pairs, and the markets o
 
 - `BTC` or `kPEPE`: a perpetual. `kPEPE` trades 1,000 PEPE at a time.
 - `xyz:SP500` or `xyz:XYZ100`: a perpetual listed by another team, here trade.xyz's S&P 500 and Nasdaq 100. Search for `s&p 500` or `nasdaq` finds them.
+- `xyz:GOLD` and `PAXG`: gold perpetuals, on trade.xyz and on Hyperliquid itself. Search for `gold`, `XAU` or `XAUUSD` finds them.
 - `PURR/USDC` or `HYPE/USDC`: a spot pair. Hyperliquid numbers most pairs (`HYPE/USDC` is `@107`); DegenView shows the pair's name.
 
 Search finds another team's market by its full name too (`xyz:SP500`) and then lists that one alone, since two teams can list the same ticker. Search labels each perpetual **Perpetual**. Prices are in dollars, and watchlists stream them.
