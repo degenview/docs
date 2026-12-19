@@ -92,7 +92,7 @@ A [Pine script](/pine/using-scripts) can ask to be drawn in front with `behind_c
 
 ## Panes
 
-A Pine script or bundled indicator that does not draw on the price, such as MACD, Stochastic or ATR, gets a pane of its own under the candles. The panes share the chart's time axis and crosshair, and each has its own price scale. On a line chart there are no panes: every script draws over the line.
+A Pine script or bundled indicator that does not draw on the price, such as MACD, Stochastic or ATR, gets a pane of its own under the candles. The panes share the chart's time axis and crosshair, and each has its own price scale, where the [latest value of each line](/charts/price-scale#indicator-values) is tagged. On a line chart there are no panes: every script draws over the line.
 
 Hover a pane to show its buttons in its top right corner:
 
