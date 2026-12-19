@@ -94,7 +94,7 @@ When an order is placed, partly filled, filled, cancelled, expired or rejected, 
 
 ## Limits
 
-* Only Coinbase, Binance, Kraken and OKX spot markets, Robinhood crypto and Alpaca's US stocks and ETFs are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only on the crypto exchanges) and stop-limit orders; Binance, Kraken, OKX and Alpaca also offer immediate-or-cancel, and Alpaca adds day orders. Robinhood offers good-til-cancelled orders, and day orders where the account has fee tiers, with no post-only, fill-or-kill or immediate-or-cancel. Brackets, TWAP, scaled orders and expiry dates are not offered.
+* Only Coinbase, Binance, Kraken and OKX spot markets, Robinhood crypto and Alpaca's US stocks and ETFs are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only on the crypto exchanges) and stop-limit orders; Binance, Kraken, OKX and Alpaca also offer immediate-or-cancel, and Alpaca adds day orders. Robinhood offers good-til-cancelled and day stop-limit orders; its limit orders offer a day order only where the account has fee tiers, and it has no post-only, fill-or-kill or immediate-or-cancel. Brackets, TWAP, scaled orders and expiry dates are not offered.
 * DegenView has no way to move funds, and never will through this feature.
 * You need to be online. Orders are not queued for later.
 * The amounts shown use `.` for decimals and `,` for thousands whatever your system language.
