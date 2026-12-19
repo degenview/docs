@@ -113,7 +113,7 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 
 ## Crosshair
 
-The pointer draws a crosshair. In a tab with several charts the others show its vertical line too, as [Linked charts](./linked-charts.md#the-shared-crosshair) describes. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
+The pointer draws a crosshair. In a tab with several charts the others show its lines too, as [Linked charts](./linked-charts.md#the-shared-crosshair) describes. Right-click the plot and choose **Lock vertical cursor line by time** to pin a line at that time while you move the pointer elsewhere. The lock is not saved with your layout.
 
 The vertical line jumps from candle to candle and stands in the middle of each, in the empty space past the newest candle too. The horizontal line follows the pointer freely.
 
