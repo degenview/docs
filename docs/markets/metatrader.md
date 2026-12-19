@@ -23,6 +23,8 @@ Windows may say the app comes from an unknown publisher, because the file is not
 
 ## The window
 
+![The bridge while it is sending: Live, three symbols, with Stop](/images/markets/mt5-bridge-live.png)
+
 ![The bridge's Settings page: push token, broker clock, the chosen symbols and History bars](/images/markets/mt5-bridge-settings.png)
 
 The card at the top shows what the bridge is doing (connecting, sending history, **Live**, waiting for DegenView, or why it stopped) and holds **Start** and **Stop**. Below it, a notice appears when there is something for you to do. **Activity** shows the log, and **Open log file** opens all of it. **Settings** holds the fields.
