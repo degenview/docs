@@ -19,6 +19,12 @@ In Pine Studio the strategy runs over the preview's [history range](/pine/writin
 
 Green is a gain and red a loss. Nothing else on the page is coloured.
 
+## Margin
+
+`margin_long` and `margin_short` in `strategy()` say how much of a position you must pay for, in percent. A version 6 script that names none gets 100: an order larger than your equity covers is not placed. A version 5 script gets 0, which means no limit.
+
+With a margin set, a market that moves against a position far enough brings a margin call: part of it is closed at once, and the trade list shows it with the comment **Margin call**. A percentage-of-equity order size leaves room for commission.
+
 ## Equity and trades
 
 The **Equity** curve follows the account bar by bar, with a dashed line at the initial capital. The **Trades** list shows the latest 100 closed trades, newest first, with side, entry and exit price and profit. Hover a trade to see its order ids, its size and the comments of the orders that opened and closed it.

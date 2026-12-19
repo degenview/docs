@@ -1,6 +1,25 @@
 # What Pine supports
 
-DegenView runs Pine Script **version 6** with its own engine. Most everyday indicators and strategies work. This page says what does, what does not, and what to do when a script from elsewhere misbehaves.
+DegenView runs Pine Script **version 6** and **version 5** with its own engine. Most everyday indicators and strategies work. This page says what does, what does not, and what to do when a script from elsewhere misbehaves.
+
+## Versions
+
+The `//@version` line decides how a script runs. New scripts are version 6. A version 5 script runs as written, with version 5's rules, next to your version 6 scripts: there is nothing to convert first. Each library keeps its own version too.
+
+Version 5 differs from version 6 in ways that change results:
+
+| | Version 5 | Version 6 |
+| --- | --- | --- |
+| A true/false value with nothing to give | `na` | `false` |
+| `and` and `or` | Both sides always run | The second side runs only when needed |
+| Two whole numbers written in the script, divided | A whole number: `5 / 2` is 2 | 2.5 |
+| Strategy margin when `strategy()` names none | 0: no limit | 100: you cannot buy more than you can pay for |
+| `strategy.exit()` given both a price and a distance in ticks | The price | Whichever is reached first |
+| `color.red`, `color.teal`, `color.yellow` | Older shades | Newer shades |
+
+`when` and `transp`, which version 6 removed, work in version 5. Features TradingView added for version 6 only are errors in a version 5 script, as on TradingView. Versions 4 and older do not run.
+
+To move a script to version 6, see [Convert to v6](/pine/writing-scripts#convert-a-version-5-script-to-version-6).
 
 ## What works
 
@@ -11,7 +30,7 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 - Your own functions, types and methods, and `varip` variables.
 - Other timeframes and symbols through `request.security`, and finer-grained candles through `request.security_lower_tf`.
 - `request.footprint()`, which builds volume rows from finer candles. This is an approximation, not true tick data.
-- Strategies with entries, orders, exits, order groups, risk rules, backtest figures and a trade list.
+- Strategies with entries, orders, exits, order groups, risk rules, margin and margin calls, backtest figures and a trade list.
 - `alert()` and `alertcondition()`. See [Script alerts](/alerts/script-alerts).
 - `log.info()`, `log.warning()` and `log.error()`.
 
@@ -64,7 +83,7 @@ Scripts run on the [timeframe](/markets/adding-charts#timeframe) of the chart. N
 When a script uses a data feed DegenView does not have, it gets `na` and a warning in **Problems**. Most other unsupported settings warn too.
 
 - No data feed for `request.seed`, `request.dividends`, `request.earnings`, `request.economic`, `request.financial`, `request.quandl` or `request.splits`. `request.currency_rate` gives 1 for the same currency and `na` for any other. Many symbol-info values for dividends and earnings are also `na`.
-- Strategies have no margin model, so there are no margin calls. The bar magnifier and `calc_on_order_fills` are ignored, with a warning. `strategy.convert_to_account` and `strategy.convert_to_symbol` return the amount unchanged.
+- Order sizes are not rounded to the smallest amount a market trades, and fill prices are not rounded to its tick, so margin results can differ a little from TradingView's. Trailing stops do not work. The bar magnifier and `calc_on_order_fills` are ignored, with a warning. `strategy.convert_to_account` and `strategy.convert_to_symbol` return the amount unchanged.
 - On stocks, calendar values such as the hour or day of week use UTC, not the exchange's time zone.
 - Font family, bold and italic on labels, boxes and table cells are accepted but ignored.
 
@@ -84,7 +103,7 @@ If a script fails while running, it stops and keeps the bars it already drew. Wa
 
 ## If a script from TradingView does not work
 
-1. **Check the version line.** It must be `//@version=6`. Scripts written for version 5 or older are rejected. Update them using TradingView's version 6 migration guide, then paste again.
+1. **Check the version line.** It must be `//@version=6` or `//@version=5`. A script without one, or written for version 4 or older, is rejected. TradingView's editor can bring such a script up to version 5.
 2. **Read Problems.** Open the **Problems** tab in [Pine Studio](/pine/writing-scripts). Click an item to jump to its line.
 3. **Look for warnings about `na`.** They name the feature that is missing.
 4. **Do not name a variable like a built-in.** Writing `open = 1` gives a warning, or an error if the script already used the built-in.
