@@ -134,7 +134,7 @@ The **Template** button in the dialog saves a tool's style as a template, applie
 - Pasting works as in TradingView, wherever the pointer is. On another chart of the same market the drawing keeps its times and prices. On the chart you copied from it lands a little higher. On another market it keeps its place on screen.
 - A copy stays locked, hidden and synced as the original is.
 
-- The arrow keys move the selection: Left and Right by one candle, Up and Down a small step in price. Hold a key to keep going; the whole move is one undo step, and Esc while the key is down puts the drawings back. Locked and hidden drawings stay where they are.
+- The arrow keys move the selection: Left and Right by one candle, Up and Down by one price tick, as in TradingView. Hold a key to keep going; the whole move is one undo step, and Esc while the key is down puts the drawings back. Locked and hidden drawings stay where they are.
 - Delete or Backspace deletes the selection.
 - A middle click on a drawing deletes it, with any tool or the Eraser selected. On a selected drawing it deletes the whole selection. Click a line or an edge: the inside of a filled shape does not count, and a locked drawing stays. Undo brings deleted drawings back, except a ruler measurement. Where there is no drawing, a middle click [removes the indicator](/charts/indicators) under the pointer.
 - ⌘Z undoes (Ctrl+Z on Windows and Linux). Redo is ⇧⌘Z, or Ctrl+Y off Mac. One batch of changes is one undo step.
