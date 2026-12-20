@@ -10,12 +10,13 @@ On a future or an option a point of the price counts at the contract's size, whi
 
 An order's size is cut down to whole shares, contracts or units of currency, and to hundredths on CFDs such as metals and index CFDs. Coins are not cut. A script reads the step as `syminfo.mincontract`. A close that asks for part of one step closes one: 33% of a single contract closes it.
 
-A default size set as a share of equity or a sum of cash is worked out when the order is placed, at the bar's close, or at the order's limit or stop price. A share of equity leaves room for the commission; a sum of cash does not.
+A default size set as a share of equity or a sum of cash is worked out when the order is placed, at the price the order can fill at: the bar's close, or the order's limit or stop price while the market has not reached it. A stop-limit order is sized at its stop. A share of equity leaves room for the commission; a sum of cash does not.
 
 `margin_long` and `margin_short` in `strategy()` say how much of a position's value the account must hold, 100% by default:
 
-- An entry the account cannot afford, at the close it was placed on or at the price it would fill at, is dropped. A reversal it cannot afford still closes the old position.
-- When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar. A short can be called at 100%, and a fully invested long can be called for its commission.
+- An entry the account cannot afford is dropped. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
+- A reversal that was affordable when placed but not at its fill price, after a gap for example, does nothing: the old position stays open. A reversal that was never affordable still closes the old position.
+- When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. A short can be called at 100%, and a fully invested long can be called for its commission.
 - `margin_long=0` or `margin_short=0` turns the checks off for that side.
 
 `strategy.margin_liquidation_price` gives the price at which the open position would be called.
@@ -26,9 +27,15 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named entry's own trade.
 
+`strategy.close` and `strategy.close_all` close what is open at the moment of the call. With nothing open they do nothing, so they cannot close a position that opens later, and a second call on the same bar is a second order.
+
 ## Partial exits
 
 `strategy.exit` closes each entry once per exit ID. After it has filled, issuing it again, changing it or cancelling and re-issuing it does nothing for that entry; a new entry can be closed by it again.
+
+An exit needs an open position or a pending entry to protect; otherwise the call does nothing. It waits while it has not closed anything, and is removed once the trades it took from are all closed.
+
+A call with the same ID for one `from_entry` takes that entry away from an exit without `from_entry`; a later call without it replaces them all.
 
 Several exits share an entry: each reserves its `qty` or `qty_percent` in the order they were first placed, and a later one gets only what is left. An exit without a quantity takes all that is left, so a second one after it waits and never fills unless the first is cancelled. To take profit and stop out of the same contracts, give one `strategy.exit` both `limit` and `stop`. `qty_percent` is a share of the size the entry opened with.
 
