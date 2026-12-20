@@ -54,7 +54,7 @@ With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named
 
 `strategy.close` and `strategy.close_all` close what is open at the moment of the call. With nothing open they do nothing, so they cannot close a position that opens later, and a second `strategy.close` on the same bar is a second order, which sells its own amount even if the first has already closed that entry. A second `strategy.close_all` on the same bar is ignored.
 
-`strategy.close_all` is also ignored when a `strategy.close` or `strategy.order` waiting to fill before it closes everything one entry order bought. With two entries of 4 each, `strategy.close("A")` followed by `strategy.close_all()` closes only `A`, and 4 stay open. It is placed when an order that adds to the position is waiting too. Call `strategy.close_all` alone to go flat. With `close_entries_rule="ANY"`, TradingView can leave a different number open than the app does.
+`strategy.close_all` is also ignored when a `strategy.close` or `strategy.order` waiting to fill before it closes everything one entry order bought. With two entries of 4 each, `strategy.close("A")` followed by `strategy.close_all()` closes only `A`, and 4 stay open. It is placed when an order that adds to the position is waiting too. Once placed it trades the size the position had: on a short, what orders before it have already bought back it opens long, and a short entry waiting to fill closes that again. Call `strategy.close_all` alone to go flat. With `close_entries_rule="ANY"`, TradingView can leave a different number open than the app does.
 
 `strategy.closedtrades.entry_comment` and `exit_comment` give the order's ID when the order had no comment or an empty one.
 
