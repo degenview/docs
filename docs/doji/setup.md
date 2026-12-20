@@ -27,11 +27,13 @@ DegenView never sees or keeps your Claude sign-in. Anthropic decides what a subs
 ## Use an API key
 
 1. Open **Settings ▸ AI Assistant** and leave **Use my Claude subscription** off.
-2. Choose a provider: **OpenAI**, **Anthropic**, **Google Gemini**, **DeepSeek**, **xAI Grok**, **Mistral**, **Groq**, **OpenRouter** or **OpenAI-compatible** (your own server, for example Ollama or LM Studio).
+2. Choose a provider: **OpenAI**, **Anthropic**, **Google Gemini**, **DeepSeek**, **xAI Grok**, **Mistral**, **Groq**, **OpenRouter**, **OpenCode** or **OpenAI-compatible** (your own server, for example Ollama or LM Studio).
 3. Paste your **API Key**. **Get API Key** opens the provider's page for making one. It is saved as you enter it.
 4. Pick a **Model** from the list your key gives. You can also type a name.
 
 For an **OpenAI-compatible** server, also enter its **Server Base URL**. It must start with `https://`, unless the server is on your own computer. A key is optional there.
+
+**OpenCode** is [OpenCode Go](https://opencode.ai/docs/go/), a subscription that gives you models from many makers with one key. Paste a key from your OpenCode workspace. The workspace's privacy settings can block some models. Doji then shows OpenCode's message, which says what to turn on.
 
 On macOS the key goes to the Keychain, on Linux to the system's secret service, and on Windows to Windows Credential Manager. **Remove Key** deletes it.
 
@@ -46,5 +48,5 @@ The line under Doji's title shows who is answering. Click it to choose **API key
 ## Privacy and cost
 
 - Your messages, and what Doji reads to answer them (prices, drawings, scripts and chart pictures), are sent to the provider you chose, or to Anthropic through Claude Code. DegenView runs no server in between.
-- With an API key you pay the provider for every request. One question can take several calls to the model, so long chats cost more.
+- With an API key you pay the provider for every request, or, with OpenCode Go, use up your plan's allowance. One question can take several calls to the model, so long chats cost more.
 - With a subscription, questions count toward your plan's limits.
