@@ -1,15 +1,14 @@
 # Indicators
 
-Indicators add context to a chart without changing the price data. DegenView has 25 built in: five native ones and 20 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
+Indicators add context to a chart without changing the price data. DegenView has 27 built in: four native ones and 23 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
 
 ## The built-in indicators
 
-Five are native to the chart:
+Four are native to the chart:
 
 | Indicator | What it shows |
 | --- | --- |
 | **Volume** (**Vol** on the chart) | Turnover per candle, as bars along the bottom. Only for markets that report volume. |
-| **RSI** | Momentum from 0 to 100 in its own pane, with guides at 30 and 70. |
 | **EMA** | An exponential moving average of the closes, on the price scale. Periods 9, 20, 50, 100 or 200 (20 by default). |
 | **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
@@ -20,19 +19,21 @@ Volume colours are not in the latest release yet.
 
 The volume bars follow the candle colours. Open **Chart settings ▸ Indicators**: while **Volume Bars** is on, two rows under it let you pick a colour for **Rising volume** and for **Falling volume**, and **Reset** returns one to following the candles. **Color based on previous close** below it, which colours a bar by its close against the previous close instead of its own open.
 
-Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
+Each native indicator can be added once per chart.
 
-The other 20 are ordinary Pine scripts that ship inside DegenView. They are always available, never appear in your scripts folder, and have inputs and styles like any script:
+The other 23 are ordinary Pine scripts that ship inside DegenView. They are always available, never appear in your scripts folder, and have inputs and styles like any script:
 
 | Family | Indicators |
 | --- | --- |
-| **Trend** | Ichimoku Cloud, Parabolic SAR, Moving Average Ribbon, Linear Regression Bands, ADX / DMI, Aroon |
-| **Momentum** | MACD, Stochastic, Stochastic RSI, CCI, Williams %R, Awesome Oscillator |
+| **Trend** | SMA, Ichimoku Cloud, Parabolic SAR, Moving Average Ribbon, Linear Regression Bands, ADX / DMI, Aroon |
+| **Momentum** | RSI, MACD, Stochastic, Stochastic RSI, CCI, Williams %R, Awesome Oscillator |
 | **Volatility** | Donchian Channels, Keltner Channels, ATR |
 | **Volume & Flow** | VWAP, Chaikin Money Flow, Money Flow Index, OBV |
-| **Structure** | Williams Fractals |
+| **Structure** | Williams Fractals, Symbol in a Pane |
 
-Ichimoku, Parabolic SAR, the channels, the ribbon, VWAP, Williams Fractals and Linear Regression Bands draw on the price. The rest get a pane of their own. You can add a bundled indicator more than once, for example two MACDs with different lengths. VWAP needs volume.
+SMA, Ichimoku, Parabolic SAR, the channels, the ribbon, VWAP, Williams Fractals and Linear Regression Bands draw on the price. The rest get a pane of their own. You can add a bundled indicator more than once, for example two MACDs with different lengths. VWAP needs volume.
+
+**SMA** is a simple moving average on the price scale. Set its **Length** (20 by default) and **Source** in its settings, and add it again for another length, for example 50 and 200.
 
 ## How to add one
 
@@ -117,7 +118,7 @@ Undo and redo of adding or removing a script leave the panes' heights and folded
 
 ## Use the settings sheet instead
 
-Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the five native indicators with a switch each, and the EMA period picker.
+Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the four native indicators with a switch each, and the EMA period picker.
 
 ![Indicators page in chart settings](/images/charts/settings-indicators.png)
 

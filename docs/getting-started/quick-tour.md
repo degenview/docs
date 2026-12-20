@@ -18,7 +18,7 @@ Use **1H, 1D, 1W, 1M, 3M, 1Y** next to it to change the candle size for every ch
 
 ## 3. Add indicators
 
-Click a chart, then **Indicators** in the toolbar. The picker has 25 built-in indicators, from Volume and RSI to Ichimoku Cloud and MACD, with a preview of each. See [Indicators](/charts/indicators).
+Click a chart, then **Indicators** in the toolbar. The picker has 27 built-in indicators, from Volume and RSI to Ichimoku Cloud and MACD, with a preview of each. See [Indicators](/charts/indicators).
 
 ## 4. Draw on the chart
 
