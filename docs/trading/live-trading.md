@@ -70,7 +70,7 @@ DegenView never rounds an order for you. If a price or size is not on the market
 
 The bid and ask in the ticket and on the chart's BUY and SELL buttons are the **broker's** prices, not the chart's last price: they are different feeds and only the broker's can be traded. If the price on screen is old, it is not shown.
 
-If the connection fails while an order is being sent, DegenView does not guess. The order is listed as **Unconfirmed**, the broker is asked, and it either appears as a normal order or is dropped from the list once the broker has had time to show it. **Check** on that row looks again, and only sends it again if the broker really does not have it.
+If the connection fails while an order is being sent, DegenView does not guess. The order is listed as **Unconfirmed**, the broker is asked, and it either appears as a normal order or, once the broker has had time to show it, is dropped from the list and DegenView tells you it was not placed. **Check** on that row looks again, and only sends it again if the broker really does not have it.
 
 ## Trade on the chart
 
