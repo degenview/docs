@@ -47,7 +47,7 @@ The editor shows a colour swatch next to fixed colours such as `color.red` or `#
 
 ## The preview chart
 
-The preview starts on Binance BTCUSDT, 1D. Use the market picker to choose another market: search under **Crypto** or **Stocks**, or pick a crypto market cap or a Deriv synthetic index under **Indices**. See [Data sources](/markets/data-sources). The preview refreshes every few seconds and never sends alerts.
+The preview starts on Binance BTCUSDT, 1D. Click the market button to choose another in the [symbol picker](/markets/symbol-search): any market a chart takes a script on, including a [formula](/markets/formulas) such as a spread of two markets. Prediction markets and CoinMarketCap charts cannot be picked. The preview refreshes every few seconds and never sends alerts.
 
 The preview runs your script over the newest 500 bars. The history button beside the timeframe changes that to 5,000, 20,000 or 99,000 bars, and bars that open while it is up are then added to them. Older bars load a few thousand at a time and the script runs again as they arrive, so a long range takes a while to fill. Some sources hold less than you ask for (see [Charts & navigation](/charts/charts)); the [report](/pine/strategy-reports) shows the dates and the number of bars it covered. A heavy script over a long range can run out of time, which the **Problems** tab says.
 
