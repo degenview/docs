@@ -16,12 +16,18 @@ Orders fill on the market's price steps (`syminfo.mintick`):
 
 An entry that reverses a position fixes its size when it is placed: its own quantity plus the opposite position, counting the market orders already waiting. It trades that much even if the position has changed by the time it fills.
 
-`pyramiding` in `strategy()` limits how many entries can be open on one side:
+`pyramiding` in `strategy()` limits how many entries can be open on one side, and `strategy.risk.max_position_size` how large an entry can make the position. Both are applied when an entry is placed, counting the market orders already waiting, and not again when it fills:
 
-- A market entry is checked when it fills.
-- A limit or stop entry is checked when it is placed, counting the market orders already waiting, and not again when it fills. Two placed while there is room for one can both fill. One placed with no room is never placed, and it still cancels the waiting order with the same ID.
+- An entry placed with no room is never placed, even if a later order closes the position first. It still cancels the waiting order with the same ID.
+- Two limit or stop entries placed while there is room for one can both fill.
 
-`strategy.order` is not limited by `pyramiding`.
+`strategy.order` is not limited by either.
+
+Orders that fill at the same price fill in this order:
+
+1. Market orders: every buy before any sell, each in the order the script called them. A close of a short is a buy.
+2. Stop orders, buys before sells.
+3. Limit orders, buys before sells.
 
 With `commission_type=strategy.commission.cash_per_order`, each order pays the fee once. An order that fills several trades, such as a reversal that closes one and opens another, shares the fee among them by size.
 
@@ -33,7 +39,7 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 `margin_long` and `margin_short` in `strategy()` say how much of a position's value the account must hold, 100% by default:
 
-- An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
+- An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together. A market order that cannot be afforded and has no position to close is not placed at all.
 - A reversal that was affordable when placed but not at its fill price, after a gap for example, does nothing: the old position stays open. A reversal that was never affordable still closes the old position.
 - When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. A short can be called at 100%, and a fully invested long can be called for its commission.
 - `margin_long=0` or `margin_short=0` turns the checks off for that side.
