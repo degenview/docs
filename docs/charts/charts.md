@@ -73,7 +73,7 @@ When you scroll back and the newest bar leaves the screen, a **»** button appea
 
 ## Older history
 
-Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, the Moscow Exchange, Oanda, Tiingo and Deriv do this. Tiingo reaches back to January 2020, Deriv about a year. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. Robinhood reaches back [about a month on 1m and a year up to 1h](/markets/data-sources#robinhood), and to 2018 on days. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
+Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Bitpanda, Hyperliquid, Alpaca, the Moscow Exchange, Oanda, Tiingo and Deriv do this. Tiingo reaches back to January 2020, Deriv about a year. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. Robinhood reaches back [about a month on 1m and a year up to 1h](/markets/data-sources#robinhood), and to 2018 on days. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 

@@ -21,6 +21,7 @@ Each step is optional. A step shows what it gives you under **What you get**, th
 | **Alpaca** | US stocks and ETFs from an official feed with years of intraday history, company search by name, dividends and splits. Without it, stock charts use Yahoo Finance. | Free account |
 | **Oanda** | Forex pairs, metals and index CFDs from Oanda. A practice account works. Oanda's API is only available with accounts from the US, Canada, the UK, Australia, Singapore and Japan, practice accounts included; Oanda's EU and Global Markets accounts don't have it, so use Tiingo there. | Free practice account |
 | **Tiingo** | Forex pairs, metals and index CFDs, live and with history. DegenView keeps the history it downloads on your computer, within the plan's limits. | Free plan |
+| **Bitpanda** | Crypto charts, search and watchlist prices from Bitpanda Fusion. | Free with a Bitpanda account |
 | **CoinMarketCap** | The Fear and Greed and Altcoin Season charts. These work without a key; a key only raises the request limits. | Free Basic plan, optional |
 | **SEC EDGAR** | Earnings dates on US stock charts and company filings in the Financials window. It asks for an email address, which goes to sec.gov and nowhere else. The SEC doesn't check it, so a made-up one works too. | Free, no account |
 | **iCloud Sync** | Watchlists, layouts, drawings, templates, scripts, portfolios and paper-trading accounts, the same on every Mac. API keys are never synced. Shown only on Mac builds that include iCloud Sync. | Free with your Apple Account |

@@ -19,6 +19,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **MEXC** | Crypto | Spot markets, no key. Live candle updates. Older history loads as you scroll back. Its tokenised stocks and commodities are left out of search. |
 | **Bitvavo** | Crypto | Spot markets, priced in euros (a few in USDC), no key. Live candle updates. Older history loads as you scroll back. Has an [order book](/charts/order-book) and counts in the [taker flow](/charts/liquidations-taker-flow#taker-flow). |
 | **Bitstamp** | Crypto | Newer builds. Spot markets in dollars, euros, pounds and stablecoins, no key. History back to 2011 for the oldest pairs. Live prices: a chart's forming candle moves with each trade, its volume and each new candle come with the refresh every few seconds. Its perpetual futures are left out. |
+| **Bitpanda** | Crypto | The markets of Bitpanda Fusion, mostly priced in euros. Needs a Fusion API key. No live stream. See [Bitpanda](#bitpanda). |
 | **Robinhood** | Crypto | US dollar crypto pairs, no key. No volume and no live stream. History is short: one day of 1m, a week of 5m, a month of 30m, three months of 1h and five years of 1D. See [Robinhood](#robinhood). |
 | **Hyperliquid** | Crypto | [Perpetual futures and spot pairs](#hyperliquid), no key. Live candle updates, except on 1W and 1M. Keeps only about the newest 5,000 candles of a timeframe. |
 | **DEXScreener** | Crypto | Search comes from DEXScreener and candles from GeckoTerminal, which serves about 180 days on its free tier. Longer timeframes are shallow. |
@@ -35,7 +36,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **CRYPTOCAP** | Indices | The [crypto market caps](/markets/symbol-search#crypto-market-caps) `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`, from CoinMarketCap's website data: no key, not an official feed. Candles from 5m up, no volume, no older history to scroll back to, and a chart refreshes slowly. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, the Moscow Exchange, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, the Moscow Exchange, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -71,6 +72,22 @@ What to know:
 - Funding rate and leverage are not shown, and a perpetual cannot be added to a portfolio as an asset.
 - A numbered pair added from a [watchlist import](/markets/watchlists#import-format) rather than from search is shown by its number.
 - Importing from TradingView does not match Hyperliquid symbols.
+
+## Bitpanda
+
+The crypto markets of [Bitpanda Fusion](https://www.bitpanda.com), written `BTC-EUR`. Fusion answers only signed-in requests, so it needs a key even for prices.
+
+1. Sign in to Bitpanda and open [API keys](https://app.bitpanda.com/my-account/apikey?tab=Fusion) in your account settings.
+2. On the **Fusion** tab, create a key with the **Read** scope. A Bitpanda Public API key does not work.
+3. Open **Settings ▸ Bitpanda** and paste it into **API Key**. It is saved as you type. **Test Connection** checks it.
+
+What to know:
+
+- Candles come in 1m, 5m, 10m, 15m, 30m, 1h, 4h and 1D and fold into the rest. Older history loads as you scroll back.
+- There is no live stream: charts and watchlists refresh every few seconds.
+- A watchlist row shows the change over the last 24 hours, and no volume.
+
+This key is only for market data. [Trading on Bitpanda Fusion](/trading/live-trading) has its own card under **Settings ▸ Brokers**.
 
 ## Robinhood
 
@@ -153,7 +170,7 @@ Earnings, statements and filings of US companies come from the SEC. See [US stoc
 ![The CoinMarketCap settings page](/images/settings/cmc.png)
 
 ::: info Where keys are stored
-On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
+On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY`, `DEGENVIEW_BITPANDA_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).
 :::
 
 ## Next steps
