@@ -46,7 +46,7 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named entry's own trade.
 
-`strategy.close` and `strategy.close_all` close what is open at the moment of the call. With nothing open they do nothing, so they cannot close a position that opens later, and a second call on the same bar is a second order.
+`strategy.close` and `strategy.close_all` close what is open at the moment of the call. With nothing open they do nothing, so they cannot close a position that opens later, and a second `strategy.close` on the same bar is a second order, which sells its own amount even if the first has already closed that entry. A second `strategy.close_all` on the same bar is ignored.
 
 ## Partial exits
 
