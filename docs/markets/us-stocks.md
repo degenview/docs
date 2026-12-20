@@ -19,7 +19,7 @@ For US stocks and ETFs charted through Alpaca, DegenView can mark company events
 
 Point at a marker for a short preview. Click it to keep it open; buttons there lead into the Financials window. Press Esc or click elsewhere to close it.
 
-Each chart can switch markers off in **Chart settings ▸ Events**. During [replay](/trading/replay), nothing later than the newest bar shown is marked.
+Each chart can switch markers off in **Chart settings ▸ Events**, or from a marker's right-click menu: **Show dividends**, **Show splits** and **Show earnings**. During [replay](/trading/replay), nothing later than the newest bar shown is marked.
 
 There are no upcoming earnings dates and no analyst estimates, so an **E** does not show whether results beat expectations.
 
