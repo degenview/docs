@@ -24,7 +24,7 @@ The permissions come in nine groups:
 
 | Group | What it covers |
 |---|---|
-| Charts | Read charts and candles, add charts and indicators, apply scripts, change timeframe and chart type, remove charts, control replay, take pictures |
+| Charts | Read charts and candles, add charts and indicators, apply scripts, change symbol, timeframe and chart type, remove charts, control replay, take pictures |
 | Drawings | Read, draw and edit, delete |
 | Price Alerts | Read, create, edit, pause, delete |
 | Pine Scripts | List, read, create new scripts, edit drafts, save, compile, read inputs, styles, reports and alerts |
@@ -33,6 +33,8 @@ The permissions come in nine groups:
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
 | Data Sources | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
+
+An assistant can put another market on the chart you have selected, or on any chart it names, as picking it in the symbol search does. **Undo** brings the previous market back.
 
 Without the permission to read your own data, an assistant gets no value of it from any tool: not from search, quotes, candles, a chart that shows it, or a picture of that chart. No tool can create or change a connection or remove data.
 
