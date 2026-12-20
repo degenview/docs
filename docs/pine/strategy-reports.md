@@ -58,7 +58,7 @@ With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named
 
 `strategy.exit` closes each entry once per exit ID. After it has filled, issuing it again, changing it or cancelling and re-issuing it does nothing for that entry; a new entry can be closed by it again.
 
-An exit needs an open position or a pending entry to protect; otherwise the call does nothing. It waits while it has not closed anything, and is removed once the trades it took from are all closed.
+An exit needs an open position or a pending entry to protect; otherwise the call does nothing. It waits while it has not closed anything, and is removed once the trades it took from are all closed. That also holds between two orders of one bar. A short closed and entered again buys back before it sells, so the old exit is gone and the new short has none until `strategy.exit` is called again. A long entered again buys before it sells, so it is never flat and keeps its exit.
 
 A call with the same ID for one `from_entry` takes that entry away from an exit without `from_entry`; a later call without it replaces them all.
 
