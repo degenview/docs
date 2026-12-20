@@ -28,7 +28,7 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 - An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
 - A reversal that was affordable when placed but not at its fill price, after a gap for example, does nothing: the old position stays open. A reversal that was never affordable still closes the old position.
-- When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. A short can be called at 100%, and a fully invested long can be called for its commission.
+- When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. An order there that leaves the account short sets the call, even if a later order at the same price covers the shortfall: the call still closes that much of whatever is then open. A short can be called at 100%, and a fully invested long can be called for its commission.
 - `margin_long=0` or `margin_short=0` turns the checks off for that side.
 
 `strategy.margin_liquidation_price` gives the price at which the open position would be called.
