@@ -6,6 +6,18 @@ In Pine Studio the strategy runs over the preview's [history range](/pine/writin
 
 On a future or an option a point of the price counts at the contract's size, which a script reads as `syminfo.pointvalue`: one `ES=F` contract that gains 10 points makes 500 dollars. A market priced in US cents, such as corn, reports in cents; declare `currency=currency.USD` in `strategy()` to count dollars.
 
+## Fill prices and fees
+
+Orders fill on the market's price steps (`syminfo.mintick`):
+
+- A candle's prices count at the nearest step, a half going up.
+- A buy limit and a sell stop move down to the next step, a sell limit and a buy stop up.
+- Slippage is added after, to market and stop fills.
+
+An entry that reverses a position fixes its size when it is placed: its own quantity plus the opposite position, counting the market orders already waiting. It trades that much even if the position has changed by the time it fills.
+
+With `commission_type=strategy.commission.cash_per_order`, each order pays the fee once. An order that fills several trades, such as a reversal that closes one and opens another, shares the fee among them by size.
+
 ## Order sizes and margin
 
 An order's size is cut down to whole shares, contracts or units of currency, and to hundredths on CFDs such as metals and index CFDs. Coins are not cut. A script reads the step as `syminfo.mincontract`. A close that asks for part of one step closes one: 33% of a single contract closes it.
@@ -14,7 +26,7 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 `margin_long` and `margin_short` in `strategy()` say how much of a position's value the account must hold, 100% by default:
 
-- An entry the account cannot afford is dropped. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
+- An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
 - A reversal that was affordable when placed but not at its fill price, after a gap for example, does nothing: the old position stays open. A reversal that was never affordable still closes the old position.
 - When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. A short can be called at 100%, and a fully invested long can be called for its commission.
 - `margin_long=0` or `margin_short=0` turns the checks off for that side.
