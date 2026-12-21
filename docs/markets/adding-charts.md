@@ -48,6 +48,20 @@ Not every data source can draw every length. The picker warns when the charts on
 
 ![The timeframe picker with 15m, 1h and 1D starred and shown in the toolbar](/images/markets/timeframe-picker.png)
 
+### Type it on the chart
+
+Type a number while looking at a chart and **Change interval** opens with it. It lists that number in every unit that can take it, minutes first, so `5` and Return give you 5 minutes.
+
+![Change interval with 5 typed, listing 5 minutes, 5 seconds, 5 hours, 5 days, 5 weeks and 5 months](/images/markets/change-interval.png)
+
+- Press Up or Down to pick another row, then Return. Or click a row.
+- Add a letter to narrow the list: `s` for seconds, `h` for hours, `D` for days, `W` for weeks, as in `2h` or `1D`. `m` and `M` both offer minutes and months, with the one you typed first.
+- Shift+Return changes the chart and also adds the timeframe to the picker.
+- A comma opens it empty.
+- Esc or a click outside closes it. The click still counts, so it can place a drawing point at the same time.
+
+It does not open while you are typing somewhere else, while a menu or dialog is open, or while a table cell is selected, which takes what you type.
+
 ### Favorite timeframes
 
 Click the star on a timeframe to get a button for it in the toolbar. Once you have favorites, the toolbar shows only them, with the current timeframe highlighted, followed by an arrow that opens the picker. Click the star again to remove it. The star appears when you point at a timeframe. A timeframe you typed gets its star in the **Chart 22m** row, which adds it to the picker and to the toolbar in one click. In a narrow window, favorite buttons are the first to be left out.
