@@ -55,6 +55,10 @@ It uses the same data as the window, so the same things apply:
 
 No new permission is needed: it is part of **Markets**.
 
+## Economic calendar
+
+An assistant allowed to read markets can read the [economic calendar](/charts/economic-events): releases such as interest rate decisions, inflation and jobs figures, with their time, importance, **Actual**, **Forecast** and **Prior**. It can ask for any stretch of up to 31 days, for all countries, for some, or for the ones a market follows, for example the euro area and the United States for **EURUSD**. Unless it asks for more, it gets the releases of high importance for a week from today. The calendar reaches about three months back and three months ahead.
+
 ## Fear & Greed Index
 
 An assistant allowed to read markets can read CoinMarketCap's Crypto Fear & Greed Index, the figure the CoinMarketCap gauge on a chart shows. It gets the current value from 0 (extreme fear) to 100 (extreme greed), what CoinMarketCap calls it, when the reading was taken, how it compares with yesterday, last week and last month, and the daily readings of the last 30 days, or up to a year if it asks for more.

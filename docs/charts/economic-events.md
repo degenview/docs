@@ -39,6 +39,10 @@ It lists one week of releases from Monday, every day under its own heading, with
 
 The calendar reaches about three months back and three months ahead. During [replay](/trading/replay) it shows no actual figure for releases that had not come out yet.
 
+## Ask an assistant
+
+[Doji](/doji/overview), and an assistant connected over [MCP](/mcp/setup#economic-calendar), can read the calendar: ask what is due this week, or how a past release came out.
+
 ## Settings
 
 Open **Chart settings ▸ Events**. Each chart has its own settings.
