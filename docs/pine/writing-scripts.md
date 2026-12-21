@@ -49,6 +49,8 @@ The editor shows a colour swatch next to fixed colours such as `color.red` or `#
 
 The preview starts on Binance BTCUSDT, 1D. Click the market button to choose another in the [symbol picker](/markets/symbol-search): any market a chart takes a script on, including a [formula](/markets/formulas) such as a spread of two markets. Prediction markets and CoinMarketCap charts cannot be picked. The preview refreshes every few seconds and never sends alerts.
 
+The preview reads like any other chart: the market's logo, name, timeframe and change at the top, the open, high, low and close of the bar under the pointer, and a legend with your script's inputs and values. Click the market's name to choose another. Move the pointer over the legend row, or double-click it, to hide the script or open its **Inputs** and **Style** settings. The inputs there are the same ones as on the drawer's **Inputs** tab. Style changes last until you open another script.
+
 The preview runs your script over the newest 500 bars. The history button beside the timeframe changes that to 5,000, 20,000 or 99,000 bars, and bars that open while it is up are then added to them. Older bars load a few thousand at a time and the script runs again as they arrive, so a long range takes a while to fill. Some sources hold less than you ask for (see [Charts & navigation](/charts/charts)); the [report](/pine/strategy-reports) shows the dates and the number of bars it covered. A heavy script over a long range can run out of time, which the **Problems** tab says.
 
 ## The drawer
