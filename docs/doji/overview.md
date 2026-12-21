@@ -1,6 +1,6 @@
 # Doji, the AI assistant
 
-Doji is an AI assistant built into DegenView. Ask it about your charts, and it can read any chart you have open (in any tab), draw on it, write Pine scripts and add them to a chart, set alerts and edit watchlists. It can also read the [economic calendar](/charts/economic-events). It uses [your Claude subscription or your own API key](/doji/setup), and it does nothing until you ask.
+Doji is an AI assistant built into DegenView. Ask it about your charts, and it can read any chart you have open (in any tab), draw on it, write Pine scripts and add them to a chart, set alerts and edit watchlists. It can also read the [economic calendar](/charts/economic-events). For US stocks from Yahoo Finance or Alpaca, it can read pre-market, post-market and overnight prices. It uses [your Claude subscription or your own API key](/doji/setup), and it does nothing until you ask.
 
 ![Doji over a chart, after drawing support and resistance on it](/images/doji/chart.png)
 
@@ -31,6 +31,7 @@ Type in the box and press Enter. Shift+Enter adds a line. A new chat also shows 
 For example:
 
 - "Which of my charts is closest to its 50-day average?"
+- "Where is NVDA trading before the open?"
 - "What important releases are due this week for the markets I have open?"
 - "Draw support and resistance on this chart."
 - "Write an indicator that marks RSI divergences and add it to this chart."
