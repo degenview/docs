@@ -10,7 +10,7 @@ DegenView runs on macOS, Windows and Linux, and on Linux also as a Flatpak. Most
 | Window and tabs | Own tab strip, system window buttons, menu bar | Own tab strip and title bar, no menu bar | Own tab strip and title bar, no menu bar | Same as Linux |
 | Shortcut key | ⌘ | Ctrl | Ctrl | Ctrl |
 | Secret storage (API keys) | Keychain | Credential Manager | Secret Service | App-private store |
-| Desktop notifications | Yes | No | No | No |
+| Desktop notifications | Yes | Yes | No | No |
 | Price alert sounds | Yes | Yes | Yes, needs `pw-play`, `paplay` or `aplay` | Yes |
 | Alerts while the app is closed | Yes, with the background agent | No | No | No |
 | iCloud Sync | Some builds | No | No | No |
@@ -30,7 +30,7 @@ The macOS build is for Apple Silicon only. Windows and Linux builds exist for bo
 
 ## Linux notes
 
-- Alerts are monitored while DegenView is open. Price and script alerts can show in-app banners and send webhooks, and a price alert can play a [sound](/alerts/price-alerts#alert-sounds) if `pw-play`, `paplay` or `aplay` is installed (the first one found is used). Desktop notifications, the background agent and iCloud Sync are macOS features.
+- Alerts are monitored while DegenView is open. Price and script alerts can show in-app banners and send webhooks, and a price alert can play a [sound](/alerts/price-alerts#alert-sounds) if `pw-play`, `paplay` or `aplay` is installed (the first one found is used). Desktop notifications are not available on Linux, and the background agent and iCloud Sync are macOS features.
 - File choosers use the system's file chooser portal. If none is available, the dialog may fail to appear, and it looks like you cancelled.
 - Window corners are rounded only on Wayland or an X11 session with a compositor. On Wayland you cannot drop a tab on another window. See [Tabs and windows](/workspace/tabs-windows).
 
