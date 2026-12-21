@@ -27,7 +27,7 @@ The **What syncs** switches let you turn off a kind of data for this Mac:
 
 - Watchlists
 - Layouts and drawings
-- Chart and drawing templates (including editor themes)
+- Chart and drawing templates (including app themes and editor themes)
 - Pine scripts
 - Price alerts
 - Portfolios
