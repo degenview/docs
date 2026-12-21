@@ -26,6 +26,11 @@ How far back you can scroll is up to your broker and to MetaTrader's **Max bars 
 
 MetaTrader has to be open. While it is closed, open charts keep their candles, and no new prices arrive.
 
+Two settings under **Advanced** in **Settings ▸ MetaTrader 5** make charts open sooner:
+
+- **Show recent candles first** (on): a chart shows its newest candles at once, then loads the rest.
+- **Keep candles on this computer** (off): a chart you opened before shows at once, also while MetaTrader is busy or closed. **Settings ▸ Storage** removes them.
+
 ## When the market is closed
 
 History loads as usual. New prices arrive once the market opens.
