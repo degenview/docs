@@ -174,7 +174,7 @@ You can draw on an indicator's pane (RSI, MACD or your own script) with the same
 - Its points are the pane's own values, not prices. A line on an RSI pane at 70 is a line at 70. The axis tags, the Ruler and the Shift measurement read those values.
 - The drawing is painted under the indicator's lines. It does not change how the pane is scaled.
 - A **Vertical line** or **Crossline** is also painted across every other pane, and you can pick a vertical line in any of them. A crossline's horizontal line stays in its own pane.
-- The drawing follows its indicator when you move the pane up or down, and is hidden while the pane is folded. Hiding the indicator keeps it, and it comes back when you show the indicator again. Removing the indicator removes its drawings, and **Undo** brings them back with it.
+- The drawing follows its indicator when you move the pane up or down, and is hidden while the pane is folded. Hiding the indicator keeps it where it was. (After a restart with the indicator still hidden, drawings on it appear once you show the indicator.) Removing the indicator removes its drawings, and **Undo** brings them back with it.
 - Drawings on a pane belong to that chart: they have no sync mode and never show on another chart. They are saved with the layout and listed in the **Object tree** with the indicator's name.
 - Tools that read the candles (regression trend, long and short position, position forecast, bars pattern, ghost feed, anchored VWAP and the volume profiles) work on the price chart only.
 - The **Magnet** does not snap on a pane, and a horizontal line on a pane offers no price alert.
