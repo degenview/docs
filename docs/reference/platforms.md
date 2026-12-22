@@ -14,6 +14,7 @@ DegenView runs on macOS, Windows and Linux, and on Linux also as a Flatpak. Most
 | Price alert sounds | Yes | Yes | Yes, needs `pw-play`, `paplay` or `aplay` | Yes |
 | Alerts while the app is closed | Yes, with the background agent | No | No | No |
 | iCloud Sync | Some builds | No | No | No |
+| [MetaTrader 5](/markets/metatrader) | Through an Expert Advisor | Read directly | Through an Expert Advisor | Through an Expert Advisor |
 | [Doji](/doji/overview) with an API key | Yes | Yes | Yes | Yes |
 | Doji with [your Claude subscription](/doji/setup#use-your-claude-subscription) | Yes | No | Yes | No |
 | Self-update | Yes, from Applications | Yes, if the folder is yours | Yes, if the folder is yours | No |

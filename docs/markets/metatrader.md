@@ -1,81 +1,65 @@
 # MetaTrader 5 prices
 
-Chart the prices of your MetaTrader 5 terminal in DegenView: the forex pairs, metals, indices and stocks your broker offers, including the ones no other source has. Each one becomes a symbol such as `CUSTOM:EURUSD` that you can put on a chart, in a [watchlist](/markets/watchlists), in a [Pine](/pine/overview) script, in an [alert](/alerts/price-alerts) or in [replay](/trading/replay).
+Chart your MetaTrader 5 broker's markets in DegenView: the forex pairs, metals, indices and stocks it offers, including the ones no other source has. You can put them on a chart, in a [watchlist](/markets/watchlists), in a [Pine](/pine/overview) script or in an [alert](/alerts/price-alerts).
 
-MetaTrader has no public data service, so the **DegenView MT5 Bridge**, a small program, takes the candles out of the terminal and sends them to DegenView's [push API](/markets/push-data). It works on Windows, on the same computer as both programs.
+DegenView only reads: it never trades, signs in or starts the terminal.
 
-DegenView never trades on these symbols, and the bridge never places an order.
+On **Windows**, DegenView reads the terminal itself. On **macOS and Linux**, an [Expert Advisor](#macos-and-linux) in the terminal sends the prices to DegenView.
 
-## Set it up
+## Set it up on Windows
 
-1. In DegenView, open **Settings ▸ Data Sources ▸ Add a source ▸ Add MetaTrader 5…**. The source is made at once, and a sheet shows its token and the steps below.
-2. Start MetaTrader 5 and log in to your account. A demo account works.
-3. Download `DegenViewMT5Bridge.exe` with **Download the bridge** (or from the [MT5 Bridge releases](https://github.com/degenview/mt5-bridge/releases/latest)) and run it. It is one file with nothing to install.
-4. Press **Copy token** in DegenView, paste it into **Push token** on the bridge's **Settings** page and press **Start**.
+1. Start MetaTrader 5 and log in to your account. A demo account works.
+2. In DegenView, open **Settings ▸ MetaTrader 5** and turn on **Read MetaTrader 5**. The setup assistant offers the same switch when it finds a running terminal.
+3. Open the symbol search and type the name of a symbol or what it trades. Your broker's markets are listed under **MetaTrader 5**.
 
-The sheet says **Waiting for the bridge to connect…** until prices arrive, then **Receiving** with the symbols and how many observations came in. The source stays in **Settings ▸ Data Sources**, where you can look at its details, turn it off or remove it.
+There is nothing to install, no token and no list of symbols to set up. If more than one MetaTrader 5 is running, choose one under **Which terminal**.
 
-The token is shown once. If you lose it, use **More ▸ New token…** on the source. Choosing **Add MetaTrader 5…** again does not add a second source: it gives a source that never received anything a new token, and leaves one that is receiving alone. The source is an ordinary [push source](/markets/push-data), so you can also add one by hand with **Add a push source…**.
+![Settings ▸ MetaTrader 5, connected to a terminal](/images/markets/mt5-page.png)
 
-DegenView must be open for the whole time: it listens only on this computer, and only while it runs. If it is closed, the bridge keeps trying and sends what it missed when DegenView opens again.
+Symbols keep your broker's names, such as `MT5:EURUSD.r`.
 
-Windows may say the app comes from an unknown publisher, because the file is not signed. Compare its SHA-256 with the `.sha256` file next to it in the release if you want to be sure.
+## What is loaded, and when
 
-## The window
+Nothing is downloaded in advance. A chart loads the newest 5,000 candles of the timeframe you open, and older ones as you scroll back. The first time you open a symbol, MetaTrader downloads it from your broker. A long history, such as decades of weekly candles, can take a few minutes, and other MetaTrader charts wait until it is done.
 
-![The bridge while it is sending: Live, three symbols, with Stop](/images/markets/mt5-bridge-live.png)
+How far back you can scroll is up to your broker and to MetaTrader's **Max bars in chart** (**Tools ▸ Options ▸ Charts**, then restart MetaTrader).
 
-![The bridge's Settings page: push token, broker clock, the chosen symbols and History bars](/images/markets/mt5-bridge-settings.png)
+MetaTrader has to be open. While it is closed, open charts keep their candles, and no new prices arrive.
 
-The card at the top shows what the bridge is doing (connecting, sending history, **Live**, waiting for DegenView, or why it stopped) and holds **Start** and **Stop**. Below it, a notice appears when there is something for you to do. **Activity** shows the log, and **Open log file** opens all of it. **Settings** holds the fields.
+Two settings under **Advanced** in **Settings ▸ MetaTrader 5** make charts open sooner:
 
-Settings save as you type. Changes made while the bridge runs apply after **Restart**. Settings and the log (`bridge.log`) are kept in `%APPDATA%\DegenViewMT5Bridge`. With a token saved, the bridge starts sending as soon as you open it.
+- **Show recent candles first** (on): a chart shows its newest candles at once, then loads the rest.
+- **Keep candles on this computer** (off): a chart you opened before shows at once, also while MetaTrader is busy or closed. **Settings ▸ Storage** removes them.
 
-## Choose symbols
+## When the market is closed
 
-With nothing chosen, the bridge sends everything in the terminal's **Market Watch**. To choose instead, click **Browse…** under **Symbols**.
+History loads as usual. New prices arrive once the market opens.
 
-![The symbol picker, searching for eur with two pairs ticked](/images/markets/mt5-bridge-symbols.png)
+## Your broker's clock
 
-The picker lists every symbol your broker offers, grouped (**Forex**, **Commodities**, **Crypto**, **Indices**, **Stocks** and so on). Search by name or description, then tick symbols one by one, or tick a group's box to take everything the search shows in it. A name MetaTrader does not list can be typed into the search and added. Press **OK**; a running bridge starts again with the new choice.
+MetaTrader stamps every candle with the broker's own time. DegenView works it out from the broker's history, so you normally have nothing to set. If candles show at the wrong hour, pick the clock yourself under **Broker clock** in **Settings ▸ MetaTrader 5**.
 
-## Tell it your broker's clock
+## Volume and prices
 
-MetaTrader stamps every candle with the **broker's clock**, not UTC, and the terminal does not say which clock that is. A wrong answer moves every candle by hours, so the window asks under **Broker clock**:
+- **Volume** is the number of price changes, which is all that forex has. With **Traded volume** on, a symbol that reports traded volume shows that instead.
+- **Prices are your broker's**, with its spread. They differ from other sources of the same pair.
 
-| Choice | Meaning |
-| --- | --- |
-| **Detect automatically** | Reads the clock from a live price. The market must be open. |
-| **New York close** | GMT+2 in winter, GMT+3 in summer, switching on the US dates. Most forex brokers. |
-| **Europe** | GMT+2 in winter, GMT+3 in summer, switching on the European dates. |
-| **UTC** | The broker uses UTC. |
+## macOS and Linux
 
-If your broker keeps another clock, ask it, or compare a chart's newest candle with a clock set to UTC while the market is open. The window warns when the newest price and your computer's clock disagree. It can also warn while the market is closed, because the newest price is then old.
+Here the **DegenView MT5 Bridge** Expert Advisor runs inside the terminal and sends its candles to a [push source](/markets/push-data).
 
-## What you get
+1. In DegenView, open **Settings ▸ Data Sources ▸ Add a source ▸ Add a push source…**, give it a name and press **Add**. Copy the token; it is shown once.
+2. Download `DegenViewBridge.mq5` from the [MT5 Bridge repository](https://github.com/degenview/mt5-bridge/tree/main/mql5), copy it into MetaTrader's `Experts` folder and press F7 in MetaEditor to compile it.
+3. In MetaTrader, open **Tools ▸ Options ▸ Expert Advisors** and allow **WebRequest** for the address the push source shows, such as `http://127.0.0.1:8766`.
+4. Drag the Expert Advisor onto a chart, paste the token and set your broker's clock.
 
-- **Names.** A broker name becomes a code of letters, digits and `_` in capitals: `EURUSD.r` is `CUSTOM:EURUSD_R`, `#AAPL` is `CUSTOM:AAPL`. The code is the symbol's identity, so saved charts and alerts keep it.
-- **Timeframes.** The bridge sends one-minute candles, and DegenView builds every longer timeframe from them.
-- **History.** Every one-minute candle the terminal has, newest first. Later runs send what is new, and any older candles the terminal has gained. To send less, pick a number under **History bars**.
-- **Volume.** The number of price changes (tick volume), which is all that forex has.
-- **Prices are your broker's.** They are CFD prices with your broker's spread, not an exchange's, and they differ from other sources of the same pair.
-
-The **Settings** page also has **DegenView address**, **Name prefix** (`MT5_` keeps these symbols apart from your other `CUSTOM:` ones) and **MetaTrader**, the path of a `terminal64.exe`. Leave that one empty unless you have several MetaTrader 5 programs installed.
-
-## More history
-
-MetaTrader keeps only so many candles for each symbol: 100,000 by default, about three months of one-minute forex candles. The window says so when that limit holds back what you asked for. For all of your broker's history, in MetaTrader open **Tools ▸ Options ▸ Charts**, set **Max bars in chart** to **Unlimited**, restart MetaTrader, then **Stop** and **Start** the bridge. The older candles are added to what DegenView already has.
-
-All of it can be millions of candles and hundreds of megabytes for each symbol, and takes a while the first time. To keep it smaller, choose fewer symbols or a number under **History bars**.
+DegenView must be open for prices to arrive.
 
 ## If it does not work
 
-- **It cannot connect to MetaTrader 5.** Log in to an account in the terminal first, and leave the **MetaTrader** field on the **Settings** page empty.
-- **It cannot reach DegenView.** Open DegenView, check that the push source is enabled, and that the **DegenView address** is the one in the source's settings.
-- **The token is refused.** Copy it again, or use **More ▸ New token…** on the source.
-- **Candles are hours off.** The **Broker clock** is wrong. Candles already sent keep their old times, so send them again: press **Stop** in the bridge, change the **Broker clock**, use **More ▸ Clear data…** on the source in DegenView, then press **Start**.
-- **Nothing is sent.** Check that the symbols are in **Market Watch** or ticked under **Symbols**, and that the terminal shows their prices.
+On Windows, the settings page says what is wrong.
 
-## Without the window
-
-The same bridge also runs as an Expert Advisor inside the terminal, or as a Python script beside it. Both are in the [MT5 Bridge repository](https://github.com/degenview/mt5-bridge), with their steps.
+- **Open MetaTrader 5 and sign in.** Start the terminal, log in and give it a moment.
+- **A symbol is not in the search.** Check that MetaTrader is connected to your broker. The list is read when DegenView connects, so restart DegenView after your broker adds symbols.
+- **Candles are hours off.** Change **Broker clock**.
+- **It stopped working after a MetaTrader update.** DegenView reads the terminal in a way MetaQuotes does not document, so an update can break it.
