@@ -30,6 +30,10 @@ The data can be:
 
 Trades and prices also make candles of any length: change the chart type. Values can be negative. Where there is no data there is no candle: nothing is filled in.
 
+A candle row whose open, high, low and close are all blank, such as an empty cell or `NaN`, is a marker with no bar in it: it adds no candle and is not counted among the rows DegenView could not read. A blank in only some of the four, or in a column the data does not have, is.
+
+Prices are written with the **Decimal places** you set. Left empty, they use the places the **Smallest price step** needs (a step of `0.25` shows two), and without a step they follow the size of each value, which writes a price of 28,000 as a whole number.
+
 A symbol trades around the clock unless you choose other **Trading hours**, such as **US stock sessions**. Intraday charts then leave out what arrives while that market is closed.
 
 ### Figures published late
@@ -57,6 +61,8 @@ DegenView does not see a correction the server makes to older rows: use **More â
 If the stream has a web address for past data, enter it as the **History address**: DegenView asks it when it connects and after each interruption. Without one, whatever was sent while there was no connection is missing, and **Details** counts the interruptions.
 
 Some servers close a connection when the client says nothing for a while (dxFeed's does after a minute). Under **Advanced options**, type the message that keeps it open, such as `{"type":"KEEPALIVE"}`, as **Message to send now and then**, and how many seconds apart to send it (30 unless you change it). Leave it empty for servers that do not need one.
+
+Some servers only take a subscription after they have accepted your sign-in, and refuse one sent earlier. Under **Advanced options**, type the message the server sends when it is ready, as a JSON Pointer and a value such as `/state=AUTHORIZED`, in **Reply to wait for**, and put the messages that must wait in **Messages to send after that reply**. The messages in the main box go as soon as the connection opens, the others once that reply has come. Leave both empty to send everything at once.
 
 For dxFeed there is a ready-made card, **Add dxFeedâ€¦**: see [dxFeed candles](/markets/dxfeed).
 
