@@ -60,8 +60,6 @@ Some servers close a connection when the client says nothing for a while (dxFeed
 
 For dxFeed there is a ready-made card, **Add dxFeed…**: see [dxFeed candles](/markets/dxfeed).
 
-For Twelve Data there is a ready-made card, **Add Twelve Data…**: see [Twelve Data candles](/markets/twelve-data).
-
 ## Chart a database
 
 **Add a source ▸ Add a database…** reads a SQLite file or a PostgreSQL server with one query of your own:

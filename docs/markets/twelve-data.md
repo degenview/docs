@@ -1,35 +1,44 @@
-# Twelve Data candles
+# Twelve Data
 
-Chart candles from Twelve Data, a market data provider, in DegenView: stocks, forex pairs and crypto that your own Twelve Data account includes, free plan too. Each symbol becomes a series such as `CUSTOM:TD_AAPL` that you can put on a chart, in a [watchlist](/markets/watchlists), in a [Pine](/pine/overview) script, in an [alert](/alerts/price-alerts) or in [replay](/trading/replay).
+Twelve Data is a market data provider. With a key of your own, DegenView searches and charts its US stocks and ETFs, forex pairs, metals and coins like any other market: they appear in the symbol search under **Stocks**, **ETFs**, **Forex** and **Crypto**, wear the Twelve Data logo, and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts, [alerts](/alerts/price-alerts), [comparisons](/charts/compare) and [replay](/trading/replay). The free plan is enough to start.
 
-DegenView never trades on these symbols.
+DegenView never trades on these symbols. Nothing from Twelve Data appears until a key is set.
 
-## Add it
+## Set it up
 
-Get an API key from your Twelve Data account, then open **Settings ▸ Data Sources ▸ Add a source ▸ Add Twelve Data…**.
+1. Create a Twelve Data account and copy your API key from its dashboard. The **Open Twelve Data's API keys page** button in Settings opens that page.
+2. Open **Settings ▸ Twelve Data** and paste the key into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
+3. Click **Test Connection** to check it. A test counts as one of your plan's requests.
 
-![The Add Twelve Data sheet](/images/markets/twelve-data-sheet.png)
+**Remove Key** deletes it. The key is kept in your system's secret storage, such as the macOS Keychain (see [Platforms](/reference/platforms)). The [Setup Assistant](/getting-started/setup-assistant) has a step for it too.
 
-1. Type your **API key**. It is kept in the system's password storage.
-2. Type the **Symbols**, separated by commas or spaces, as Twelve Data writes them: `AAPL`, `EUR/USD`, `BTC/USD`, or `AAPL:NASDAQ` to name the exchange.
-3. Pick the **Candle length**: 1m, 5m, 15m, 30m, 1h or 1D.
-4. Pick the **Hours of the market**, which says where a day starts and ends on the chart.
-5. Leave **Days of history** empty for the usual for that length, or type how far back to start.
-6. Leave **Check every (seconds)** empty for the usual for that length, or type how often to ask Twelve Data for new candles.
-7. Press **Add**.
+You can also set the environment variable `DEGENVIEW_TWELVEDATA_API_KEY` before starting DegenView. It is used only when no key is saved, and the badge in Settings still reads **Not configured**.
 
-## What you get
+## Find a market
 
-Each symbol is a series named `TD_` and the symbol, with anything but letters and digits turned into `_`: `EUR/USD` is `CUSTOM:TD_EUR_USD`. History arrives first, then DegenView asks again every so often and the candle that is still forming is updated. A symbol can be in only one source, and you can add up to 20 at a time.
+Open the search (**⌘K**, Windows and Linux: **Ctrl+K**) and type a name or a ticker: `apple`, `AAPL`, `eurusd`, `gold`, `btc`. Twelve Data's markets are listed in the tab of their kind:
 
-Only stocks and futures come with volume: pairs and coins have none.
+| Tab | What Twelve Data lists |
+| --- | --- |
+| **Stocks** | Shares listed in the US, on NASDAQ, NYSE and NYSE American |
+| **ETFs** | US exchange-traded funds |
+| **Forex** | Currency pairs, and metals such as `XAU/USD` |
+| **Crypto** | Coins against the dollar and other quotes, such as `BTC/USD` |
 
-DegenView must be open to receive candles.
+With no key, the tab offers **Open Settings** instead of results. To pick Twelve Data over another provider, type `TWELVEDATA:AAPL`. The same form works when you [import a watchlist](/markets/watchlists#import-format).
+
+Its lists are downloaded the first time you search and kept for a day, so typing never waits for the network.
+
+## Candles and prices
+
+**Timeframes:** 1m, 5m, 15m, 30m, 1h, 4h, 1D, 1W and 1M. Other lengths are made from these. History goes back as far as Twelve Data has it: for most US stocks, to the 1990s or 2000s on daily candles.
+
+**Stocks** follow the New York session, with regular hours only (no pre- or post-market), and have volume. **Forex pairs and coins have no volume**: Twelve Data does not send any, so volume bars, **Volume Candles** and VWAP have nothing to work with there. Forex pairs rest over the weekend.
+
+Prices refresh by asking Twelve Data again every so often rather than through a live connection: a chart's last candle and a watchlist's prices are up to a minute old.
+
+The countdown under the price of a stock chart counts to the close of the candle, and not while the market is shut.
 
 ## Plan limits
 
-Every check is one request to Twelve Data for each symbol. The free plan allows 8 requests a minute and 800 a day, so many symbols on short candles will reach it. When Twelve Data says no, the source waits and tries again, and its card in **Settings ▸ Data Sources** shows why. Fewer symbols, longer candles or a longer **Check every (seconds)** keep you inside the plan.
-
-## Managing it
-
-Each symbol is an ordinary [web API source](/markets/your-own-data) named `Twelve Data` and the symbol, so it appears in **Settings ▸ Data Sources**, where you can look at it, change it, turn it off or remove it.
+Twelve Data counts requests as credits. The free plan allows 8 a minute and 800 a day; larger plans allow more. DegenView reads your plan's limit once and keeps to three quarters of it, so a chart, a watchlist and the search can all be open together. Many watchlist rows on a small plan refresh more slowly, and a chart that waits for its turn shows its candles as soon as they come. When Twelve Data refuses a request, the chart or the row says so.
