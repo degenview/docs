@@ -86,6 +86,7 @@ export default defineConfig({
           { text: 'Send data from your programs', link: '/markets/push-data' },
           { text: 'MetaTrader 5 prices', link: '/markets/metatrader' },
           { text: 'dxFeed candles', link: '/markets/dxfeed' },
+          { text: 'Twelve Data candles', link: '/markets/twelve-data' },
         ],
       },
       {
