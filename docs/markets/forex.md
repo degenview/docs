@@ -1,6 +1,6 @@
 # Forex, metals & index CFDs
 
-DegenView charts forex from two sources that need your own token or account. Newer builds also have [biquote](/markets/data-sources#biquote), which needs neither. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, and its API is only available with accounts from some countries (see [Oanda](#oanda)). They are separate markets: the same pair from each is two different charts.
+DegenView charts forex from three sources that need your own token or account. Newer builds also have [biquote](/markets/data-sources#biquote), which needs neither. **Tiingo** has a free plan that serves every country. **Oanda** needs an Oanda account, and its API is only available with accounts from some countries (see [Oanda](#oanda)). **cTrader** uses a trading account, demo or live, at any broker that offers cTrader, through a small app that runs beside DegenView (see [cTrader](#ctrader)). They are separate markets: the same pair from each is a different chart.
 
 ## Set up Tiingo
 
@@ -16,7 +16,7 @@ You can also set the environment variable `DEGENVIEW_TIINGO_API_KEY` before star
 
 ## Add a forex chart
 
-Open the search (**⌘K**, Windows and Linux: **Ctrl+K**), choose the **Forex** tab and type a pair such as `eurusd`, `gbpjpy` or `xauusd`. With neither Tiingo nor Oanda set up, the tab offers **Open Settings** instead of results.
+Open the search (**⌘K**, Windows and Linux: **Ctrl+K**), choose the **Forex** tab and type a pair such as `eurusd`, `gbpjpy` or `xauusd`. Without Tiingo, Oanda or cTrader set up, the tab offers **Open Settings** instead of results.
 
 To pick Tiingo over Oanda directly, type `TIINGO:EURUSD`. The same form works when you [import a watchlist](/markets/watchlists#import-format).
 
@@ -37,7 +37,7 @@ To pick Tiingo over Oanda directly, type `TIINGO:EURUSD`. The same form works wh
 
 ## The forex day
 
-A forex day on Tiingo runs from **17:00 New York** to 17:00 New York, as TradingView cuts `OANDA:EURUSD`.
+A forex day on Tiingo and cTrader runs from **17:00 New York** to 17:00 New York, as TradingView cuts `OANDA:EURUSD`.
 
 - Daily, weekly and monthly candles roll over at 17:00 New York. Sunday evening belongs to Monday's candle, so a daily chart has **no Sunday candle**.
 - 4h candles open at 17:00, 21:00, 01:00, 05:00, 09:00 and 13:00 New York time.
@@ -120,6 +120,39 @@ Oanda's API is only available with accounts from the US, Canada, the UK, Austral
 3. Click **Test Connection**.
 
 Oanda writes a pair with an underscore, for example `OANDA:EUR_USD`. The environment variables `DEGENVIEW_OANDA_ACCOUNT_ID`, `DEGENVIEW_OANDA_ACCESS_TOKEN` and `DEGENVIEW_OANDA_ENVIRONMENT` (`live` or `practice`) are used when nothing is saved.
+
+## cTrader
+
+cTrader charts the markets of your own broker: currency pairs, metals, oil, index CFDs and crypto CFDs. A free demo account works.
+
+DegenView does not connect to cTrader itself. The [cTrader bridge](https://github.com/degenview/ctrader-bridge), a small app of its own, runs on the same computer: you sign it in to cTrader, and DegenView reads market data from it. Your cTrader keys stay in the bridge, DegenView never sees them, and nothing places orders.
+
+![The cTrader settings page](/images/settings/ctrader.png)
+
+### Set it up
+
+1. Get the [cTrader bridge](https://github.com/degenview/ctrader-bridge), start it and sign in to cTrader there, as its instructions describe.
+2. Copy the **bridge token** it shows.
+3. Open **Settings ▸ cTrader** and paste it into **Bridge token**.
+4. Click **Test Connection**.
+
+Leave **Port** empty unless you started the bridge on another one. **Remove Credentials** forgets the token and the port.
+
+When nothing is saved, DegenView reads the environment variables `DEGENVIEW_CTRADER_BRIDGE_TOKEN` and `DEGENVIEW_CTRADER_BRIDGE_PORT`.
+
+### Keep the bridge running
+
+Charts and prices come only while the bridge runs and is signed in. Without it, a chart keeps its last candles and says why it could not refresh. Once the bridge is back, charts catch up by themselves.
+
+### Charts and prices
+
+Search for a pair or instrument in the **Forex** tab, which lists your broker's cTrader markets, crypto CFDs included. Index CFDs also appear under **Indices**. Symbol names are your broker's own, and `CTRADER:EURUSD` picks cTrader directly.
+
+- **Timeframes:** 1, 2, 3, 4, 5, 10, 15 and 30 minutes, 1 hour and 1 day, and longer ones built from these.
+- **Prices** are **bid** prices, as on cTrader's own charts.
+- **Volume** counts how often the price changed, not how much was traded.
+- **Days** start at 17:00 New York, as [above](#the-forex-day).
+- **Weekends:** currencies and metals close from Friday to Sunday evening; crypto CFDs keep trading.
 
 ## Next steps
 

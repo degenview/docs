@@ -16,6 +16,7 @@ Press ⌘, (Ctrl+, on Windows and Linux). On macOS you can also use **Settings�
 | **Pine Studio** | The look of the code editor: editor themes, font, size and line height. See [Writing scripts](/pine/writing-scripts). |
 | **Alpaca** | Your **API Key ID** and **Secret Key**. Optional: US stocks and ETFs also come from Yahoo Finance without keys. See [Data sources](/markets/data-sources). |
 | **Oanda** | Environment, **Account ID** and **Access Token** for Oanda forex. See [Forex](/markets/forex#oanda). |
+| **cTrader** | The cTrader bridge's **Bridge token** and, if you changed it, its port. See [Forex](/markets/forex#ctrader). |
 | **Tiingo** | Your Tiingo token, the background history download, and the size of the saved history with **Delete History…**. See [Forex](/markets/forex). |
 | **Bitpanda** | Your Bitpanda Fusion API key for market data, and **Test Connection**. See [Data sources](/markets/data-sources#bitpanda). |
 | **SEC EDGAR** | Your contact email, needed for company earnings, statements and filings. See [US stocks](/markets/us-stocks). |
