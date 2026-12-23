@@ -30,7 +30,7 @@ Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapp
 
 ## Alerts, MCP and iCloud
 
-Saved script alerts are not available for MQL5 scripts yet. Choosing **Create Alert** explains this; `Alert()` messages still appear in **Logs**.
+Saved script alerts work for MQL5 indicators that call `Alert()`. Create one with **Create Alert** in Pine Studio or from the indicator on a chart, choose the market, timeframe and frequency (**Only once**, **Once per bar**, **Once per bar close** or **Every update**), and optionally webhooks and desktop notifications. `Alert()` messages become the alert text; `.mqh` includes are saved with the alert. Saved MQL5 alerts appear in the Alerts window and history like Pine alerts, and `Alert()` messages also appear in **Logs** while the indicator runs on a chart.
 
 The [MCP server](/mcp/setup) uses the same script tools for both languages. List, read, compile, create, update and save tools return `language` (`pine` or `mql5`); **Create Script** and inline compile accept `language: "mql5"`.
 
