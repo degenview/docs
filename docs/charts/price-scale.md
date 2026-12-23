@@ -41,11 +41,22 @@ By default the price axis fits everything the chart draws on it: the candles, co
 - **Auto (fits data to screen)** is checked while the axis follows the bars you can see. Uncheck it to pin the range as it is now, so scrolling no longer rescales the chart. Check it again to fit the data once more. Dragging the chart up or down, or stretching the axis, also unchecks it, and double-clicking the axis checks it again.
 - **Scale price chart only** makes the range fit the candles and compared markets alone. An indicator far from the price, such as a distant band or a script line at three times the close, is then drawn off the scale instead of squeezing the candles into a thin strip. Indicators in their own pane are not affected.
 
-**Scale price chart only** is set per chart, saved with your layout and carried by chart templates. **Chart settings ▸ Appearance ▸ Scales** has the same switch.
+**Scale price chart only** is set per chart, saved with your layout and carried by chart templates. **Chart settings ▸ Canvas ▸ Scales** has the same switch.
+
+## Last price label and line
+
+The last price has a label on the price axis and a dotted line across the chart. To hide either one, right-click the price axis and uncheck **Labels ▸ Last price label** or **Lines ▸ Last price line**. **Chart settings ▸ Canvas ▸ Scales** has the same switches.
+
+![Price axis menu with the Labels entries open](/images/charts/price-axis-menu.png)
+
+- Both are on by default, set per chart, saved with your layout and carried by chart templates.
+- The countdown to bar close has its own check. With the label hidden, it stays on the axis by itself, as on TradingView.
+- On Renko, Kagi and the other price-based charts, the switches also cover the dashed line and outlined label of the chart's own last close.
+- A pre market or after hours price keeps its own label and line.
 
 ## Countdown to bar close
 
-Right-click the price axis and turn on **Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
+Right-click the price axis and turn on **Labels ▸ Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis, or in its place when the label is hidden, and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
 
 It counts on crypto, currency pairs, futures and US and Toronto shares, ETFs and indices. A share's bars follow its session, so:
 
