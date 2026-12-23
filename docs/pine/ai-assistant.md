@@ -8,6 +8,8 @@ Click the Doji button at the top right of Pine Studio, or press ⌘J (Ctrl+J on 
 
 ![Doji's panel with a question, an answer and the Ask, Plan and Edit switch](/images/pine/ai-chat.png)
 
+The assistant writes in your script's [Pine version](/pine/language#versions). To move a script to version 6, use [Convert to v6](/pine/writing-scripts#convert-a-version-5-script-to-version-6) or ask for it.
+
 Choose a mode before you send:
 
 | Mode | What it does |
