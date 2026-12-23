@@ -6,7 +6,7 @@ DegenView checks for new versions by itself and can install them for you. You st
 
 ## When it checks
 
-DegenView looks for a new version shortly after it starts, then every six hours. If a check fails, it tries again after 30 minutes. To check now, open **Settings ▸ About** and click the refresh button next to **Checked … ago**.
+DegenView looks for a new version shortly after it starts, then every six hours. If a check fails, it tries again after 30 minutes. To check now, open **Settings ▸ About** and click the refresh button next to **Checked … ago**. On macOS you can also choose **DegenView ▸ Check for Updates…** in the menu bar: it opens the About page and checks.
 
 ## Choose a channel
 
