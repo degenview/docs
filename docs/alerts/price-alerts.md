@@ -9,6 +9,7 @@ Start from any of these:
 - the bell in a chart's header (**Create Price Alert**);
 - a watchlist row's menu, **Create Price Alert…**;
 - a right-click on the chart, **Add alert on SYMBOL at PRICE…**, which starts at the price you clicked;
+- the [plus button](/charts/charts#the-plus-button) beside the crosshair's price, or ⌥A (Alt+A on Windows and Linux);
 - a price-line drawing's menu, **Add alert at this price**.
 
 The sheet opens with these choices:

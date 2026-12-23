@@ -124,3 +124,15 @@ Hovering an indicator pane shows the vertical line and its time across the chart
 ![Zoom rectangle dragged over example candles](/images/charts/zoom-in.png)
 
 The candles shown are made-up examples.
+
+## The plus button
+
+While the pointer is on a chart, a **+** button sits on the crosshair line beside the price. Click it for what you can do at that price:
+
+- **Add alert on SYMBOL at PRICE…** (⌥A)
+- a limit and a stop order at that price (⌥⇧B or ⌥⇧S for the limit order), and **Add order on SYMBOL at PRICE…** (⇧T). Nothing is placed until you confirm it in the ticket.
+- **Draw horizontal line at PRICE** (⌥H)
+
+![The plus button and its menu](/images/charts/plus-button.png)
+
+The keys work without opening the menu while the pointer is on the chart. On Windows and Linux use Alt for ⌥ and Shift for ⇧. In an indicator pane the menu offers the horizontal line, at the pane's own value. The button is not shown while a drawing tool is in use or during replay. Click it again or press Esc to close the menu.

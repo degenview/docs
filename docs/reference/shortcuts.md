@@ -27,7 +27,10 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 |---|---|---|
 | [Change the timeframe](/markets/adding-charts#type-it-on-the-chart) | Type a number or a comma | Type a number or a comma |
 | Trend line | ⌥T | Alt+T |
-| Horizontal line | ⌥H | Alt+H |
+| Horizontal line (with the pointer on a chart, drawn at once at its price) | ⌥H | Alt+H |
+| Alert at the price under the pointer | ⌥A | Alt+A |
+| Buy or sell limit order at the price under the pointer | ⌥⇧B or ⌥⇧S | Alt+Shift+B or Alt+Shift+S |
+| Order at the price under the pointer | ⇧T | Shift+T |
 | Horizontal ray | ⌥J | Alt+J |
 | Vertical line | ⌥V | Alt+V |
 | Crossline | ⌥C | Alt+C |
