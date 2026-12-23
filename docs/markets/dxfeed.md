@@ -19,6 +19,8 @@ Open **Settings ▸ Data Sources ▸ Add a source ▸ Add dxFeed…**.
 
 The public demo has US stocks and ETFs, about 15 minutes late, and needs no account.
 
+With **My account**, DegenView sends the token first and asks for your symbols only once dxFeed has accepted it, as providers built on dxFeed such as Tastytrade require. Live candles reach the chart within a tenth of a second of dxFeed sending them.
+
 ## What you get
 
 Each symbol is a series named `DX_` and the symbol, with anything but letters and digits turned into `_`: `BRK.B` is `CUSTOM:DX_BRK_B`. History arrives first, then live candles as they form. A source holds one candle length, and a symbol can be in only one source.
