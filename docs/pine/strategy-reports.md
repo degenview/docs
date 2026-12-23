@@ -20,6 +20,12 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 `strategy.margin_liquidation_price` gives the price at which the open position would be called.
 
+## Partial exits
+
+`strategy.exit` closes each entry once per exit ID. After it has filled, issuing it again, changing it or cancelling and re-issuing it does nothing for that entry; a new entry can be closed by it again.
+
+Several exits share an entry: each reserves its `qty` or `qty_percent` in the order they were first placed, and a later one gets only what is left. An exit without a quantity takes all that is left, so a second one after it waits and never fills unless the first is cancelled. To take profit and stop out of the same contracts, give one `strategy.exit` both `limit` and `stop`. `qty_percent` is a share of the size the entry opened with.
+
 ## Figures
 
 | Figure | What it is |
