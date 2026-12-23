@@ -16,6 +16,15 @@ Orders fill on the market's price steps (`syminfo.mintick`):
 
 An entry that reverses a position fixes its size when it is placed: its own quantity plus the opposite position, counting the market orders already waiting. It trades that much even if the position has changed by the time it fills.
 
+`pyramiding` in `strategy()` limits how many entries can be open on one side:
+
+- A market entry is checked when it fills.
+- A limit or stop entry is checked when it is placed, counting the market orders already waiting, and not again when it fills. Two placed while there is room for one can both fill. One placed with no room is never placed, and it still cancels the waiting order with the same ID.
+
+`strategy.order` is not limited by `pyramiding`.
+
+The limit counts the entries that still have contracts for their own `strategy.close`, not the open trades. Trades close oldest first, so with entries `a` and `b`, `strategy.close("b")` closes `a`'s trade first while `a` keeps its contracts and still counts.
+
 With `commission_type=strategy.commission.cash_per_order`, each order pays the fee once. An order that fills several trades, such as a reversal that closes one and opens another, shares the fee among them by size.
 
 ## Order sizes and margin
