@@ -16,12 +16,18 @@ Orders fill on the market's price steps (`syminfo.mintick`):
 
 An entry that reverses a position fixes its size when it is placed: its own quantity plus the opposite position, counting the market orders already waiting. It trades that much even if the position has changed by the time it fills.
 
-`pyramiding` in `strategy()` limits how many entries can be open on one side:
+`pyramiding` in `strategy()` limits how many entries can be open on one side, and `strategy.risk.max_position_size` how large an entry can make the position. Both are applied when an entry is placed, counting the market orders already waiting, and not again when it fills:
 
-- A market entry is checked when it fills.
-- A limit or stop entry is checked when it is placed, counting the market orders already waiting, and not again when it fills. Two placed while there is room for one can both fill. One placed with no room is never placed, and it still cancels the waiting order with the same ID.
+- An entry placed with no room is never placed, even if a later order closes the position first. It still cancels the waiting order with the same ID.
+- Two limit or stop entries placed while there is room for one can both fill.
 
-`strategy.order` is not limited by `pyramiding`.
+`strategy.order` is not limited by either.
+
+Orders that fill at the same price fill in this order:
+
+1. Market orders: every buy before any sell, each in the order the script called them. A close of a short is a buy.
+2. Stop orders, buys before sells.
+3. Limit orders, buys before sells.
 
 The limit counts the entries that still have contracts for their own `strategy.close`, not the open trades. Trades close oldest first, so with entries `a` and `b`, `strategy.close("b")` closes `a`'s trade first while `a` keeps its contracts and still counts.
 
@@ -35,7 +41,7 @@ A default size set as a share of equity or a sum of cash is worked out when the 
 
 `margin_long` and `margin_short` in `strategy()` say how much of a position's value the account must hold, 100% by default:
 
-- An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together.
+- An entry the account cannot afford is dropped. Only its own quantity counts: the part that reverses a position trades either way. It is checked against the account as it was when the order was placed, so two orders that are each affordable can both fill and then be margin called together. A market order that cannot be afforded and has no position to close is not placed at all.
 - A reversal that was affordable when placed but not at its fill price, after a gap for example, does nothing: the old position stays open. A reversal that was never affordable still closes the old position.
 - When equity no longer covers the margin, a **margin call** closes four times what is missing, oldest trades first. It is checked at the open, high, low and close of each bar; at the open, after the orders that fill there. An order there that leaves the account short sets the call, even if a later order at the same price covers the shortfall: the call still closes that much of whatever is then open. A short can be called at 100%, and a fully invested long can be called for its commission.
 - `margin_long=0` or `margin_short=0` turns the checks off for that side.
@@ -54,7 +60,7 @@ With `close_entries_rule="ANY"` in `strategy()`, a close or exit takes the named
 
 `strategy.exit` closes each entry once per exit ID. After it has filled, issuing it again, changing it or cancelling and re-issuing it does nothing for that entry; a new entry can be closed by it again.
 
-An exit needs an open position or a pending entry to protect; otherwise the call does nothing. It waits while it has not closed anything, and is removed once the trades it took from are all closed.
+An exit needs an open position or a pending entry to protect; otherwise the call does nothing. It waits while it has not closed anything, and is removed once the trades it took from are all closed. That also holds between two orders of one bar. A short closed and entered again buys back before it sells, so the old exit is gone and the new short has none until `strategy.exit` is called again. A long entered again buys before it sells, so it is never flat and keeps its exit.
 
 A call with the same ID for one `from_entry` takes that entry away from an exit without `from_entry`; a later call without it replaces them all.
 
