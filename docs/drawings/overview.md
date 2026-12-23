@@ -98,7 +98,7 @@ Shift on channels, on a dragged end and on a dragged drawing is newer than the l
 
 A point lands on the candle under the pointer, in the empty space past the newest candle too, while its price follows the pointer. A drawing you drag whole moves candle by candle. Brush and Highlighter strokes take their points on candles too and are drawn as a smooth curve.
 
-Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): **⌥T** trend line, **⌥H** horizontal line, **⌥J** horizontal ray, **⌥V** vertical line, **⌥C** crossline, **⌥F** Fib retracement. The shortcut shows in the menu row. ⌃⌥H (Ctrl+Alt+H on Windows and Linux) hides or shows all drawings. See [Keyboard shortcuts](/reference/shortcuts).
+Some tools have a shortcut with ⌥ (Option on Mac, Alt on Windows and Linux): **⌥T** trend line, **⌥H** horizontal line, **⌥J** horizontal ray, **⌥V** vertical line, **⌥C** crossline, **⌥F** Fib retracement. The shortcut shows in the menu row. With the pointer on a chart, ⌥H draws the horizontal line at that price straight away, like the [plus button](/charts/charts#the-plus-button). ⌃⌥H (Ctrl+Alt+H on Windows and Linux) hides or shows all drawings. See [Keyboard shortcuts](/reference/shortcuts).
 
 ## Select and edit
 
