@@ -164,8 +164,23 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 
 Right-click an empty part of the chart and choose **Object tree**. It lists the chart's symbol, indicators and scripts, then its drawings, topmost first. A filter field narrows the list. Click to select, double-click for settings, and use the row buttons to hide, lock or delete. To name drawings, group them and change several at once, see [Organizing drawings](/drawings/object-tree).
 
+## Drawing on indicator panes
+
+You can draw on an indicator's pane (RSI, MACD or your own script) with the same tools and the same gestures as on the price chart.
+
+![A trend line, a horizontal line and a vertical line drawn on an RSI pane](/images/drawings/indicator-pane.png)
+
+- Click or drag in the pane to place the first point: the drawing belongs to that pane. Its other points and its ends stay inside the pane, and a drawing never jumps to another pane.
+- Its points are the pane's own values, not prices. A line on an RSI pane at 70 is a line at 70. The axis tags, the Ruler and the Shift measurement read those values.
+- The drawing is painted under the indicator's lines. It does not change how the pane is scaled.
+- A **Vertical line** or **Crossline** is also painted across every other pane, and you can pick a vertical line in any of them. A crossline's horizontal line stays in its own pane.
+- The drawing follows its indicator when you move the pane up or down, and is hidden while the pane is folded. Hiding the indicator keeps it where it was. (After a restart with the indicator still hidden, drawings on it appear once you show the indicator.) Removing the indicator removes its drawings, and **Undo** brings them back with it.
+- Drawings on a pane belong to that chart: they have no sync mode and never show on another chart. They are saved with the layout and listed in the **Object tree** with the indicator's name.
+- Tools that read the candles (regression trend, long and short position, position forecast, bars pattern, ghost feed, anchored VWAP and the volume profiles) work on the price chart only.
+- The **Magnet** does not snap on a pane, and a horizontal line on a pane offers no price alert.
+- Copy and paste puts a drawing back on its own pane, on the chart it was copied from.
+
 ## Limits
 
-- Drawings live on the main price pane only, not in indicator panes.
 - Drawings follow the price, so they stay put on any [price scale](/charts/price-scale) mode.
 - Drawings are saved with the layout and sync with [iCloud Sync](/settings/icloud-sync).
