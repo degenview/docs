@@ -35,6 +35,8 @@ Pattern and wave tools never find patterns, check rules or call a pattern valid 
 
 **Long position** and **Short position** show a target and a stop around an entry, with the profit, loss and reward over risk. They are labelled "(hypothetical)". On the left side, drag the target or stop handle to change its price, or the entry handle to move the entry and where the position starts. The handle on the right changes the width. Settings are account (default 1,000), lot, risk (default 25 % of the account), leverage, **Compact stats** and **Always show stats**. To trade for real, use [Paper trading](/trading/paper-trading).
 
+On a future or an option the tools count each point of the price at the contract's size, so one point of `ES=F` (E-mini S&P 500) is 50 dollars. A price in US cents, such as corn's, is counted in dollars. The quantity can then show 0: the account is too small for the contract at that leverage, so raise the **account** or the **leverage** in the settings.
+
 ![A long position closed at its target on BTCUSDT](/images/drawings/position-progress.png)
 
 A position also shows how the trade would have gone on the candles within its time span:
