@@ -10,7 +10,7 @@ DegenView never trades on these symbols. Nothing from Twelve Data appears until 
 2. Open **Settings ▸ Twelve Data** and paste the key into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
 3. Click **Test Connection** to check it. A test counts as one of your plan's requests.
 
-**Remove Key** deletes it. The key is kept in your system's secret storage, such as the macOS Keychain (see [Platforms](/reference/platforms)). The [Setup Assistant](/getting-started/setup-assistant) has a step for it too.
+**Remove Key** deletes it. The key is kept in your system's secret storage, such as the macOS Keychain (see [Platforms](/reference/platforms)).
 
 You can also set the environment variable `DEGENVIEW_TWELVEDATA_API_KEY` before starting DegenView. It is used only when no key is saved, and the badge in Settings still reads **Not configured**.
 
