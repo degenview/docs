@@ -1,6 +1,6 @@
 # What Pine supports
 
-DegenView runs Pine Script **version 6** with its own engine. Most everyday indicators and strategies work. This page says what does, what does not, and what to do when a script from elsewhere misbehaves.
+DegenView runs Pine Script **version 6** with its own engine. Most everyday indicators and strategies work. This page says what does, what does not, and what to do when a script from elsewhere misbehaves. For MQL5 indicator scripts, see [MQL5 scripts](/pine/mql5).
 
 ## What works
 

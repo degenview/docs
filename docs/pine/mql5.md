@@ -1,0 +1,39 @@
+# MQL5 scripts
+
+Pine Studio can open, check and chart MQL5 indicator scripts alongside your Pine scripts. DegenView runs them with its own clean-room engine; it does not use MetaTrader or MetaQuotes code, and is not affiliated with MetaQuotes.
+
+## Create or open one
+
+- Click **New Script…**, type a name and choose **MQL5** under **Language**. DegenView saves an `.mq5` file in the **Scripts** folder inside its data folder and opens it in the editor.
+- Or put an `.mq5` file in the **Scripts** folder yourself. It appears in the script picker and in **Chart settings ▸ Scripts**, with an **MQL5** badge.
+- A shared `#include` file can sit beside the scripts as an `.mqh` file. Includes are resolved from the **Scripts** folder by file name. `.mqh` files are not listed as scripts and are not synced by iCloud yet.
+
+MQL5 scripts are indicators only. Expert Advisors, trading calls and MQL4 scripts are refused by the engine with a named error.
+
+## Edit and check
+
+The editor highlights MQL5 keywords, built-in functions and constants, numbers, strings, comments and names. Suggestions come from the MQL5 symbol tables and names declared in the file.
+
+Open **Problems** to see compiler and runtime diagnostics with their line and column. Click an item to jump to the line in the editor. An MQL5 script that uses an unsupported feature stops with a named `MQL7…` error instead of failing silently.
+
+The **Inputs** tab shows the script's declared `input` and `sinput` values, grouped by `input group`. **Settings…** on a chart script opens the same inputs and its plot styles. **Logs** shows `Print`, `Comment` and `Alert` messages.
+
+The [debugger and profiler](/pine/debugger-profiler) are not available for MQL5 scripts. Pine Studio disables those controls and explains why; use **Problems** and **Logs** instead.
+
+## Put it on a chart
+
+Save the script, then add it from the [indicator picker](/charts/indicators) or **Chart settings ▸ Scripts**, just like a Pine script. It can be added more than once with different inputs, shown or hidden, moved between panes and reordered.
+
+Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapped chart objects (`ObjectCreate` lines, rectangles, text, labels, arrows and shapes) draw with the chart's normal panes, legend, styles and snapshots. A script that stops while running leaves its last complete drawing on the chart.
+
+## Alerts, MCP and iCloud
+
+Saved script alerts are not available for MQL5 scripts yet. Choosing **Create Alert** explains this; `Alert()` messages still appear in **Logs**.
+
+The [MCP server](/mcp/setup) uses the same script tools for both languages. List, read, compile, create, update and save tools return `language` (`pine` or `mql5`); **Create Script** and inline compile accept `language: "mql5"`.
+
+[iCloud Sync](/settings/icloud-sync) syncs `.mq5` scripts with their language, including conflict copies, without changing existing Pine scripts.
+
+## Limits
+
+MQL5 support covers custom indicators and a bounded subset of the language. Files, network access, DLL/EX5 imports, resources and blocking system calls are refused. Some built-in indicator handles and series overloads still differ from MetaTrader 5; the engine's known differences are documented with the engine repository.
