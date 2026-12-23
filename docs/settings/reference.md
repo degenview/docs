@@ -22,7 +22,7 @@ Press âŒ˜, (Ctrl+, on Windows and Linux). On macOS you can also use **Settingsâ€
 | **CoinMarketCap** | An optional key for higher rate limits. Without one, DegenView uses the public API. **Test Connection** checks a key. |
 | **Network** | Whether DegenView uses a proxy: **System**, **Manual** (HTTP or SOCKS5) or **Off**, and hosts that skip it. Also **DNS over HTTPS**. See [Network, proxy and DNS](/settings/network). |
 | **AI Assistant** | Who answers [Doji](/doji/overview): your Claude subscription, or a provider, model and API key of your own. Also whether it asks before changing things. See [Set up Doji](/doji/setup). |
-| **Notifications** | Price alert delivery and in-app banners. On macOS, this page also controls alert sounds, desktop notifications and the background agent. See [Delivery](/alerts/delivery). |
+| **Notifications** | Price alert delivery, alert sounds and in-app banners. On macOS and Windows, this page also controls desktop notifications, and on macOS the background agent. See [Delivery](/alerts/delivery). |
 | **Webhooks** | Web addresses that alerts can post to. See [Delivery](/alerts/delivery). |
 | **Snapshots** | The host for shared chart pictures, an optional access token, whether pictures include orders and positions, and the resolution. See [Snapshots](/charts/snapshots). |
 | **MCP Server** | Lets AI assistants inspect and control DegenView. See [MCP server setup](/mcp/setup). |

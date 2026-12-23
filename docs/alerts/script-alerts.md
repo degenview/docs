@@ -28,7 +28,7 @@ Strategies can send signals with `alert()`. Simulated order fills cannot trigger
 
 ## Delivery and expiration
 
-Enter an optional **Alert name** and set **Expiration** to stop monitoring after one, seven or thirty days. On macOS, **Desktop notifications** and **Play sound** use your settings in **Settings ▸ Notifications**. Use **Send to webhooks** to choose any endpoints for the alert. See [Delivery, background and webhooks](/alerts/delivery).
+Enter an optional **Alert name** and set **Expiration** to stop monitoring after one, seven or thirty days. On macOS and Windows, **Desktop notifications** and **Play sound** use your settings in **Settings ▸ Notifications**. Use **Send to webhooks** to choose any endpoints for the alert. See [Delivery, background and webhooks](/alerts/delivery).
 
 Alerts watch live data. On [delayed markets](/markets/symbol-search#delayed-prices), signals arrive when the data does, and bars can confirm later than their scheduled close. DegenView records the actual trigger time.
 
