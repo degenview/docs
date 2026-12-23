@@ -4,7 +4,7 @@ The Alerts window brings price alerts, script alerts and their trigger history t
 
 ## Open it
 
-Click the bell in the tool sidebar (**View Price Alerts**). A red count on the bell shows alerts that fired since you last looked. Use **Create Script Alert** to set up a [script alert](/alerts/script-alerts) from the window. To create a [price alert](/alerts/price-alerts), use the bell on a chart.
+Click the bell in the [right sidebar](/charts/charts#the-right-sidebar) (**View Price Alerts**). A red count on the bell shows alerts that fired since you last looked. Use **Create Script Alert** to set up a [script alert](/alerts/script-alerts) from the window. To create a [price alert](/alerts/price-alerts), use the bell on a chart.
 
 ## Tabs
 

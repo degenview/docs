@@ -6,7 +6,7 @@ It reads the exchange's public socket. It needs no key and no account, and nothi
 
 ## Open the order book
 
-Click the flame in the toolbar (**Show Market Flow**), then **Book** at the top of the panel. Close it with the cross in the panel's header, or the flame again.
+Click the flame in the right sidebar (**Show Market Flow**), then **Book** at the top of the panel. Close it with the cross in the panel's header, or the flame again.
 
 The book follows the focused chart. It shows the book of that exact market on that chart's own exchange, so the prices match the candles. Charts on **Binance**, **Bybit** and **Bitvavo** have a book; on any other chart the panel says **No order book**.
 
