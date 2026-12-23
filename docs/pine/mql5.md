@@ -2,6 +2,8 @@
 
 Pine Studio can open, check and chart MQL5 indicator scripts alongside your Pine scripts. DegenView runs them with its own clean-room engine; it does not use MetaTrader or MetaQuotes code, and is not affiliated with MetaQuotes.
 
+![Pine Studio editing an MQL5 indicator, with its Inputs tab and preview chart](/images/pine/mql5-studio.png)
+
 ## Create or open one
 
 - Click **New Script…**, type a name and choose **MQL5** under **Language**. DegenView saves an `.mq5` file in the **Scripts** folder inside its data folder and opens it in the editor.
