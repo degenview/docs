@@ -23,6 +23,8 @@ An entry that reverses a position fixes its size when it is placed: its own quan
 
 `strategy.order` is not limited by `pyramiding`.
 
+The limit counts the entries that still have contracts for their own `strategy.close`, not the open trades. Trades close oldest first, so with entries `a` and `b`, `strategy.close("b")` closes `a`'s trade first while `a` keeps its contracts and still counts.
+
 With `commission_type=strategy.commission.cash_per_order`, each order pays the fee once. An order that fills several trades, such as a reversal that closes one and opens another, shares the fee among them by size.
 
 ## Order sizes and margin
