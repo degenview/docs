@@ -45,18 +45,18 @@ By default the price axis fits everything the chart draws on it: the candles, co
 
 ## Last price label and line
 
-The last price has a label on the price axis and a dotted line across the chart. Right-click the price axis and uncheck **Last price label** or **Last price line** to hide either one. **Chart settings ▸ Canvas ▸ Scales** has the same switches.
+The last price has a label on the price axis and a dotted line across the chart. To hide either one, right-click the price axis and uncheck **Labels ▸ Last price label** or **Lines ▸ Last price line**. **Chart settings ▸ Canvas ▸ Scales** has the same switches.
 
-![Price axis menu with the last price checks](/images/charts/price-axis-menu.png)
+![Price axis menu with the Labels entries open](/images/charts/price-axis-menu.png)
 
 - Both are on by default, set per chart, saved with your layout and carried by chart templates.
-- Hiding the label also hides the countdown to bar close and the **D** of a delayed market, which are part of it.
+- The countdown to bar close has its own check. With the label hidden, it stays on the axis by itself, as on TradingView.
 - On Renko, Kagi and the other price-based charts, the switches also cover the dashed line and outlined label of the chart's own last close.
 - A pre market or after hours price keeps its own label and line.
 
 ## Countdown to bar close
 
-Right-click the price axis and turn on **Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis, so **Last price label** has to be on, and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
+Right-click the price axis and turn on **Labels ▸ Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis, or in its place when the label is hidden, and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
 
 It counts on crypto, currency pairs, futures and US and Toronto shares, ETFs and indices. A share's bars follow its session, so:
 
