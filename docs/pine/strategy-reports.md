@@ -29,6 +29,8 @@ Orders that fill at the same price fill in this order:
 2. Stop orders, buys before sells.
 3. Limit orders, buys before sells.
 
+At a bar's open there is one exception: a buy stop the open has already passed fills before the market sells.
+
 The limit counts the entries that still have contracts for their own `strategy.close`, not the open trades. Trades close oldest first, so with entries `a` and `b`, `strategy.close("b")` closes `a`'s trade first while `a` keeps its contracts and still counts.
 
 With `commission_type=strategy.commission.cash_per_order`, each order pays the fee once. An order that fills several trades, such as a reversal that closes one and opens another, shares the fee among them by size.
