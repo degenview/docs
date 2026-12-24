@@ -31,9 +31,17 @@ From the left:
 - **Replay** starts and stops [historical replay](/trading/replay). While a replay is open it is lit.
 - **Undo** and **Redo** step back and forward through changes to drawings, indicators, scripts and zooms. They are greyed out when there is nothing to undo or redo. The keyboard shortcuts do the same (see [Keyboard shortcuts](/reference/shortcuts)).
 
-At the right, the layout menu shows the layout name (see [Layouts](/workspace/layouts)), followed by [**Chart grid**](/workspace/layouts#pick-a-grid), **Chart settings**, **Portfolio Tracker**, **Pine Studio**, the watchlist button and **Add Chart**.
+At the right, the layout menu shows the layout name (see [Layouts](/workspace/layouts)), followed by [**Chart grid**](/workspace/layouts#pick-a-grid), **Chart settings**, **Portfolio Tracker**, a camera for [snapshots](/charts/snapshots), **Portfolio Tracker**, **Pine Studio**, the [Doji](/doji/overview) button and the watchlist button.
 
-Chart type, **Indicators** and **Chart settings** act on the focused chart, the one with the highlighted frame. Click a chart to focus it. They are greyed out when there is no market chart to act on, for instance in an empty tab. When the window is narrow, **Indicators**, **Replay** and **Add Chart** drop their labels and keep their icons.
+Chart type, **Indicators** and **Chart settings** act on the focused chart, the one with the highlighted frame. Click a chart to focus it. They are greyed out when there is no market chart to act on, for instance in an empty tab. When the window is narrow, **Indicators** drops its label and keeps its icon.
+
+## The right sidebar
+
+The narrow sidebar on the right edge of a chart tab opens what sits beside the charts:
+
+- The bell (**View Price Alerts**) opens the [Alerts window](/alerts/alerts-center). A red count shows alerts that fired since you last looked.
+- The layers button opens and closes the [Object tree](/drawings/object-tree).
+- The flame opens and closes the [market flow panel](/charts/liquidations-taker-flow).
 
 ## Move and zoom
 
