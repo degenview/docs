@@ -6,6 +6,8 @@ DegenView never trades on these symbols. Nothing from dxFeed appears until you t
 
 ## Turn it on
 
+Use the **dxFeed** step of the [Setup Assistant](/getting-started/setup-assistant), or Settings:
+
 1. Open **Settings ▸ Market Data** and unfold the **dxFeed** card.
 2. Turn on **Use dxFeed**.
 3. Choose **Public demo**, or **My account**.
@@ -14,7 +16,9 @@ The card's badge reads **On** once dxFeed is ready. With **My account** it reads
 
 ![The dxFeed card in Settings](/images/settings/dxfeed.png)
 
-For **My account**, type the **WebSocket address** (it starts with `wss://`) and the **Token** from your dxFeed welcome letter. Both save as you type. The token is kept in your system's password storage (see [Platforms](/reference/platforms)); leaving the field empty keeps the saved one.
+For **My account**, type the **WebSocket address** (it starts with `wss://`) and the **Token** from your dxFeed welcome letter. The address saves as you type, the token when you leave its field. The token is kept in your system's password storage (see [Platforms](/reference/platforms)); leaving the field empty keeps the saved one. If it cannot be saved, the card says why.
+
+Switching dxFeed off, or changing between the demo and your account, applies to open charts at once.
 
 ## The public demo
 
@@ -33,7 +37,7 @@ To search dxFeed alone, put `DXFEED:` before the symbol. Symbols are written as 
 ## Charts and prices
 
 - **Timeframes:** minutes, hours and days, and longer lengths made from them. History goes back about 8,000 candles of a length.
-- **Live:** a chart's forming candle streams. Watchlist prices are asked for again every few seconds.
+- **Live:** a chart's forming candle and watchlist prices stream.
 - **Hours:** stocks and ETFs follow the New York session, regular hours only. An index's intraday candles start on the clock hour.
 - **Countdown:** the time to the candle's close is hidden while the market is shut.
 
@@ -41,6 +45,7 @@ To search dxFeed alone, put `DXFEED:` before the symbol. Symbols are written as 
 
 - **Turn on dxFeed in Settings to use its charts.** The **Use dxFeed** switch is off.
 - **Add your dxFeed address and token in Settings.** **My account** is chosen, and the address or the token is missing.
+- **dxFeed refused your token. Check it in Settings.** Enter the token from your dxFeed welcome letter again.
 - **dxFeed could not be reached.** Check the address and your connection (see [Network and proxy](/settings/network)).
 - **No data.** dxFeed says nothing about a symbol it does not know, or about data your connection does not include.
 

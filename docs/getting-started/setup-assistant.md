@@ -21,12 +21,13 @@ Each step is optional. A step shows what it gives you under **What you get**, th
 | **Alpaca** | US stocks and ETFs from an official feed with years of intraday history, company search by name, dividends and splits. Without it, stock charts use Yahoo Finance. | Free account |
 | **Oanda** | Forex pairs, metals and index CFDs from Oanda. A practice account works. Oanda's API is only available with accounts from the US, Canada, the UK, Australia, Singapore and Japan, practice accounts included; Oanda's EU and Global Markets accounts don't have it, so use Tiingo there. | Free practice account |
 | **Tiingo** | Forex pairs, metals and index CFDs, live and with history. DegenView keeps the history it downloads on your computer, within the plan's limits. | Free plan |
+| **dxFeed** | US stocks and indices. The public demo has a few US stocks, ETFs and indices; an account of your own has the markets it includes. | Free demo, optional |
 | **CoinMarketCap** | The Fear and Greed and Altcoin Season charts. These work without a key; a key only raises the request limits. | Free Basic plan, optional |
 | **SEC EDGAR** | Earnings dates on US stock charts and company filings in the Financials window. It asks for an email address, which goes to sec.gov and nowhere else. The SEC doesn't check it, so a made-up one works too. | Free, no account |
 | **iCloud Sync** | Watchlists, layouts, drawings, templates, scripts, portfolios and paper-trading accounts, the same on every Mac. API keys are never synced. Shown only on Mac builds that include iCloud Sync. | Free with your Apple Account |
 | **Import from TradingView** | Brings layouts, drawings, watchlists and scripts over from the TradingView app. Shown only when the TradingView app is on this computer. | Free, and you choose what to import first |
 
-Each step has a longer page: see [Data sources & API keys](/markets/data-sources), [Forex](/markets/forex), [US stock events & financials](/markets/us-stocks) and [iCloud Sync](/settings/icloud-sync).
+Each step has a longer page: see [Data sources & API keys](/markets/data-sources), [Forex](/markets/forex), [dxFeed](/markets/dxfeed), [US stock events & financials](/markets/us-stocks) and [iCloud Sync](/settings/icloud-sync).
 
 ![The Alpaca step: what the key gives you and how to get it](/images/getting-started/setup-assistant-alpaca.png)
 
