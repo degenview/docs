@@ -20,7 +20,7 @@ A few exchanges refuse requests from some countries, and the chart shows a warni
 
 ## I cannot add a stock chart
 
-US stocks and ETFs need free Alpaca API keys. Open **Settings ▸ Market Data ▸ Alpaca**, unfold **Use API keys** and enter your **API Key ID** and **Secret Key**. Without keys, the stocks tab says **Set up Alpaca before adding a stock chart.** See [Data sources](/markets/data-sources).
+US stocks and ETFs also come from Yahoo Finance, with no account. Alpaca's need a free Alpaca account: open **Settings ▸ Market Data ▸ Alpaca** and click **Connect with Alpaca**, or unfold **Use API keys** and enter your **API Key ID** and **Secret Key**. Until you do, Alpaca charts say **Connect Alpaca in Settings to use stock charts.** See [Data sources](/markets/data-sources).
 
 ## A forex chart is empty or stops short
 
