@@ -54,6 +54,14 @@ The last price has a label on the price axis and a dotted line across the chart.
 - On Renko, Kagi and the other price-based charts, the switches also cover the dashed line and outlined label of the chart's own last close.
 - A pre market or after hours price keeps its own label and line.
 
+## Indicator values
+
+Each line a Pine script or bundled indicator draws is tagged on the price scale with its last value on screen, in the line's colour. Lines drawn on the price are tagged on the chart's axis, and lines in a pane of their own on that pane's axis. Tags move apart so they do not cover each other or the last price.
+
+A script keeps a line off the scale by leaving `display.price_scale` out of its `display`, for example `plot(x, display = display.all - display.price_scale)`. A hidden line has no tag, and neither does a script on a scale of its own that no axis shows (`scale = scale.none`).
+
+![Indicator values tagged on the price axis and on the RSI and MACD panes](/images/charts/indicator-values-axis.png)
+
 ## Countdown to bar close
 
 Right-click the price axis and turn on **Labels ▸ Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis, or in its place when the label is hidden, and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
