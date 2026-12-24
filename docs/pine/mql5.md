@@ -8,7 +8,7 @@ Pine Studio can open, check and chart MQL5 indicator scripts alongside your Pine
 
 - Click **New Script…**, type a name and choose **MQL5** under **Language**. DegenView saves an `.mq5` file in the **Scripts** folder inside its data folder and opens it in the editor.
 - Or put an `.mq5` file in the **Scripts** folder yourself. It appears in the script picker and in **Chart settings ▸ Scripts**, with an **MQL5** badge.
-- Shared `#include` files are `.mqh` library scripts in the **Scripts** folder. Includes resolve them by file name, and `.mqh` libraries sync with iCloud alongside `.mq5` indicators.
+- In **New Script**, choose **MQL5** and then **Library** to create an `.mqh` include file (the default kind is **Indicator**). Shared `#include` files are `.mqh` library scripts in the **Scripts** folder. Includes resolve them by file name, and `.mqh` libraries sync with iCloud alongside `.mq5` indicators.
 
 MQL5 scripts are indicators only. Expert Advisors, trading calls and MQL4 scripts are refused by the engine with a named error.
 
