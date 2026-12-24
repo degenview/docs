@@ -48,6 +48,21 @@ Any exchange the symbol search lists can be written as a prefix, in any case, an
 
 Inside `request.security`, `syminfo.*` still describes the chart's own symbol, not the one you asked for.
 
+## Open interest
+
+Request the [open interest](/markets/symbol-search#open-interest) of a Binance or Bybit perpetual by adding `_OI` to its symbol:
+
+```pine
+//@version=6
+indicator("Open interest")
+oi = request.security("BINANCE:BTCUSDT.P_OI", timeframe.period, close)
+plot(oi, "Open interest")
+```
+
+On a perpetual's chart, `syminfo.tickerid + "_OI"` follows the chart's symbol. The chart must be at 5 minutes or longer.
+
+![A BTCUSDT perpetual chart with its open interest in a pane below](/images/pine/open-interest.png)
+
 ## Limits
 
 | Limit | Value |
