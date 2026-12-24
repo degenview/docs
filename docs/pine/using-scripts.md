@@ -16,7 +16,9 @@ Pick whichever is nearest:
 
 Save the script and the open charts that run it switch to the new version. Each keeps the inputs and style you set on it. A save with compile errors changes nothing on your charts: they run the last version until you save one without errors.
 
-[Script alerts](/alerts/script-alerts) keep the version they were created with. A change made to the `.pine` file by another program does not reach charts until you save the script in DegenView.
+[Script alerts](/alerts/script-alerts) keep the version they were created with. Saved layouts open with the latest saved version too.
+
+A change made to the `.pine` file by another program does not reach open charts until you save the script in DegenView.
 
 ## The script on the chart
 
