@@ -28,6 +28,12 @@ Save the script, then add it from the [indicator picker](/charts/indicators) or 
 
 Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapped chart objects (`ObjectCreate` lines, rectangles, text, labels, arrows and shapes) draw with the chart's normal panes, legend, styles and snapshots. A script that stops while running leaves its last complete drawing on the chart.
 
+## Compared with MetaTrader 5
+
+![Paired comparison: PairedEmas on EURUSD H1 in MetaTrader 5 on the left and in DegenView on the right](/images/pine/mql5-compare.png)
+
+The same original MQL5 indicator — `PairedEmas`, three exponential moving averages (12, 26 and 50) — on the same EURUSD H1 candles from MetaTrader 5 build 6416 (left) and DegenView reading that terminal's live MetaTrader 5 feed (right). DegenView draws the same Aqua, Orange and Yellow lines over the same bars in its own default dark chart theme.
+
 ## Alerts, MCP and iCloud
 
 Saved script alerts work for MQL5 indicators that call `Alert()`. Create one with **Create Alert** in Pine Studio or from the indicator on a chart, choose the market, timeframe and frequency (**Only once**, **Once per bar**, **Once per bar close** or **Every update**), and optionally webhooks and desktop notifications. `Alert()` messages become the alert text; `.mqh` includes are saved with the alert. Saved MQL5 alerts appear in the Alerts window and history like Pine alerts, and `Alert()` messages also appear in **Logs** while the indicator runs on a chart.
