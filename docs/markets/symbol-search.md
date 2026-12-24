@@ -22,6 +22,8 @@ Every dollar market of the asset (USD, USDT, USDC and the other dollar coins) co
 
 A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is listed right after its spot pair and labelled **Perpetual**.
 
+To find a perpetual's [open interest](#open-interest), end the search in `_OI`, as in `btc_oi`.
+
 - **All, Stocks, Crypto, Forex, Watchlists** (and [**ETFs**](#etfs), [**Indices**](#indices), [**Futures**](#futures-and-currency-pairs) and [**Options**](#options)): the tabs narrow the results. **All** searches crypto, stocks and forex together. **Forex** lists [Tiingo and Oanda](/markets/forex) markets, Yahoo Finance's [currency pairs](#futures-and-currency-pairs), and the currencies and metals of [biquote](/markets/data-sources#biquote). **Watchlists** lists the crypto and stock markets of your [watchlists](/markets/watchlists), grouped by list; type to filter them. Press **Tab** to move between the tabs.
 - **All venues**: choose one exchange to see only its markets.
 - **A check** marks a market that is already on a chart in this tab. A **+** on the highlighted row adds the market as a new chart instead of replacing the current one.
@@ -32,6 +34,17 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian](#canadian-stocks-and-etfs), [Saudi](#saudi-stocks) and [Colombian](#colombian-stocks-and-etfs) listings and [US indices](#indices). The Moscow Exchange lists [Russian shares and ETFs](#russian-shares-and-etfs), also with no setup. See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
+
+## Open interest
+
+The open interest of a Binance or Bybit [perpetual](/markets/data-sources#perpetual-futures) is a market of its own: add `_OI` to the perpetual's symbol, as in `BTCUSDT.P_OI`. Chart it, put it on a [watchlist](/markets/watchlists), or read it from a [Pine script](/pine/language#open-interest) as `BINANCE:BTCUSDT.P_OI`, as on TradingView.
+
+- It is counted in the coin (dollars for Bybit's inverse contracts) and has no volume. You cannot paper trade it.
+- Candles start at 5 minutes. A chart at 1 minute or in seconds has no data.
+- Binance keeps the last 30 days. Bybit has the whole history of the contract.
+- It refreshes every few seconds, though the exchange counts it only every 5 minutes.
+
+Other exchanges' open interest is not available.
 
 ## ETFs
 
