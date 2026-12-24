@@ -12,9 +12,13 @@ Pick whichever is nearest:
 
 ![The Scripts page of chart settings, before any script is saved](/images/charts/settings-scripts.png)
 
-::: warning A chart keeps the source it was added with
-If you edit and save a script later, charts already running it do not change, and nothing tells you they are out of date. Remove the script from the chart and add it again to pick up the new version.
-:::
+## Change a script
+
+Save the script and the open charts that run it switch to the new version. Each keeps the inputs and style you set on it. A save with compile errors changes nothing on your charts: they run the last version until you save one without errors.
+
+[Script alerts](/alerts/script-alerts) keep the version they were created with. Saved layouts open with the latest saved version too.
+
+A change made to the `.pine` file by another program does not reach open charts until you save the script in DegenView.
 
 ## The script on the chart
 

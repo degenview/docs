@@ -62,7 +62,7 @@ Types, enums and methods work the same way. A library's type is written with the
 ## Edit a library
 
 - **Save it.** Scripts that import a library read its last saved version. Unsaved edits in the library's editor are not seen.
-- **Charts keep the version they were added with.** A chart that already runs an indicator uses the library code from when you added it. Remove the indicator and add it again to pick up changes. See [Using scripts on charts](/pine/using-scripts).
+- **Charts follow the save.** A chart running an indicator that imports the library runs it again with the new code. [Script alerts](/alerts/script-alerts) keep the code they were created with. See [Using scripts on charts](/pine/using-scripts).
 - **Renaming a library breaks imports of the old name**, unless the title in its `library("…")` line still matches. Update the `import` lines in the scripts that use it.
 
 ## Libraries in the editor and tools
