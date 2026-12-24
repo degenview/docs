@@ -38,4 +38,4 @@ The [MCP server](/mcp/setup) uses the same script tools for both languages. List
 
 ## Limits
 
-MQL5 support covers custom indicators and a bounded subset of the language. Files, network access, DLL/EX5 imports, resources and blocking system calls are refused. Values that depend on bars before the loaded history (such as `iSAR`, EMA and RSI) can differ near the start of a short chart; the engine's known differences are documented with the engine repository.
+MQL5 support covers custom indicators and a bounded subset of the language. Files, network access, DLL/EX5 imports, resources and blocking system calls are refused. Values that depend on bars before the loaded history (such as `iSAR`, EMA and RSI) can differ near the start of a short chart; load older history to move the warm-up earlier. The engine's known differences are documented with the engine repository.
