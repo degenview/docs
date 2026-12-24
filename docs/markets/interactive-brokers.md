@@ -1,6 +1,6 @@
 # Interactive Brokers
 
-Chart US stocks and ETFs from your own Trader Workstation (TWS) or IB Gateway. They appear in the symbol search like any other market and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts and [alerts](/alerts/price-alerts).
+Chart US stocks, ETFs and their options from your own Trader Workstation (TWS) or IB Gateway. They appear in the symbol search like any other market and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts and [alerts](/alerts/price-alerts).
 
 TWS or IB Gateway runs on the same computer as DegenView and is the one signed in to your Interactive Brokers account, so DegenView stores no key, token or password. It only reads prices and never places orders. To trade, see [Live trading](/trading/live-trading).
 
@@ -26,7 +26,15 @@ If you changed the port in TWS or IB Gateway, enter it under **Port**.
 
 Open the search (**⌘K**, Windows and Linux: **Ctrl+K**) and type a company name or a ticker, such as `apple` or `AAPL`. Interactive Brokers' results are listed under **Stocks** and **ETFs**. To pick it over another provider, type `IBKR:AAPL`. A share class is written with a dot, such as `BRK.B`.
 
-It lists stocks and ETFs on US exchanges, priced in US dollars. Over-the-counter shares, listings outside the US, forex, futures and options are not included.
+It lists stocks and ETFs on US exchanges, priced in US dollars. Over-the-counter shares, listings outside the US, forex and futures are not included.
+
+## Options
+
+Open the search, choose the **Options** tab and pick **Interactive Brokers** in the pull-down, then a stock or ETF. The chain works as described under [Options](/markets/symbol-search#options), with these differences:
+
+- Prices and open interest are shown for the 20 strikes nearest the stock's price. Other strikes are listed without figures and chart the same way.
+- Daily and longer candles are made from 30 minute ones.
+- Expired contracts cannot be charted.
 
 ## Candles and prices
 
