@@ -37,7 +37,7 @@ Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapp
 | Built-in indicator handles | **Supported:** MA, RSI, ATR, MACD, Bollinger Bands, Stochastic, ADX, WPR, DeMarker, CCI, Standard Deviation, Momentum, OBV, Volumes and SAR handles, plus `iCustom` from saved indicators. |
 | Chart objects | **Supported subset:** lines, rectangles, text, labels, arrows and polyline shapes with their common properties. Unmapped objects and properties draw a fallback and report a named warning. |
 | Alerts, logs and MCP | **Supported:** `Print`, `Comment`, `Alert`, saved script alerts, `.mqh` libraries frozen with alerts, and MCP script tools for MQL5. |
-| Dates, strings and math | **Supported:** the documented indicator subset with `D'…'` date literals in both date orders, `TimeCurrent` with an optional `MqlDateTime`, and common string, array and math functions. |
+| Expressions, arrays, dates and math | **Supported:** the documented indicator subset with C-style and `int(x)`/`string(x)` casts, multidimensional arrays (`a[i, j]`), `D'…'` date literals in both date orders, `TimeCurrent` with an optional `MqlDateTime`, C math aliases (`pow`, `log`, …), `MathArctan2` and common string, array and math functions. |
 | Files, network, DLL/EX5 imports, resources, blocking UI, sound and mail | **Refused:** scripts cannot read files, open network connections, import DLLs/EX5, embed resources or block the interface. Sound and mail calls are recognized but fail with a named error if a script calls them. |
 | Expert Advisors, strategies, trading and MQL4 | **Not supported:** MQL5 support is for indicators and libraries only. |
 | Rare built-ins, constants and language corners | **Limited or untested:** unsupported names fail with a named `MQL3…` or `MQL7…` error; if a script relies on one, the message in **Problems** names it. |
@@ -70,4 +70,4 @@ The [MCP server](/mcp/setup) uses the same script tools for both languages. List
 
 ## Limits
 
-MQL5 support covers custom indicators and a bounded subset of the language. Files, network access, DLL/EX5 imports, resources and blocking system calls are refused. An indicator runs over the newest 1,000 bars of the chart; values that depend on bars before that window (such as `iSAR`, EMA and RSI) can differ near its start. The engine's known differences are documented with the engine repository.
+MQL5 support covers custom indicators and a bounded subset of the language. Files, network access, DLL/EX5 imports, resources and blocking system calls are refused. An indicator runs over the newest 1,000 bars of the chart; values that depend on bars before that window (such as `iSAR`, EMA and RSI) can differ near its start. Multi-timeframe handles only get data for the chart's own symbol and timeframe. The engine's known differences are documented with the engine repository.
