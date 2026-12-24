@@ -54,6 +54,12 @@ Coloured plots, histograms, arrows, fills, separate panes, levels and chart obje
 
 ![MetaTrader 5 and DegenView showing a separate-window oscillator with a coloured histogram, signal line and levels](/images/pine/mql5-visual-oscillator.png)
 
+![MetaTrader 5 and DegenView showing the Bollinger Squeeze Advanced oscillator in a separate pane with a coloured histogram and lines](/images/pine/mql5-visual-bollinger-squeeze.png)
+
+![MetaTrader 5 and DegenView showing a red spread label over the chart window](/images/pine/mql5-visual-spread.png)
+
+The public Bollinger Squeeze Advanced indicator draws the same coloured histogram and lines in a separate pane as MetaTrader 5. The public Spread indicator writes a screen-anchored label; DegenView shows its text in the chart window but places it above the newest bar and reads the host's spread, so its position and value can differ from MetaTrader 5.
+
 ## Alerts, MCP and iCloud
 
 Saved script alerts work for MQL5 indicators that call `Alert()`. Create one with **Create Alert** in Pine Studio or from the indicator on a chart, choose the market, timeframe and frequency (**Only once**, **Once per bar**, **Once per bar close** or **Every update**), and optionally webhooks and desktop notifications. `Alert()` messages become the alert text; `.mqh` includes are saved with the alert. Saved MQL5 alerts appear in the Alerts window and history like Pine alerts, and `Alert()` messages also appear in **Logs** while the indicator runs on a chart.
