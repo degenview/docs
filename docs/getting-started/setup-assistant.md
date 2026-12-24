@@ -14,7 +14,7 @@ Closing it any way (Esc, **Set Up Later**, **Not Now** or **Done**) is fine and 
 
 ## The steps
 
-Each step is optional. A step shows what it gives you under **What you get**, then how to get the key, then the same form as its page in Settings.
+Each step is optional. A step shows what it gives you under **What you get**, then how to get the key, then the same form as in Settings.
 
 | Step | What it unlocks | Cost |
 | --- | --- | --- |
@@ -61,4 +61,4 @@ See [Platforms](/reference/platforms) for details.
 - **macOS:** **Help ▸ Setup Assistant…**
 - **All platforms:** **Settings ▸ About**, the **Setup Assistant** row, **Open…**
 
-Anything you skipped can also be set up directly on its Settings page, and **Import from TradingView…** stays available as before: in the **File** menu on macOS, on the toolbar and on a new tab.
+Anything you skipped can also be set up directly in Settings (the data services are cards under **Settings ▸ Market Data**), and **Import from TradingView…** stays available as before: in the **File** menu on macOS, on the toolbar and on a new tab.

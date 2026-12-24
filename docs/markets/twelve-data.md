@@ -7,7 +7,7 @@ DegenView never trades on these symbols. Nothing from Twelve Data appears until 
 ## Set it up
 
 1. Create a Twelve Data account and copy your API key from its dashboard. The **Open Twelve Data's API keys page** button in Settings opens that page.
-2. Open **Settings ▸ Twelve Data** and paste the key into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
+2. Open **Settings ▸ Market Data ▸ Twelve Data** and paste the key into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
 3. Click **Test Connection** to check it. A test counts as one of your plan's requests.
 
 **Remove Key** deletes it. The key is kept in your system's secret storage, such as the macOS Keychain (see [Platforms](/reference/platforms)).

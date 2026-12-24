@@ -8,7 +8,7 @@ TWS or IB Gateway runs on the same computer as DegenView and is the one signed i
 
 1. Start Trader Workstation or IB Gateway and sign in.
 2. In its settings, open **API ▸ Settings** and turn on **Enable ActiveX and Socket Clients**. Leave **Read-Only API** on.
-3. In DegenView, open **Settings ▸ Interactive Brokers** and click **Test Connection**.
+3. In DegenView, open **Settings ▸ Market Data ▸ Interactive Brokers** and click **Test Connection**.
 4. The first time DegenView connects, the program may ask you to accept it.
 
 You normally have nothing to type in Settings. With **Port** empty, DegenView looks on the ports the two programs use:

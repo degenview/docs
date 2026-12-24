@@ -6,7 +6,7 @@ For MetaTrader 5 you need no program of your own: see [MetaTrader 5 prices](/mar
 
 ## Set it up
 
-1. **Settings ▸ Data Sources ▸ Add a source ▸ Add a push source…**
+1. **Settings ▸ Custom Sources ▸ Add a source ▸ Add a push source…**
 2. Name it and choose what it may do. Adding symbols is on; removing symbols and history is off.
 3. Copy the token. DegenView keeps no copy: if you lose it, use **More ▸ New token…**.
 

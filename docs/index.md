@@ -25,7 +25,7 @@ hero:
 
 features:
   - title: Markets in one place
-    details: Search Binance, Bybit, Bitget and BingX spot and perpetual futures, Coinbase, OKX, Kraken, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda, Robinhood, Hyperliquid, CoinGecko, DEXScreener, Yahoo Finance and Alpaca stocks, Moscow Exchange shares, Tiingo and Oanda forex, Polymarket, Kalshi, Deriv synthetic indices, the crypto market caps (`TOTAL`, `BTC.D` and more) and CoinMarketCap indices from one box.
+    details: Search Binance, Bybit, Bitget and BingX spot and perpetual futures, Coinbase, OKX, Kraken, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda, Robinhood, Hyperliquid, CoinGecko, DEXScreener, Yahoo Finance and Alpaca stocks, Moscow Exchange shares, Tiingo and Oanda forex, dxFeed, Polymarket, Kalshi, Deriv synthetic indices, the crypto market caps (`TOTAL`, `BTC.D` and more) and CoinMarketCap indices from one box.
     link: /markets/adding-charts
   - title: Charts you control
     details: 18 chart types, 25 built-in indicators, four price scales, linked charts, templates and one-click snapshots.

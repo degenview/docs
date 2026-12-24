@@ -32,7 +32,7 @@ The permissions come in nine groups:
 | Watchlists | Read, create and edit, delete |
 | Paper Trading | Read, place and change orders, cancel orders, close positions |
 | Portfolio | Read portfolios |
-| Data Sources | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
+| Custom Sources | Read [your own data](/markets/your-own-data), add symbols and values to push sources, ask a source to read again |
 
 An assistant can put another market on the chart you have selected, or on any chart it names, as picking it in the symbol search does. **Undo** brings the previous market back.
 

@@ -48,7 +48,7 @@ An assistant allowed to read markets can also look up a US stock's company data:
 
 It uses the same data as the window, so the same things apply:
 
-- It needs [Alpaca keys](/markets/data-sources#set-up-alpaca-for-stocks) for dividends and splits, and your email address under **Settings ▸ SEC EDGAR** for everything else. Without them the assistant is told which one is missing and where to add it.
+- It needs [Alpaca keys](/markets/data-sources#set-up-alpaca-for-stocks) for dividends and splits, and your email address under **Settings ▸ Market Data ▸ SEC EDGAR** for everything else. Without them the assistant is told which one is missing and where to add it.
 - Only US stocks charted through Alpaca have company data. Asking for a crypto or forex market is refused.
 - A figure that was not reported comes back empty, never as zero. The SEC's figures can trail a company's filings, and the answer says how far they reach.
 - The first look at a company downloads from the SEC and Alpaca and can take several seconds. If something is still loading, the assistant is told to ask again.

@@ -4,13 +4,13 @@ DegenView charts forex from two sources that need your own token or account. New
 
 ## Set up Tiingo
 
-1. Create a free Tiingo account and copy your API token from [tiingo.com/account/api/token](https://www.tiingo.com/account/api/token). The **Get API Key** button in Settings opens that page.
-2. Open **Settings ▸ Tiingo** and paste the token into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
+1. Create a free Tiingo account and copy your API token from [tiingo.com/account/api/token](https://www.tiingo.com/account/api/token). The **Get API Key** button on the card opens that page.
+2. Open **Settings ▸ Market Data ▸ Tiingo** and paste the token into **API Key**. It is saved as you type, and the badge changes to **API key configured**.
 3. Click **Test Connection** to check it. A test counts as one of your plan's requests.
 
 **Remove Key** deletes it. The token is kept in your system's secret storage, such as the macOS Keychain (see [Platforms](/reference/platforms)).
 
-![The Tiingo settings page](/images/settings/tiingo.png)
+![The Tiingo card in Settings](/images/settings/tiingo.png)
 
 You can also set the environment variable `DEGENVIEW_TIINGO_API_KEY` before starting DegenView. It is used only when no token is saved, and the badge in Settings still reads **Not configured**.
 
@@ -65,7 +65,7 @@ Tiingo's price is the middle between bid and ask. It comes from a different feed
 
 ## History kept on your computer
 
-Tiingo's free plan allows **50 requests an hour, 1,000 a day and 1 GB a month**. To stay inside that, DegenView does not ask Tiingo for every chart. It downloads each pair's 30-minute candles once, keeps them in a file on your computer (`candle-archive.sqlite`) and builds every timeframe from them. Live prices then arrive over Tiingo's socket and are added to the saved candles. **Settings ▸ Tiingo** shows where the file is.
+Tiingo's free plan allows **50 requests an hour, 1,000 a day and 1 GB a month**. To stay inside that, DegenView does not ask Tiingo for every chart. It downloads each pair's 30-minute candles once, keeps them in a file on your computer (`candle-archive.sqlite`) and builds every timeframe from them. Live prices then arrive over Tiingo's socket and are added to the saved candles. **Settings ▸ Market Data ▸ Tiingo** shows where the file is.
 
 What gets downloaded:
 
@@ -84,7 +84,7 @@ Without a token, Tiingo charts show a setup message, even for pairs whose histor
 
 ## Download history in the background
 
-**Settings ▸ Tiingo ▸ Download history in the background** is **off by default**. When on, DegenView fills the history of 30 main pairs back to January 2020 while the app is running: the 7 major pairs, the 21 crosses between them, gold and silver.
+**Settings ▸ Market Data ▸ Tiingo ▸ Download history in the background** is **off by default**. When on, DegenView fills the history of 30 main pairs back to January 2020 while the app is running: the 7 major pairs, the 21 crosses between them, gold and silver.
 
 - It takes about **170 MB on disk**, and more than that to download.
 - It works a part at a time and leaves requests free for the charts you open, so filling everything takes many hours.
@@ -94,7 +94,7 @@ You do not need it: charts download what they show either way.
 
 ## History size and deleting it
 
-Under **Price history**, **Settings ▸ Tiingo** shows how much space the saved history takes. **Delete History…** removes the saved candles after you confirm. Charts then download what they show again, and so does the background download if it is on, which spends requests. Deleting does not reset the request count.
+Under **Price history**, **Settings ▸ Market Data ▸ Tiingo** shows how much space the saved history takes. **Delete History…** removes the saved candles after you confirm. Charts then download what they show again, and so does the background download if it is on, which spends requests. Deleting does not reset the request count.
 
 **Settings ▸ Storage ▸ Clear Cache…** does not delete this history, and [iCloud Sync](/settings/icloud-sync) does not sync it.
 
@@ -116,7 +116,7 @@ Oanda serves the same kinds of markets and needs your own Oanda account.
 Oanda's API is only available with accounts from the US, Canada, the UK, Australia, Singapore and Japan, practice accounts included. Oanda's EU and Global Markets accounts don't have it: use Tiingo instead.
 
 1. In Oanda's Account Management, open **Personal Access Tokens** and generate a token.
-2. Open **Settings ▸ Oanda**, choose the **Environment** (**Live** or **Practice**; a token works only where it was made), then enter **Account ID** and **Access Token**.
+2. Open **Settings ▸ Market Data ▸ Oanda**, choose the **Environment** (**Live** or **Practice**; a token works only where it was made), then enter **Account ID** and **Access Token**.
 3. Click **Test Connection**.
 
 Oanda writes a pair with an underscore, for example `OANDA:EUR_USD`. The environment variables `DEGENVIEW_OANDA_ACCOUNT_ID`, `DEGENVIEW_OANDA_ACCESS_TOKEN` and `DEGENVIEW_OANDA_ENVIRONMENT` (`live` or `practice`) are used when nothing is saved.
