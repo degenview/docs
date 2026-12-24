@@ -28,7 +28,7 @@ features:
     details: Search Binance, Bybit, Bitget and BingX spot and perpetual futures, Coinbase, OKX, Kraken, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda, Robinhood, Hyperliquid, CoinGecko, DEXScreener, Yahoo Finance and Alpaca stocks, Moscow Exchange shares, Tiingo and Oanda forex, Polymarket, Kalshi, Deriv synthetic indices, the crypto market caps (`TOTAL`, `BTC.D` and more) and CoinMarketCap indices from one box.
     link: /markets/adding-charts
   - title: Charts you control
-    details: 18 chart types, 25 built-in indicators, four price scales, linked charts, templates and one-click snapshots.
+    details: 18 chart types, 27 built-in indicators, four price scales, linked charts, templates and one-click snapshots.
     link: /charts/charts
   - title: Over 80 drawing tools
     details: Lines, Fibonacci, Gann, patterns, Elliott waves, forecasts, measurers, notes and more, all anchored to time and price.
