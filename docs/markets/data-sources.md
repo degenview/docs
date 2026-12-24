@@ -151,11 +151,25 @@ Binance, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo and H
 
 ## Set up Alpaca for stocks (optional)
 
-Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
+Stocks from Yahoo Finance need nothing. Use Alpaca if you prefer its feed: open **Settings ▸ Market Data ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). You can sign in with your Alpaca account or paste an API key.
 
-1. Open **Settings ▸ Market Data ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). Unfold **Use API keys**: it walks you through **Getting your keys**, creating a free account and generating a key in the API Keys section of the Alpaca dashboard.
-2. Paste **API Key ID** and **Secret Key**. They are saved as you type, and the badge changes to **Keys saved**.
+**Sign in with Alpaca**
+
+1. Click **Connect with Alpaca**. DegenView shows what you are authorizing.
+2. Click **Continue to Alpaca**. Your browser opens Alpaca, where you approve DegenView.
+3. Return to DegenView. The badge says **Signed in**, and stock charts load.
+
+DegenView never sees your Alpaca password. It keeps a sign-in token in the Keychain (Secret Service on Linux, Credential Manager on Windows) and checks that the token works for market data before it saves it. **Sign Out** removes the token from your computer; to take DegenView's access away at Alpaca, remove it under Connected Apps in [Alpaca Connect](https://app.alpaca.markets/connect).
+
+**API keys**
+
+They sit in the **Use API keys** card under the sign-in, closed until you open it. It says **Keys saved** at its right edge when you have saved keys, and holds the steps for getting them, the fields, **Test Connection** and **Remove Keys**.
+
+1. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
+2. Paste **API Key ID** and **Secret Key**. They save as you type, and the badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
+
+You can use both. While you are signed in, the sign-in is used and your saved keys stay as they are. Sign out and the keys are used again. Dividends and splits on a stock chart use the same login: the sign-in while you are signed in, otherwise your keys.
 
 ![The Alpaca card in Settings](/images/settings/alpaca.png)
 
