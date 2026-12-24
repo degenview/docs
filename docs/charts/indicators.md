@@ -75,7 +75,7 @@ Hover a row for its buttons:
 
 Click a row, or one of the indicator's lines on the chart, to select the indicator, and double-click the row to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
 
-The small arrow under the price chart's rows folds the whole legend away, on every pane. Folded, it shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow, and the panes' rows stay visible.
+The small arrow under the price chart's rows folds those rows away. Each pane below keeps its row, so you can still tell what it shows. Folded, the arrow shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow.
 
 You can also remove an indicator where it is drawn: middle click one of its lines, marks, labels or columns, on the price chart or in its own pane. Backgrounds, shaded areas between lines and tables do not count, a drawing on top is deleted first, and a line hidden behind a candle cannot be reached there. ⌘Z (Ctrl+Z on Windows and Linux) brings the indicator back.
 
