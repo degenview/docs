@@ -200,7 +200,7 @@ A watchlist imports one as `VCI:VN30F1M`.
 
 ## Options
 
-Yahoo Finance and Alpaca list options on US stocks and ETFs. Yahoo Finance needs no key; Alpaca needs [your keys](/markets/data-sources#set-up-alpaca-for-stocks-optional). Open the search and choose the **Options** tab.
+Yahoo Finance, Alpaca and [Interactive Brokers](/markets/interactive-brokers#options) list options on US stocks and ETFs. Yahoo Finance needs no key; Alpaca needs [your keys](/markets/data-sources#set-up-alpaca-for-stocks-optional); Interactive Brokers needs its program running. Open the search and choose the **Options** tab.
 
 1. Pick a stock or ETF: one of the popular rows, or type a ticker or company name. **Return** shows its options. The row you pick says which source the options come from: the popular rows are Yahoo Finance's unless you choose Alpaca in the pull-down at the right of the tabs.
 2. The pull-down at the right of the tabs sets the **expiry date**; each date says how long is left, and the bar above the table says it for the date on screen ("Expires in 5 days"). The table lists one row per strike, the **Calls** at the left of the strike and the **Puts** at the right. Type a number to filter the strikes. The shaded halves are in the money, and a line across the table marks the stock's price.
@@ -216,7 +216,7 @@ The **IV** shown is the one the middle of the bid and ask implies, the same mode
 
 A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
 
-- **Prices are delayed** and [marked](#delayed-prices) as 15 minutes late.
+- **Prices from Yahoo Finance and Alpaca are delayed** and [marked](#delayed-prices) as 15 minutes late. Those from Interactive Brokers are as late as its shares: real-time with a market data subscription, delayed otherwise.
 - From Yahoo Finance, intraday candles reach back about 30 days and daily candles to the contract's first trade. Alpaca's option history starts in February 2024. A contract that rarely trades has gaps, and may have no intraday candles at all.
 - A [paper account](/trading/paper-trading) trades whole contracts of 100 shares. It does not settle a position when the contract expires, so close it yourself.
 - A contract cannot be added to a [portfolio](/portfolio/transactions), and has no company events or pre and post market price.
