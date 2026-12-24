@@ -34,6 +34,12 @@ Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapp
 
 The same original MQL5 indicator — `PairedEmas`, three exponential moving averages (12, 26 and 50) — on the same EURUSD H1 candles from MetaTrader 5 build 6416 (left) and DegenView reading that terminal's live MetaTrader 5 feed (right). DegenView draws the same Aqua, Orange and Yellow lines over the same bars in its own default dark chart theme.
 
+Coloured plots, histograms, arrows, fills, separate panes, levels and chart objects draw in the same colours on the same bars as MetaTrader 5. The pairs below compare an indicator with a coloured trend line, buy and sell arrows and chart objects (rectangle, trend line, horizontal line and text), and a separate-window oscillator with a coloured histogram, signal line and levels.
+
+![MetaTrader 5 and DegenView showing a coloured trend line, arrows and chart objects on EURUSD H1](/images/pine/mql5-visual-suite.png)
+
+![MetaTrader 5 and DegenView showing a separate-window oscillator with a coloured histogram, signal line and levels](/images/pine/mql5-visual-oscillator.png)
+
 ## Alerts, MCP and iCloud
 
 Saved script alerts work for MQL5 indicators that call `Alert()`. Create one with **Create Alert** in Pine Studio or from the indicator on a chart, choose the market, timeframe and frequency (**Only once**, **Once per bar**, **Once per bar close** or **Every update**), and optionally webhooks and desktop notifications. `Alert()` messages become the alert text; `.mqh` includes are saved with the alert. Saved MQL5 alerts appear in the Alerts window and history like Pine alerts, and `Alert()` messages also appear in **Logs** while the indicator runs on a chart.
