@@ -2,9 +2,9 @@
 
 Bring your own numbers into DegenView and chart them like any market: a spreadsheet export, a web API, a live feed, a database or values your own program sends. Each series becomes a symbol such as `CUSTOM:MY_FUND`. Search for it, put it in a watchlist, [compare](/charts/compare) it with Bitcoin, read it from [Pine](#in-pine-scripts) or set an [alert](#alerts) on it.
 
-Everything is set up under **Settings ▸ Data Sources**. With no sources yet the page shows one card for each kind of source; once there is one, **Add a source** offers the same kinds. Your data stays on this computer: it is not uploaded and not synced with iCloud. A custom symbol can never be traded.
+Everything is set up under **Settings ▸ Custom Sources**. With no sources yet the page shows one card for each kind of source; once there is one, **Add a source** offers the same kinds. Your data stays on this computer: it is not uploaded and not synced with iCloud. A custom symbol can never be traded.
 
-![The Data Sources page with three file sources](/images/markets/own-data-sources.png)
+![The Custom Sources page with three file sources](/images/markets/own-data-sources.png)
 
 ## Chart a file
 
@@ -64,7 +64,7 @@ Some servers close a connection when the client says nothing for a while (dxFeed
 
 Some servers only take a subscription after they have accepted your sign-in, and refuse one sent earlier. Under **Advanced options**, type the message the server sends when it is ready, as a JSON Pointer and a value such as `/state=AUTHORIZED`, in **Reply to wait for**, and put the messages that must wait in **Messages to send after that reply**. The messages in the main box go as soon as the connection opens, the others once that reply has come. Leave both empty to send everything at once.
 
-For dxFeed there is a ready-made card, **Add dxFeed…**: see [dxFeed candles](/markets/dxfeed).
+dxFeed needs no source of your own: it is a [market source](/markets/dxfeed).
 
 ## Chart a database
 

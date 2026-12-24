@@ -48,7 +48,7 @@ MetaTrader stamps every candle with the broker's own time. DegenView works it ou
 
 Here the **DegenView MT5 Bridge** Expert Advisor runs inside the terminal and sends its candles to a [push source](/markets/push-data).
 
-1. In DegenView, open **Settings ▸ Data Sources ▸ Add a source ▸ Add a push source…**, give it a name and press **Add**. Copy the token; it is shown once.
+1. In DegenView, open **Settings ▸ Custom Sources ▸ Add a source ▸ Add a push source…**, give it a name and press **Add**. Copy the token; it is shown once.
 2. Download `DegenViewBridge.mq5` from the [MT5 Bridge repository](https://github.com/degenview/mt5-bridge/tree/main/mql5), copy it into MetaTrader's `Experts` folder and press F7 in MetaEditor to compile it.
 3. In MetaTrader, open **Tools ▸ Options ▸ Expert Advisors** and allow **WebRequest** for the address the push source shows, such as `http://127.0.0.1:8766`.
 4. Drag the Expert Advisor onto a chart, paste the token and set your broker's clock.

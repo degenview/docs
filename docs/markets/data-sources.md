@@ -1,8 +1,10 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. The services that need a key or a switch are cards on one page, **Settings ▸ Market Data**: click a card to unfold it. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 To chart data of your own (files, web APIs, live streams, databases, or values your programs send), see [Your own data](/markets/your-own-data).
+
+![The Market Data page in Settings](/images/settings/market-data.png)
 
 ## Providers
 
@@ -31,6 +33,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **Moscow Exchange** | Stocks | Shares, depositary receipts and ETFs of the main board, priced in roubles, no key. 15 minutes late and marked as delayed. Candles come in 1m, 10m, 1h, 1D, 1W, 1M and 3M and fold into the rest. No live stream: a chart refreshes about every 20 seconds. Indices, bonds and futures are not included. See [Russian shares and ETFs](/markets/symbol-search#russian-shares-and-etfs). |
 | **Tiingo** | Forex | Currency pairs, metals, oil and index CFDs on the free plan. Needs a token. 30m and longer, no volume. See [Forex](/markets/forex). |
 | **Twelve Data** | Stocks, ETFs, Forex, Crypto | US stocks and ETFs, currency pairs, metals and coins. Needs an API key; the free plan is enough. Candles are polled within the plan's limits. Volume for stocks only. See [Twelve Data](/markets/twelve-data). |
+| **dxFeed** | Stocks, ETFs, Indices, Forex, Crypto, Futures | Off until turned on. A free public demo about 15 minutes late, or your own account. See [dxFeed](/markets/dxfeed). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account from the US, Canada, the UK, Australia, Singapore or Japan; EU and Global Markets accounts don't have the API. See [Forex](/markets/forex#oanda). |
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
 | **Deriv** | Indices | Deriv's synthetic indices (Volatility, Boom, Crash, Jump, Step, Range Break, Bull and Bear, and the baskets), no key or account. Live candles and prices. No volume. About a year of history. See [Deriv synthetic indices](#deriv). |
@@ -39,7 +42,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **CRYPTOCAP** | Indices | The [crypto market caps](/markets/symbol-search#crypto-market-caps) `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D`, from CoinMarketCap's website data: no key, not an official feed. Candles from 5m up, no volume, no older history to scroll back to, and a chart refreshes slowly. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Interactive Brokers, the Moscow Exchange, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Interactive Brokers, the Moscow Exchange, dxFeed, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -82,7 +85,7 @@ The crypto markets of [Bitpanda Fusion](https://www.bitpanda.com), written `BTC-
 
 1. Sign in to Bitpanda and open [API keys](https://app.bitpanda.com/my-account/apikey?tab=Fusion) in your account settings.
 2. On the **Fusion** tab, create a key with the **Read** scope. A Bitpanda Public API key does not work.
-3. Open **Settings ▸ Bitpanda** and paste it into **API Key**. It is saved as you type. **Test Connection** checks it.
+3. Open **Settings ▸ Market Data ▸ Bitpanda** and paste it into **API Key**. It is saved as you type. **Test Connection** checks it.
 
 What to know:
 
@@ -144,17 +147,17 @@ What to know:
 
 ## How fresh is the data
 
-Binance, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. In newer builds Bitstamp streams trades to charts and watchlists. Coinbase, OKX, Kraken, Bybit (spot), Bitget, KuCoin, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Deriv streams candles to charts and prices to watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
+Binance, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. In newer builds Bitstamp streams trades to charts and watchlists. Coinbase, OKX, Kraken, Bybit (spot), Bitget, KuCoin, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Deriv streams candles to charts and prices to watchlists. dxFeed streams candles to charts and prices to watchlists. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
 ## Set up Alpaca for stocks (optional)
 
 Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
 
-1. Open **Settings ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
-2. Paste **API Key ID** and **Secret Key**, then click **Save**. The badge changes to **Keys saved**.
+1. Open **Settings ▸ Market Data ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). Unfold **Use API keys**: it walks you through **Getting your keys**, creating a free account and generating a key in the API Keys section of the Alpaca dashboard.
+2. Paste **API Key ID** and **Secret Key**. They are saved as you type, and the badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
 
-![The Alpaca settings page](/images/settings/alpaca.png)
+![The Alpaca card in Settings](/images/settings/alpaca.png)
 
 Without keys, Alpaca's results in the **Stocks** section say **Set up Alpaca before adding a stock chart.** and offers **Open Settings**.
 
@@ -168,9 +171,9 @@ Earnings, statements and filings of US companies come from the SEC. See [US stoc
 
 ## CoinMarketCap key (optional)
 
-**Settings ▸ CoinMarketCap** works in **Public API mode** without a key. A key only raises rate limits. **Test Connection** checks it.
+**Settings ▸ Market Data ▸ CoinMarketCap** works in **Public API mode** without a key. A key only raises rate limits. **Test Connection** checks it.
 
-![The CoinMarketCap settings page](/images/settings/cmc.png)
+![The CoinMarketCap card in Settings](/images/settings/cmc.png)
 
 ::: info Where keys are stored
 On macOS keys go to the Keychain, on Linux to the Secret Service, and on Windows to Windows Credential Manager. You can also set the environment variables `DEGENVIEW_ALPACA_KEY_ID`, `DEGENVIEW_ALPACA_SECRET_KEY`, `DEGENVIEW_CMC_API_KEY`, `DEGENVIEW_BITPANDA_API_KEY` and `DEGENVIEW_TIINGO_API_KEY` before starting DegenView; they are used when nothing is saved. See [Platforms](/reference/platforms).

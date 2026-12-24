@@ -1,30 +1,54 @@
-# dxFeed candles
+# dxFeed
 
-Chart candles from dxFeed, a market data provider, in DegenView: US stocks and ETFs from its free public demo, or anything your own dxFeed account includes. Each symbol becomes a series such as `CUSTOM:DX_SPY` that you can put on a chart, in a [watchlist](/markets/watchlists), in a [Pine](/pine/overview) script, in an [alert](/alerts/price-alerts) or in [replay](/trading/replay).
+dxFeed is a market data provider. Turn it on and DegenView searches and charts its markets like any other: they appear in the symbol search with the dxFeed logo and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts, [comparisons](/charts/compare) and [replay](/trading/replay). Use its free public demo, or your own dxFeed account.
 
-DegenView never trades on these symbols.
+DegenView never trades on these symbols. Nothing from dxFeed appears until you turn it on.
 
-## Add it
+## Turn it on
 
-Open **Settings ▸ Data Sources ▸ Add a source ▸ Add dxFeed…**.
+Use the **dxFeed** step of the [Setup Assistant](/getting-started/setup-assistant), or Settings:
 
-![The Add dxFeed sheet](/images/markets/dxfeed-sheet.png)
+1. Open **Settings ▸ Market Data** and unfold the **dxFeed** card.
+2. Turn on **Use dxFeed**.
+3. Choose **Public demo**, or **My account**.
 
-1. Choose **Public demo**, or **My account** and type the **WebSocket address** and **Token** from your dxFeed welcome letter. The token is kept in the system's password storage.
-2. Type the **Symbols**, separated by commas or spaces, as dxFeed writes them: `SPY, AAPL`, or `/ES:XCME` for a future. A symbol dxFeed does not know shows nothing.
-3. Pick the **Candle length**: 1m, 5m, 15m, 1h or 1D.
-4. Pick the **Hours of the market**, which says where a day starts and ends on the chart.
-5. Leave **Days of history** empty for the usual for that length, or type how far back to start.
-6. Press **Add**.
+The card's badge reads **On** once dxFeed is ready. With **My account** it reads **Not configured** until an address and a token are saved.
 
-The public demo has US stocks and ETFs, about 15 minutes late, and needs no account.
+![The dxFeed card in Settings](/images/settings/dxfeed.png)
 
-With **My account**, DegenView sends the token first and asks for your symbols only once dxFeed has accepted it, as providers built on dxFeed such as Tastytrade require. Live candles reach the chart within a tenth of a second of dxFeed sending them.
+For **My account**, type the **WebSocket address** (it starts with `wss://`) and the **Token** from your dxFeed welcome letter. The address saves as you type, the token when you leave its field. The token is kept in your system's password storage (see [Platforms](/reference/platforms)); leaving the field empty keeps the saved one. If it cannot be saved, the card says why.
 
-## What you get
+Switching dxFeed off, or changing between the demo and your account, applies to open charts at once.
 
-Each symbol is a series named `DX_` and the symbol, with anything but letters and digits turned into `_`: `BRK.B` is `CUSTOM:DX_BRK_B`. History arrives first, then live candles as they form. A source holds one candle length, and a symbol can be in only one source.
+## The public demo
 
-DegenView must be open to receive candles. After a lost connection it connects again and asks for the history once more, so nothing is stored twice.
+The demo needs no account. It has a few US stocks, ETFs and indices, about 15 minutes late. It answers no forex or futures candles.
 
-The source is an ordinary [stream](/markets/your-own-data), so it appears in **Settings ▸ Data Sources**, where you can look at it, change it, turn it off or remove it.
+Because its prices are late, [price alerts](/alerts/price-alerts) and [paper trading](/trading/paper-trading) do not act on them.
+
+## Find a market
+
+Open the search (**⌘K**, Windows and Linux: **Ctrl+K**) and type a name or a ticker, such as `apple` or `SPY`. dxFeed's markets are listed in the tab of their kind: **Stocks**, **ETFs**, **Indices**, **Forex**, **Crypto** or **Futures**.
+
+![dxFeed results in the symbol search](/images/markets/dxfeed-search.png)
+
+To search dxFeed alone, put `DXFEED:` before the symbol. Symbols are written as dxFeed writes them: `AAPL`, `SPX`, `BTC/USD:CXDXF`, or `/ES:XCME` for a future. A symbol the search list does not have is found when you type it exactly, if your connection serves it. A watchlist [import](/markets/watchlists#import-format) takes the same form.
+
+## Charts and prices
+
+- **Timeframes:** minutes, hours and days, and longer lengths made from them. History goes back about 8,000 candles of a length.
+- **Live:** a chart's forming candle and watchlist prices stream.
+- **Hours:** stocks and ETFs follow the New York session, regular hours only. An index's intraday candles start on the clock hour.
+- **Countdown:** the time to the candle's close is hidden while the market is shut.
+
+## If it shows nothing
+
+- **Turn on dxFeed in Settings to use its charts.** The **Use dxFeed** switch is off.
+- **Add your dxFeed address and token in Settings.** **My account** is chosen, and the address or the token is missing.
+- **dxFeed refused your token. Check it in Settings.** Enter the token from your dxFeed welcome letter again.
+- **dxFeed could not be reached.** Check the address and your connection (see [Network and proxy](/settings/network)).
+- **No data.** dxFeed says nothing about a symbol it does not know, or about data your connection does not include.
+
+## Sources added as your own data
+
+A dxFeed source in [**Custom Sources**](/markets/your-own-data), with symbols such as `CUSTOM:DX_SPY`, works as an ordinary [stream](/markets/your-own-data#chart-a-live-stream): change it or remove it there.
