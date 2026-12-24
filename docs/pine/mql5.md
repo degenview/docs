@@ -28,6 +28,20 @@ Save the script, then add it from the [indicator picker](/charts/indicators) or 
 
 Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapped chart objects (`ObjectCreate` lines, rectangles, text, labels, arrows and shapes) draw with the chart's normal panes, legend, styles and snapshots. A script that stops while running leaves its last complete drawing on the chart.
 
+## What MQL5 supports
+
+| Area | Support |
+| --- | --- |
+| MQL5 indicators and libraries | **Supported:** `.mq5` indicators and `.mqh` include libraries, `OnInit`/`OnCalculate`/`OnDeinit`, timers and chart events. `.mq5` files saved as UTF-8 or UTF-16 with a byte-order mark are read. |
+| Inputs, buffers and plots | **Supported:** declared inputs and groups, buffers, plots and levels, colors, arrows, fills, candles, separate panes, styles and snapshots. |
+| Built-in indicator handles | **Supported:** MA, RSI, ATR, MACD, Bollinger Bands, Stochastic, ADX, WPR, DeMarker, CCI, Standard Deviation, Momentum, OBV, Volumes and SAR handles, plus `iCustom` from saved indicators. |
+| Chart objects | **Supported subset:** lines, rectangles, text, labels, arrows and polyline shapes with their common properties. Unmapped objects and properties draw a fallback and report a named warning. |
+| Alerts, logs and MCP | **Supported:** `Print`, `Comment`, `Alert`, saved script alerts, `.mqh` libraries frozen with alerts, and MCP script tools for MQL5. |
+| Dates, strings and math | **Supported:** the documented indicator subset with `D'…'` date literals in both date orders, `TimeCurrent` with an optional `MqlDateTime`, and common string, array and math functions. |
+| Files, network, DLL/EX5 imports, resources, blocking UI, sound and mail | **Refused:** scripts cannot read files, open network connections, import DLLs/EX5, embed resources or block the interface. Sound and mail calls are recognized but fail with a named error if a script calls them. |
+| Expert Advisors, strategies, trading and MQL4 | **Not supported:** MQL5 support is for indicators and libraries only. |
+| Rare built-ins, constants and language corners | **Limited or untested:** unsupported names fail with a named `MQL3…` or `MQL7…` error; if a script relies on one, the message in **Problems** names it. |
+
 ## Compared with MetaTrader 5
 
 ![Paired comparison: PairedEmas on EURUSD H1 in MetaTrader 5 on the left and in DegenView on the right](/images/pine/mql5-compare.png)
