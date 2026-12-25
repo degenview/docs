@@ -94,7 +94,8 @@ The **Nifty 50** (`^NSEI`) and **Nifty Bank** (`^NSEBANK`) are under **Indian in
 
 - Prices are in Indian rupees.
 - The exchange trades on weekdays from 09:15 to 15:30 in Mumbai. A price reads as live only in those hours. The exchange's holidays are not taken into account.
-- Candles come in 1m, 5m, 15m, 30m, 1h and 1D; other lengths are built from them. Intraday candles start at the 09:15 open, so the last hourly one covers a quarter hour.
+- Candles come in 1m, 5m, 15m, 30m and 1D, and 1h for the two indices; other lengths are built from them. Intraday candles start at the 09:15 open, so the last hourly one covers a quarter hour.
+- A share's hourly candles reach back about 59 days, the indices' about two years.
 - The indices have no volume.
 - There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold these shares yet, because it cannot convert rupees.
 - Shares listed only on the Bombay Stock Exchange (`.BO`) and other Indian indices cannot be charted.
