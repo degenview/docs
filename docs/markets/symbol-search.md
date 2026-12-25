@@ -86,6 +86,19 @@ Yahoo Finance lists shares and ETFs on the Colombian exchange (Bolsa de Valores 
 - Candles come in 1m, 5m, 15m, 30m and 1D; other lengths are built from them. Candles of 2, 3 or 4 hours are cut from midnight in Bogotá, not from the open.
 - There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold them yet, because it cannot convert Colombian pesos.
 
+## Indian stocks and indices
+
+Yahoo Finance lists shares and ETFs on the National Stock Exchange of India under the suffix `.NS`, with no key: for example `RELIANCE.NS`, `TCS.NS`, `HDFCBANK.NS` or `M&M.NS`. Search by company name or ticker, or type `NSE:RELIANCE` as TradingView writes it.
+
+The **Nifty 50** (`^NSEI`) and **Nifty Bank** (`^NSEBANK`) are under **Indian indices** on the **Indices** tab. `NIFTY`, `BANKNIFTY`, `NSE:NIFTY` and `NSE:BANKNIFTY` find them too.
+
+- Prices are in Indian rupees.
+- The exchange trades on weekdays from 09:15 to 15:30 in Mumbai. A price reads as live only in those hours. The exchange's holidays are not taken into account.
+- Candles come in 1m, 5m, 15m, 30m, 1h and 1D; other lengths are built from them. Intraday candles start at the 09:15 open, so the last hourly one covers a quarter hour.
+- The indices have no volume.
+- There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold these shares yet, because it cannot convert rupees.
+- Shares listed only on the Bombay Stock Exchange (`.BO`) and other Indian indices cannot be charted.
+
 ## Russian shares and ETFs
 
 The Moscow Exchange (MOEX) lists the shares, depositary receipts and ETFs of its main board, with no key. They are under **Stocks**, **ETFs** and **All**, grouped as **Moscow Exchange**. Search by ticker or by company name, in Latin or Russian letters: `sber`, `gazprom` or `Сбербанк`. A watchlist imports one as `MOEX:SBER`.
@@ -125,7 +138,7 @@ An index is a number, not something you own:
 - It cannot be added to a [portfolio](/portfolio/transactions).
 - It has no company events, financials or pre and post market price.
 - Where there is no volume, **Volume Bars** and **Volume candles** are unavailable.
-- Candles cover 09:30 to 16:00 New York, except for the VIX. Other Cboe indices such as `^VIX9D` and `^VXN`, Treasury yields and indices outside the US cannot be charted.
+- Candles cover 09:30 to 16:00 New York, except for the VIX. Other Cboe indices such as `^VIX9D` and `^VXN`, Treasury yields and other indices outside the US, apart from the [Indian ones](#indian-stocks-and-indices), cannot be charted.
 
 A watchlist imports one as `YAHOO:^GSPC`.
 
