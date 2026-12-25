@@ -59,7 +59,7 @@ Coloured plots, histograms, arrows, fills, separate panes, levels and chart obje
 
 ![MetaTrader 5 and DegenView showing a red spread label over the chart window](/images/pine/mql5-visual-spread.png)
 
-The public Bollinger Squeeze Advanced indicator draws the same coloured histogram and lines in a separate pane as MetaTrader 5. The public Spread indicator writes a screen-anchored label; DegenView shows its text in the chart window but places it above the newest bar and reads the host's spread, so its position and value can differ from MetaTrader 5.
+The public Bollinger Squeeze Advanced indicator draws the same coloured histogram and lines in a separate pane as MetaTrader 5. The public Spread indicator writes a corner-anchored label using its corner, anchor and pixel distances; DegenView draws it in the same chart corner and font colour, while the value follows the host feed's spread, so the number can differ from MetaTrader 5.
 
 ## Alerts, MCP and iCloud
 
