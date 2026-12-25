@@ -41,7 +41,7 @@ The open interest of a Binance or Bybit [perpetual](/markets/data-sources#perpet
 
 - It is counted in the coin (dollars for Bybit's inverse contracts) and has no volume. You cannot paper trade it.
 - Candles start at 5 minutes. A chart at 1 minute or in seconds has no data.
-- Binance keeps the last 30 days. Bybit has the whole history of the contract.
+- Both exchanges go back years. Binance's history older than 30 days loads as you scroll back, a few months at a time, and is then kept on your computer. BTCUSDT starts in September 2020.
 - It refreshes every few seconds. Bybit's figure counts both sides of each contract, as on TradingView.
 - The exchanges keep one past reading every 5 minutes, so earlier 5-minute candles have no wicks.
 
