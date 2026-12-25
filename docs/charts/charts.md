@@ -104,7 +104,7 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 - Point at a session in the menu to see its hours.
 - Yahoo reports no volume outside regular hours, and has no night.
 - A compared market follows the chart's hours. One with no night, such as a Yahoo stock on a **24 hours** chart, shows its pre-market and after-hours.
-- On Alpaca's free plan, bars outside regular hours are 15 minutes late.
+- On Alpaca's free plan, bars outside regular hours are 15 minutes late. With its paid Algo Trader Plus plan they are real-time, except possibly the night of **24 hours**.
 - The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
 - A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
 - A [script alert](/alerts/script-alerts) keeps its own session. To monitor different trading hours, edit the alert in the Alerts window.
