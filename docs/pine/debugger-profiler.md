@@ -1,6 +1,6 @@
 # Debugger and profiler
 
-The debugger lets you stop a script on a line and look at its values. The profiler shows which lines take the most time. Both work on the script open in Pine Studio and use the preview chart's candles.
+The debugger lets you stop a script on a line and look at its values. The profiler shows which lines take the most time. Both work on Pine and MQL5 scripts open in Pine Studio and use the preview chart's candles.
 
 ![The debugger paused on a breakpoint, with variables listed under the editor (example script)](/images/pine/debugger.png)
 
@@ -14,6 +14,8 @@ The debugger lets you stop a script on a line and look at its values. The profil
 The panel has sections for **Variables**, **Watches**, **Call Stack**, **Breakpoints** and a **Console**, where you can type an expression and see its value while the script is stopped. To watch a value, type an expression such as `close - open` into **Watches**, or right-click a variable and choose **Add to Watches**.
 
 The debugger runs on a frozen copy of the preview's candles (up to 500), so new prices do not reach it. If you edit the script, restart the session to run the new text. Library functions are stepped over, not into.
+
+For an MQL5 script, watch and condition expressions use MQL5 syntax (`i == 5`, `close[i] > open[i]`), and the debugger runs `OnInit` and one `OnCalculate` pass over the preview's bars. MQL5 has no bar context strip, **Stop at bar** or **Step bar**; the profiler reports the whole `OnCalculate` pass with the same line marks and **Profile** tab.
 
 ### Breakpoint options
 

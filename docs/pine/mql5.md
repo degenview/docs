@@ -20,7 +20,7 @@ Open **Problems** to see compiler and runtime diagnostics with their line and co
 
 The **Inputs** tab shows the script's declared `input` and `sinput` values, grouped by `input group`. **Settings…** on a chart script opens the same inputs and its plot styles. **Logs** shows `Print`, `Comment` and `Alert` messages.
 
-The [debugger and profiler](/pine/debugger-profiler) are not available for MQL5 scripts. Pine Studio disables those controls and explains why; use **Problems** and **Logs** instead.
+The [debugger and profiler](/pine/debugger-profiler) work for MQL5 indicator scripts too. Set a breakpoint in the gutter, run the preview debugger to inspect variables, watches and the call stack, or turn on the profiler to see which lines take the time. MQL5 runs the whole series in one `OnCalculate` pass, so there is no **Stop at bar** or **Step bar** control and no bar context strip; use statement breakpoints and conditions on your loop index instead. Profile progress is shown while that single pass runs.
 
 ## Put it on a chart
 
@@ -37,6 +37,7 @@ Plots, colour plots, histograms, sections, arrows, bars, candles, fills and mapp
 | Built-in indicator handles | **Supported:** MA, RSI, ATR, MACD, Bollinger Bands, Stochastic, ADX, WPR, DeMarker, CCI, Standard Deviation, Momentum, OBV, Volumes and SAR handles, plus `iCustom` from saved indicators. |
 | Chart objects | **Supported subset:** lines, rectangles, text, corner-anchored pixel labels (`OBJ_LABEL`, including corner, anchor, distance, font size and font family), arrows and polyline shapes with their common properties. Unmapped objects and properties draw a fallback and report a named warning. |
 | Alerts, logs and MCP | **Supported:** `Print`, `Comment`, `Alert`, saved script alerts, `.mqh` libraries frozen with alerts, and MCP script tools for MQL5. |
+| Debugger and profiler | **Supported:** breakpoints, conditions, logpoints, hit counts, stepping, call stack, variables, expansion, watches, console evaluation, runtime-error stops and statement-level profiles using the preview chart's bars, declared inputs and `.mqh` includes. |
 | Expressions, arrays, dates and math | **Supported:** the documented indicator subset with C-style and `int(x)`/`string(x)` casts, multidimensional arrays (`a[i, j]`), `D'…'` date literals in both date orders, `TimeCurrent` with an optional `MqlDateTime`, C math aliases (`pow`, `log`, …), `MathArctan2` and common string, array and math functions. |
 | Multi-timeframe indicators | **Supported on charts and saved alerts:** standard `PERIOD_*` timeframes referenced by a script are fetched for the chart's or saved alert's own market. Other symbols' series are not fetched. |
 | Files, network, DLL/EX5 imports, resources, blocking UI, sound and mail | **Refused:** scripts cannot read files, open network connections, import DLLs/EX5, embed resources or block the interface. Sound and mail calls are recognized but fail with a named error if a script calls them. |
