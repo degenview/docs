@@ -69,6 +69,18 @@ An assistant allowed to read markets can read CoinMarketCap's Crypto Fear & Gree
 
 No new permission is needed: it is part of **Markets**.
 
+## Long and short positions
+
+An assistant allowed to draw can put a [**Long position** or **Short position**](/drawings/patterns-forecasting#positions-and-forecasts) on a chart, the same tool you draw by hand, for example to show the trade it suggests. It gives the entry and when the position starts, the target and when it ends, and the stop. It can also give the account and the amount risked, which set the quantity in the stats, and have the stats shown without selecting the position.
+
+![A long and a short position drawn by an assistant on BTCUSDT](/images/mcp/positions.png)
+
+- Later it can move the stop, for example to trail it behind the price, or change the account and the risk. The quantity follows.
+- A position whose levels are on the wrong side is refused: a long needs its stop below the entry and its target above, a short the other way round. So is one that ends before it starts.
+- Drawing a position places no order. To trade, use [Paper trading](/trading/paper-trading).
+
+It needs the **Draw on charts and edit drawings** permission, like any other drawing.
+
 ## Working with Pine scripts
 
 Every Pine tool identifies a script by its **script ID**, not by its name, because two scripts can share a name. An assistant gets the ID from the script list, which also shows each script's name. You can simply tell it a script's name: it can ask the list for scripts whose name contains that text and pick the match. If two scripts match, a good assistant asks you which one you mean.
