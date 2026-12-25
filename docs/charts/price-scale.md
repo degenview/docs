@@ -65,7 +65,7 @@ It counts on crypto, currency pairs, futures and US and Toronto shares, ETFs and
 - With the extended, 24 hour or 23 hour [session](/charts/charts#extended-and-overnight-hours) chosen, the countdown follows those hours: it runs in the pre market and after hours, and the night where the provider has one.
 - It is hidden while the market is shut: outside the session, at weekends and on holidays.
 
-It is also hidden on Renko, Kagi, Line Break, Point & Figure and Range charts, whose bars close on price moves, in replay, and on markets whose hours the app does not keep (European, Saudi, Colombian, Vietnamese and Russian shares), options and formulas of shares.
+It is also hidden on Renko, Kagi, Line Break, Point & Figure and Range charts, whose bars close on price moves, in replay, and on markets whose hours the app does not keep (European, Saudi, Colombian, Indian, Vietnamese and Russian shares), options and formulas of shares.
 
 ## Good to know
 
