@@ -175,7 +175,7 @@ Yahoo Finance charts these with no key. The **Futures** tab lists the futures, i
 | Grains | `ZC=F` corn, `ZW=F` Chicago wheat, `KE=F` KC wheat, `ZS=F` soybeans, `ZM=F` soybean meal, `ZL=F` soybean oil | Sunday to Friday, 20:00 to 08:45 and 09:30 to 14:20 |
 | Currency pairs | All 28 pairs of USD, EUR, GBP, JPY, CHF, AUD, NZD and CAD, written the usual way round: `EURUSD=X`, `GBPJPY=X`, `AUDNZD=X` | Sunday 17:00 to Friday 17:00 |
 
-Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. Other futures, pairs and single contract months are not listed.
+Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. Yahoo Finance lists no other futures or pairs and no single contract months. [Interactive Brokers](/markets/interactive-brokers#futures) does list single months of CME Group futures.
 
 - A future is the front month, which Yahoo rolls to the next contract by itself.
 - **Futures prices arrive about 10 minutes late**, and are [marked](#delayed-prices) as such. A future also reads as open, and its bar countdown runs, for 10 minutes after the market shuts.
