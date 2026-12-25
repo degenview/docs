@@ -1,6 +1,6 @@
 # Interactive Brokers
 
-Chart US stocks, ETFs and their options from your own Trader Workstation (TWS) or IB Gateway. They appear in the symbol search like any other market and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts and [alerts](/alerts/price-alerts).
+Chart US stocks, ETFs, their options and CME Group futures from your own Trader Workstation (TWS) or IB Gateway. They appear in the symbol search like any other market and work in [watchlists](/markets/watchlists), [Pine](/pine/overview) scripts and [alerts](/alerts/price-alerts).
 
 TWS or IB Gateway runs on the same computer as DegenView and is the one signed in to your Interactive Brokers account, so DegenView stores no key, token or password. It only reads prices and never places orders. To trade, see [Live trading](/trading/live-trading).
 
@@ -26,7 +26,7 @@ If you changed the port in TWS or IB Gateway, enter it under **Port**.
 
 Open the search (**⌘K**, Windows and Linux: **Ctrl+K**) and type a company name or a ticker, such as `apple` or `AAPL`. Interactive Brokers' results are listed under **Stocks** and **ETFs**. To pick it over another provider, type `IBKR:AAPL`. A share class is written with a dot, such as `BRK.B`.
 
-It lists stocks and ETFs on US exchanges, priced in US dollars. Over-the-counter shares, listings outside the US, forex and futures are not included.
+It lists stocks and ETFs on US exchanges, priced in US dollars, and [CME Group futures](#futures). Over-the-counter shares, listings outside the US and forex are not included.
 
 ## Options
 
@@ -36,9 +36,28 @@ Open the search, choose the **Options** tab and pick **Interactive Brokers** in 
 - Daily and longer candles are made from 30 minute ones.
 - Expired contracts cannot be charted.
 
+## Futures
+
+Open the search, choose the **Futures** tab and type a root (`ES`, `/ES`), a name (`gold`, `corn`) or a contract month (`ESZ6`, `ESZ2026`). Interactive Brokers results appear once TWS or IB Gateway answers. To write one directly, use `IBKR:ES1!` or `IBKR:ESZ2026`.
+
+| Group | Products |
+| --- | --- |
+| Equity indices | `ES`, `NQ`, `YM`, `RTY`, and the micros `MES`, `MNQ`, `MYM`, `M2K` |
+| Treasuries | `ZT`, `ZF`, `ZN`, `ZB` |
+| Metals | `GC`, `MGC`, `SI`, `SIL`, `HG`, `PL`, `PA` |
+| Energy | `CL`, `MCL`, `BZ`, `NG`, `HO`, `RB` |
+| Grains | `ZC`, `ZW`, `KE`, `ZS`, `ZM`, `ZL` |
+| Currencies | `6E`, `6B`, `6J`, `6A`, `6C` |
+
+- **Front month:** `ES1!` follows the front month and moves to the next one a few sessions before expiry or before the delivery month, depending on the product. The price is not adjusted, so a change of month can show a gap.
+- **Single months:** `ESZ2026` is the December 2026 contract (month letters F G H J K M N Q U V X Z). Expired months reach back as far as Interactive Brokers keeps them, about two years.
+- **Hours:** the whole session, night included. Exchange holidays are not taken into account.
+- **Prices:** grains are in US cents. Volume counts contracts.
+- **Real-time** needs your account's CME, CBOT, NYMEX or COMEX market data subscription. Without it prices are delayed.
+
 ## Candles and prices
 
-- **Regular session only.** There is no pre- or post-market.
+- **Stocks and options: regular session only.** There is no pre- or post-market.
 - **Timeframes:** 1m, 5m, 15m, 30m and 1D. Other lengths are made from these.
 - **History:** older candles load as you scroll back. Interactive Brokers limits how often it answers, so a long scroll takes a moment.
 - **Real-time or delayed:** prices are real-time where your account has the market data subscription, and delayed otherwise.
