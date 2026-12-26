@@ -32,9 +32,7 @@ Works on Windows x64 and ARM64.
 2. Run the installer. It installs for your user only and needs no administrator rights.
 3. Open DegenView from the Start menu.
 
-::: warning Unsigned build
-The Windows builds are not code-signed, so SmartScreen may warn you. Choose **More info**, then **Run anyway** if you trust the download.
-:::
+The installer and the app are code-signed. SmartScreen may still ask you to approve the first launch: choose **More info**, then **Run anyway**.
 
 ## Linux
 

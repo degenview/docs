@@ -19,7 +19,7 @@ DegenView runs on macOS, Windows and Linux, and on Linux also as a Flatpak. Most
 | Doji with [your Claude subscription](/doji/setup#use-your-claude-subscription) | Yes | No | Yes | No |
 | Self-update | Yes, from Applications | Yes, if the folder is yours | Yes, if the folder is yours | No |
 
-The macOS build is for Apple Silicon only. Windows and Linux builds exist for both Intel/AMD and ARM processors. The Windows builds are not signed by a developer certificate, so SmartScreen may show a warning the first time. Self-update on Windows and Linux has so far only been tested in automated tests, not in a real session. See [Installation](/getting-started/installation).
+The macOS build is for Apple Silicon only. Windows and Linux builds exist for both Intel/AMD and ARM processors. The Windows builds are code-signed, but SmartScreen may still ask you to approve the first launch. Self-update on Windows and Linux has so far only been tested in automated tests, not in a real session. See [Installation](/getting-started/installation).
 
 ## Windows notes
 
