@@ -88,6 +88,14 @@ Several exits share an entry: each reserves its `qty` or `qty_percent` in the or
 | **Avg trade** | Net profit divided by the number of closed trades. |
 | **Open P&L** | Profit or loss of the trade still open on the last bar. |
 | **Final equity** | Equity after the last bar, open trade included. |
+| **Buy & hold** | What the market itself returned: the initial capital bought at the first trade's entry price and held to the last bar, with no costs. |
+| **Sharpe ratio** | The average monthly return above the risk-free rate, divided by how much the monthly returns vary. Higher means a steadier gain for the risk. It is not annualised, and shows a dash for a run too short to have two months of returns. |
+| **Commission** | What each order was charged, as the script's `strategy()` call set it. |
+| **Slippage** | How many ticks worse than the market price market and stop orders filled, as the script set it. |
+
+Compare **Net profit** with **Buy & hold**: a strategy that made money but less than holding did not earn its trades. **Commission** and **Slippage** read **None** unless the script sets them, so add `commission_value` and `slippage` to `strategy()` before trusting a result that trades often.
+
+The **Sharpe ratio** takes a risk-free rate of 2% a year, which `strategy(risk_free_rate = …)` changes. Its months count closed trades; the profit of a trade still open is added to the last month.
 
 Green is a gain and red a loss. Nothing else on the page is coloured.
 
