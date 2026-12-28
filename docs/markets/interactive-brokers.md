@@ -52,8 +52,8 @@ Open the search, choose the **Futures** tab and type a root (`ES`, `/ES`), a nam
 - **Front month:** `ES1!` follows the front month and moves to the next one a few sessions before expiry or before the delivery month, depending on the product. The price is not adjusted, so a change of month can show a gap.
 - **Single months:** `ESZ2026` is the December 2026 contract (month letters F G H J K M N Q U V X Z). Expired months reach back as far as Interactive Brokers keeps them, about two years.
 - **Hours:** the whole session, night included. Exchange holidays are not taken into account.
-- **Prices:** grains are in US cents. Volume counts contracts.
-- **Real-time** needs your account's CME, CBOT, NYMEX or COMEX market data subscription. Without it prices are delayed.
+- **Prices:** grains are in US cents. Volume counts contracts; Interactive Brokers leaves some trades out of it, so it can be below the exchange's figure.
+- **Real-time** needs your account's CME, CBOT, NYMEX or COMEX market data subscription. Without it prices are delayed, and Interactive Brokers may refuse the candle history, so a futures chart can stay empty.
 
 ## Candles and prices
 
