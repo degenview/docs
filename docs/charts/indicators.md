@@ -1,10 +1,10 @@
 # Indicators
 
-Indicators add context to a chart without changing the price data. DegenView has 25 built in: five native ones and 20 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
+Indicators add context to a chart without changing the price data. DegenView has 27 built in: seven native ones and 20 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
 
 ## The built-in indicators
 
-Five are native to the chart:
+Seven are native to the chart:
 
 | Indicator | What it shows |
 | --- | --- |
@@ -13,6 +13,8 @@ Five are native to the chart:
 | **EMA** | An exponential moving average of the closes, on the price scale. Periods 9, 20, 50, 100 or 200 (20 by default). |
 | **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
+| **Visible Range Volume Profile** (**VRVP** on the chart) | How much was traded at each price over the bars in view. |
+| **Session Volume Profile** (**SVP** on the chart) | How much was traded at each price on each trading day. |
 
 ::: info Newer builds
 Volume colours are not in the latest release yet.
@@ -33,6 +35,21 @@ The other 20 are ordinary Pine scripts that ship inside DegenView. They are alwa
 | **Structure** | Williams Fractals |
 
 Ichimoku, Parabolic SAR, the channels, the ribbon, VWAP, Williams Fractals and Linear Regression Bands draw on the price. The rest get a pane of their own. You can add a bundled indicator more than once, for example two MACDs with different lengths. VWAP needs volume.
+
+## Volume profiles
+
+A volume profile is a sideways histogram: the longer a bar, the more was traded at that price.
+
+![Both volume profiles on an hourly chart](/images/charts/volume-profile-indicators.png)
+
+- **Visible Range Volume Profile** grows from the right edge of the chart and covers the bars you can see, so it changes as you scroll and zoom.
+- **Session Volume Profile** draws one histogram per trading day, on charts below one day.
+
+The line in the busiest row is the **point of control**. The dashed lines mark the **value area**, the rows around it that hold 70 % of the volume. Blue is the volume of candles that closed up, yellow of those that closed down.
+
+In **Chart settings ▸ Indicators** you can change **Rows**, **Volume** (**Up/Down**, **Total** or **Delta**), **Value area**, **Width**, **Point of control** and **Value area lines**.
+
+For a finer picture DegenView reads shorter candles in the background where the market has them; until they arrive, it uses the chart's own. Volume profiles need volume and are not offered on line charts. To profile a range you choose yourself, use the volume profile drawing tools.
 
 ## How to add one
 
@@ -123,7 +140,7 @@ Undo and redo of adding or removing a script leave the panes' heights and folded
 
 ## Use the settings sheet instead
 
-Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the five native indicators with a switch each, and the EMA period picker.
+Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the native indicators with a switch each, the EMA period picker and the volume profile options.
 
 ![Indicators page in chart settings](/images/charts/settings-indicators.png)
 
