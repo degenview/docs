@@ -95,7 +95,7 @@ Several exits share an entry: each reserves its `qty` or `qty_percent` in the or
 
 Compare **Net profit** with **Buy & hold**: a strategy that made money but less than holding did not earn its trades. **Commission** and **Slippage** read **None** unless the script sets them, so add `commission_value` and `slippage` to `strategy()` before trusting a result that trades often.
 
-The **Sharpe ratio** takes a risk-free rate of 2% a year, which `strategy(risk_free_rate = …)` changes. Its months count closed trades; the profit of a trade still open, before commission, is added to the last month. While the last bar is less than three months after the first trade, daily returns are used in place of monthly ones.
+The **Sharpe ratio** takes a risk-free rate of 2% a year, which `strategy(risk_free_rate = …)` changes. Its months count closed trades; the profit of a trade still open, before commission, is added to the last month. While the last bar is less than three months after the first trade, daily returns are used in place of monthly ones. Days and months are UTC ones, as on TradingView, not the market's trading days.
 
 Green is a gain and red a loss. Nothing else on the page is coloured.
 
