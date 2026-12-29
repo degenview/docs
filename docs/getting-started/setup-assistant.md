@@ -20,6 +20,7 @@ Each step is optional. A step shows what it gives you under **What you get**, th
 | --- | --- | --- |
 | **Alpaca** | US stocks and ETFs from an official feed with years of intraday history, company search by name, dividends and splits. Without it, stock charts use Yahoo Finance. | Free account |
 | **Oanda** | Forex pairs, metals and index CFDs from Oanda. A practice account works. Oanda's API is only available with accounts from the US, Canada, the UK, Australia, Singapore and Japan, practice accounts included; Oanda's EU and Global Markets accounts don't have it, so use Tiingo there. | Free practice account |
+| **FOREX.com** | Currency pairs and CFDs of your FOREX.com account. FOREX.com issues the AppKey on request. | Needs a FOREX.com account |
 | **Tiingo** | Forex pairs, metals and index CFDs, live and with history. DegenView keeps the history it downloads on your computer, within the plan's limits. | Free plan |
 | **dxFeed** | US stocks and indices. The public demo has a few US stocks, ETFs and indices; an account of your own has the markets it includes. | Free demo, optional |
 | **CoinMarketCap** | The Fear and Greed and Altcoin Season charts. These work without a key; a key only raises the request limits. | Free Basic plan, optional |

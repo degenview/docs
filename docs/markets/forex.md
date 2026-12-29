@@ -121,6 +121,19 @@ Oanda's API is only available with accounts from the US, Canada, the UK, Austral
 
 Oanda writes a pair with an underscore, for example `OANDA:EUR_USD`. The environment variables `DEGENVIEW_OANDA_ACCOUNT_ID`, `DEGENVIEW_OANDA_ACCESS_TOKEN` and `DEGENVIEW_OANDA_ENVIRONMENT` (`live` or `practice`) are used when nothing is saved.
 
+## FOREX.com
+
+DegenView charts the currency pairs and CFDs of your own FOREX.com account. It needs an **AppKey**, which FOREX.com issues on request.
+
+1. Open a FOREX.com account. A demo account needs a live one beside it.
+2. Ask FOREX.com customer service for API access. You sign StoneX's API terms and get an AppKey by email. It can take a few working days.
+3. Open **Settings ▸ Market Data ▸ FOREX.com** and enter **Username**, **Password** and **AppKey**.
+4. Click **Test Connection**.
+
+Sign-ins that ask for a second code are not supported.
+
+A FOREX.com market is written with an underscore, for example `FOREXCOM:EUR_USD`. Candles are the middle between bid and ask, with no volume, and prices are refreshed rather than streamed.
+
 ## Next steps
 
 - [Watchlists](/markets/watchlists)
