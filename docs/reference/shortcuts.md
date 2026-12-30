@@ -52,8 +52,9 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 | Copy chart picture link | ⌥S | Alt+S |
 | Reset chart view | ⌥R | Alt+R |
 | Scroll to the most recent bar | ⌥⇧→ | Alt+Shift+→ |
+| [Go to a date or range](/charts/charts#go-to-a-date) | ⌥G | Alt+G |
 
-Charts have no keyboard shortcuts for panning or zooming (only the reset and the jump to the newest bar above), but the pointer has modifiers:
+Charts have no keyboard shortcuts for panning or zooming (only the reset, the jump to the newest bar and **Go to** above), but the pointer has modifiers:
 
 | Action | macOS | Windows and Linux |
 |---|---|---|

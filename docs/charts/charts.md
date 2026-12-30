@@ -64,9 +64,22 @@ You can pan further right than the newest candle, until only two candles are lef
 
 When you scroll back, the price axis and script panes fit what is on screen.
 
+## Go to a date
+
+**Go to** takes the chart to any moment in its history without scrolling there. Press ⌥G (Alt+G on Windows and Linux), click the calendar button under the chart, or right-click the plot or the time axis and choose **Go to date…**.
+
+![The Go to sheet with a date, a time and a calendar](/images/charts/go-to.png)
+
+- **Date**: type a date and time, or pick a day on the calendar, then click **Go to** (or press Enter, or double-click the day). That candle moves to the middle of the chart, marked for a few seconds, at the zoom you already have.
+- **Custom range**: set **From** and **To**. The chart zooms so that the whole range fills the plot. A very short range is centred instead, since a chart shows at least 20 bars.
+
+Times are in the chart's time zone. On daily and longer timeframes you pick a date only.
+
+If the date is older than the candles loaded, DegenView loads the history first; **Cancel** stops it. A date further back than the chart can hold on its timeframe is refused: switch to a longer timeframe. Where the source has nothing that old, the chart goes to its oldest candle and says so. [Linked charts](/charts/linked-charts) follow the move.
+
 ## Navigation buttons
 
-Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**, **Scroll to the left**, **Scroll to the right** and **Reset chart view**. Like the time axis, they zoom around the newest bar. The scroll buttons stop at the newest bar; only dragging goes on into empty space. Show or hide them with the **Navigation** row in **Chart settings ▸ Canvas ▸ Buttons** (**Always visible**, **Visible on mouse over** or **Never visible**). They show on mouse over by default. Hiding them does not disable the wheel, the pinch or the trackpad.
+Six small buttons sit at the bottom of the plot: **Zoom in**, **Zoom out**, **Scroll to the left**, **Scroll to the right**, **Reset chart view** and **Go to date**. Like the time axis, they zoom around the newest bar. The scroll buttons stop at the newest bar; only dragging goes on into empty space. Show or hide them with the **Navigation** row in **Chart settings ▸ Canvas ▸ Buttons** (**Always visible**, **Visible on mouse over** or **Never visible**). They show on mouse over by default. Hiding them does not disable the wheel, the pinch or the trackpad.
 
 ## Scroll to the most recent bar
 
