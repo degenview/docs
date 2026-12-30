@@ -59,6 +59,8 @@ The last price has a label on the price axis and a dotted line across the chart.
 
 A chart can also mark the highest and lowest prices of the bars you can see: a label on the price axis for each, with **High** or **Low** beside it, and a dotted line across the chart. They follow the chart as you scroll and zoom.
 
+![Daily candles with High and Low price labels and dotted lines](/images/charts/price-high-low.png)
+
 Right-click the price axis and check **Labels ▸ High and low price labels** or **Lines ▸ High and low price lines**, or use **Chart settings ▸ Canvas ▸ Scales ▸ High and low**, which also sets their color and the line's thickness. Both are off by default, set per chart, saved with your layout and carried by chart templates.
 
 ## Countdown to bar close
