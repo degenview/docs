@@ -78,6 +78,8 @@ Several exits share an entry: each reserves its `qty` or `qty_percent` in the or
 
 ## Figures
 
+Every figure has an info icon beside its name that says what it means. Point at it to read the explanation, or click it to keep the explanation open until you press Esc or click elsewhere.
+
 | Figure | What it is |
 | --- | --- |
 | **Net profit** | Profit of all closed trades after commission, in money and as a percentage of the initial capital. |
@@ -89,15 +91,38 @@ Several exits share an entry: each reserves its `qty` or `qty_percent` in the or
 | **Open P&L** | Profit or loss of the trade still open on the last bar. |
 | **Final equity** | Equity after the last bar, open trade included. |
 | **Buy & hold** | What the market itself returned: the initial capital bought at the first trade's entry price and held to the last bar, with no costs. |
-| **Sharpe ratio** | The average monthly return above the risk-free rate, divided by how much the monthly returns vary. Higher means a steadier gain for the risk. It is not annualised, and shows a dash for a strategy with a single trade or too few returns to compare. |
 | **Commission** | What each order was charged, as the script's `strategy()` call set it. |
 | **Slippage** | How many ticks worse than the market price market and stop orders filled, as the script set it. |
 
 Compare **Net profit** with **Buy & hold**: a strategy that made money but less than holding did not earn its trades. **Commission** and **Slippage** read **None** unless the script sets them, so add `commission_value` and `slippage` to `strategy()` before trusting a result that trades often.
 
-The **Sharpe ratio** takes a risk-free rate of 2% a year, which `strategy(risk_free_rate = …)` changes. Its months count closed trades; the profit of a trade still open, before commission, is added to the last month. While the last bar is less than three months after the first trade, daily returns are used in place of monthly ones. Days and months are UTC ones, as on TradingView, not the market's trading days.
-
 Green is a gain and red a loss. Nothing else on the page is coloured.
+
+## Risk and return
+
+These figures weigh the result against the risk taken for it. The Report tab shows them together under **Risk and return**; the chart settings show the Sharpe ratio only.
+
+![The Risk and return card: Sharpe, Sortino, Calmar and Omega above CAGR, annual volatility, recovery factor and average win over average loss](/images/pine/strategy-report-risk.png)
+
+| Figure | What it is |
+| --- | --- |
+| **Sharpe** | The average monthly return above the risk-free rate, divided by how much the monthly returns vary. Higher means a steadier gain for the risk. |
+| **Sortino** | Like the Sharpe ratio, but only returns below the risk-free rate count as risk. |
+| **Calmar** | Yearly growth divided by the deepest fall from a peak, as a percentage of that peak. That can be another fall than **Max drawdown**, which is the largest in money. |
+| **Omega** | The returns of the good days added up, divided by those of the bad days. Above 1 the good days outweigh the bad. |
+| **CAGR** | Growth of the account per year, compounded. |
+| **Annual volatility** | How much the daily returns vary, scaled to a year. Lower means a steadier account. |
+| **Recovery factor** | What the account made, open position included, divided by its largest drawdown in money. |
+| **Avg win / avg loss** | The average winning trade divided by the average losing one. Trades closed by a [margin call](#order-sizes-and-margin) count like any other. |
+
+A dash means there is nothing to show yet, for example no losing trade to divide by.
+
+The figures are measured in two ways:
+
+- **Sharpe** and **Sortino** follow TradingView. They use the monthly returns of closed trades, starting at the first entry; the profit of a trade still open, before commission, is added to the last month. While the last bar is less than three months after the first trade, daily returns are used instead. They are not annualised and need at least two trades. The risk-free rate is 2% a year, which `strategy(risk_free_rate = …)` changes.
+- **CAGR**, **Annual volatility** and **Omega** use the account's equity at the end of each day, open positions included, over every bar of the run, those before the first trade too. A bar longer than a day gives one return.
+
+Days and months are UTC ones, not the market's trading days. **CAGR** and **Calmar** need a run of 30 days, **Omega** and **Annual volatility** 30 daily returns; the report says so when a run is too short. A longer [history range](/pine/writing-scripts#the-preview-chart) gives a strategy more to be measured on.
 
 ## Equity and trades
 
