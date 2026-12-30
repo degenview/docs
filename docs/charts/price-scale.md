@@ -53,6 +53,13 @@ The last price has a label on the price axis and a dotted line across the chart.
 - The countdown to bar close has its own check. With the label hidden, it stays on the axis by itself, as on TradingView.
 - On Renko, Kagi and the other price-based charts, the switches also cover the dashed line and outlined label of the chart's own last close.
 - A pre market or after hours price keeps its own label and line.
+- The line and label take the color of the price change. Under **Chart settings ▸ Canvas ▸ Scales ▸ Last price** you can pick a color of your own for both, and set the line's thickness.
+
+## High and low
+
+A chart can also mark the highest and lowest prices of the bars you can see: a label on the price axis for each, with **High** or **Low** beside it, and a dotted line across the chart. They follow the chart as you scroll and zoom.
+
+Right-click the price axis and check **Labels ▸ High and low price labels** or **Lines ▸ High and low price lines**, or use **Chart settings ▸ Canvas ▸ Scales ▸ High and low**, which also sets their color and the line's thickness. Both are off by default, set per chart, saved with your layout and carried by chart templates.
 
 ## Countdown to bar close
 
