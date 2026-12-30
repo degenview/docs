@@ -28,6 +28,14 @@ Click a row to open it. Drag rows to reorder them. Delete or Backspace removes t
 
 Flags (red, orange, yellow, green, blue, purple) belong to the market, not the list, so a flag shows in every list that holds it.
 
+## Heatmap
+
+Click **Show as heatmap** in the sidebar header to see the list as a tile for each market, coloured by how far it moved today: green up, red down, stronger the further it went (full colour from 3%, or 3 points for a prediction market). A grey tile has no price yet. **Show as list** brings the rows back. The choice is remembered per tab.
+
+![A watchlist as a heatmap, with a section of tiles under its heading](/images/markets/watchlist-heatmap.png)
+
+Sections, the filter and the sort order work as in the list: **Sort By ▸ Change %** puts the biggest movers first. Click a tile to open its market, right-click it for the row's menu, or press Delete to remove it. Point at a tile for its price and change.
+
 ## List options
 
 The **…** button in the header opens **Watchlist options**.
@@ -38,8 +46,8 @@ The **…** button in the header opens **Watchlist options**.
 | --- | --- |
 | **Add Section…** | Groups rows under a heading you can collapse. |
 | **Sort By** | Manual, Symbol, Last, Change, Change %, Volume, Extended hours, and Descending. Column headings sort too. |
-| **Columns** | Last, Change, Change percent, Volume, [Extended hours](#pre-market-and-post-market-prices), Exchange, Market status. |
-| **Symbol Display** | *(Newer builds)* Choose **Company Name** (default) or **Ticker Symbol** to show only tickers on rows instead of company names. Saved per list. |
+| **Columns** | Last, Change, Change percent, Volume, [Extended hours](#pre-market-and-post-market-prices), Exchange, Market status. Not offered for the [heatmap](#heatmap). |
+| **Symbol Display** | Choose **Company Name** (default) or **Ticker Symbol** to show only tickers on rows instead of company names. Saved per list. Not offered for the heatmap, which shows tickers. |
 | **Filter by Flag** | Shows only one flag colour. **Show All** clears it. |
 | **Show Details** | A panel under the list with price, volume, status, last update and the lists that hold the selected row. |
 | **Import Symbols…**, **Export to File…**, **Copy as Text** | Move a list in or out. |
