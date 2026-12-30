@@ -71,11 +71,11 @@ When you scroll back, the price axis and script panes fit what is on screen.
 ![The Go to sheet with a date, a time and a calendar](/images/charts/go-to.png)
 
 - **Date**: type a date and time, or pick a day on the calendar, then click **Go to** (or press Enter, or double-click the day). That candle moves to the middle of the chart, marked for a few seconds, at the zoom you already have. If the market was shut at that time (a night, a weekend, a holiday), you get the next candle.
-- **Custom range**: set **From** and **To**, which start as the first and last candle on screen. The chart zooms so that the whole range fills the plot. A very short range is centred instead, since a chart shows at least 20 bars besides its right margin.
+- **Custom range**: set **From** and **To**, which start as the first and last candle on screen. The chart zooms so that exactly that range fills the plot, at least two candles. For a short range the chart leaves out its right margin and zooms in further than usual; zoom out or scroll to the latest candle to get the margin back.
 
-Times are in the chart's time zone. On daily and longer timeframes you pick a date only. Click outside the sheet or press Esc to close it.
+Times are in the chart's time zone. On daily and longer timeframes you pick a date only. Click the month above the calendar to pick a month or a year. The price scale fits the candles you jump to; if you had set it by hand, **Auto** stays off. Click outside the sheet or press Esc to close it.
 
-If the date is older than the candles loaded, DegenView loads the history first; **Cancel** stops it. A date further back than the chart can hold on its timeframe is refused: switch to a longer timeframe. Where the source has nothing that old, the chart goes to its oldest candle and says so. [Linked charts](/charts/linked-charts) follow the move.
+If the date is older than the candles loaded, DegenView loads the history first; **Cancel** stops it. Where the source has nothing that old, or the chart already holds as many candles as it can, it goes to its oldest candle and says so. Switch to a longer timeframe to reach further back. [Linked charts](/charts/linked-charts) follow the move.
 
 ## Navigation buttons
 
