@@ -37,7 +37,7 @@ If the app is in a language you cannot read, open Settings with the shortcut abo
 
 ## Large numbers
 
-Volumes, market caps and other large figures are shortened as the language counts them. In Simplified and Traditional Chinese that is in units of ten thousand and a hundred million, so 5,600,000 reads `560万` (`560萬`), 350,000,000 reads `3.5亿` (`3.5億`) and 1,736,000,000,000 reads `1.736万亿` (`1.736萬億`). Other languages use `K`, `M`, `B` and `T`: `5.6M`, `350M`, `1.736T`. A Pine script's own numbers, such as those formatted with `format.volume`, are not changed.
+Volumes, market caps and other large figures are shortened as the language counts them. In Simplified and Traditional Chinese that is in units of ten thousand and a hundred million, so 5,600,000 reads `560万` (`560萬`), 350,000,000 reads `3.5亿` (`3.5億`) and 1,736,000,000,000 reads `1.736万亿` (`1.736萬億`). Other languages use `K`, `M`, `B` and `T`: `5.6M`, `350M`, `1.736T`. An indicator's scale follows this too, but text a Pine script writes itself, such as with `str.tostring(x, format.volume)`, keeps `K`, `M` and `B`.
 
 ## What stays as it is
 
