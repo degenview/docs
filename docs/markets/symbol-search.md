@@ -169,7 +169,7 @@ The crypto market as TradingView counts it under `CRYPTOCAP`: the 125 coins of t
 | `OTHERS` | `TOTAL` without the ten biggest coins | US dollars |
 | `OTHERS.D` | The share of `TOTAL` that `OTHERS` is | percent |
 
-Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its own markets first, then its dominance, then the caps that only name it (`TOTAL2` is "excluding BTC"). A cap is written in thousands, millions, billions or trillions of dollars (`1.729T`), a dominance as a percent with two decimals.
+Type the ticker (`TOTAL`, `BTC.D`) or the start of a word of the name (`dominance`, `tether`); `CRYPTOCAP:TOTAL` works too. They are listed above DEXScreener's tokens and CoinGecko's coins that carry the same name, and a coin such as `btc` still lists its own markets first, then its dominance, then the caps that only name it (`TOTAL2` is "excluding BTC"). A cap is written shortened (`1.729T`, or `1.729万亿` in Chinese: see [Large numbers](/workspace/language#large-numbers)), a dominance as a percent with two decimals.
 
 - The data is CoinMarketCap's website data, not an official feed, so it can change or stop without notice. The chart says so under its title.
 - The past is CoinMarketCap's whole market, scaled month by month to what TradingView shows. Recent years are usually within half a percent for `TOTAL` and `BTC.D`, and earlier ones can differ more.

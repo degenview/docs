@@ -28,7 +28,7 @@ Each row is a price. Asks (offers to sell) are above the spread, highest at the 
 | **Ask** | The size waiting to sell at the price, with a red bar. |
 | **Traded** | What traded at the price since you opened the panel: green for buyers, red for sellers. |
 
-Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Large sizes are shortened to K, M and B. Hover a row to see what its sizes are worth, in the currency the market is priced in: euros on a Bitvavo `BTC-EUR` chart. The bars are scaled to the largest size among the rows on screen.
+Sizes are in the base coin: for BTCUSDT, a 12.7 is 12.7 bitcoin. Large sizes are shortened to K, M and B (万 and 亿 in Chinese, see [Large numbers](/workspace/language#large-numbers)). Hover a row to see what its sizes are worth, in the currency the market is priced in: euros on a Bitvavo `BTC-EUR` chart. The bars are scaled to the largest size among the rows on screen.
 
 The **Spread** row between the asks and the bids gives the gap between the best ask and the best bid.
 
