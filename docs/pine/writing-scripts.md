@@ -24,6 +24,16 @@ Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the p
 
 Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Show in Finder**, **Export…**, **Add to Chart**, **Create Alert** and **Delete**. Delete asks first, then moves the file to the Trash (on Windows and Linux, a Trash folder inside DegenView's data folder). **Export…** works on macOS only. **Add to Chart** and **Create Alert** are not offered for libraries. See [Script alerts](/alerts/script-alerts) to monitor signals from the saved script or the code in the editor.
 
+## Move indicators between computers
+
+Open the folder menu in the Pine Studio toolbar and choose **Export Indicators…**. Pick a destination. DegenView creates a dated folder with your saved indicators, local Pine libraries, favorites, preview inputs, revision history and any screenshots saved to the indicator gallery.
+
+![The indicator import and export menu in Pine Studio](/images/pine/indicator-folder-transfer.png)
+
+On the other computer, choose **Import Indicators…** and select that exported folder. Existing scripts keep their source. If an imported script uses a name that is already taken, DegenView gives the imported copy a numbered name.
+
+You can also import a folder of `.pine` files. Put a PNG beside a script with the same base name, such as `Bands.pine` and `Bands.png`, to use it as the gallery screenshot. The folder transfer covers indicators and Pine libraries.
+
 ## The editor
 
 The editor shows a status line under the code: whether the script compiles, how many lines changed since the last save (+N −N), and **Save**. Click a coloured mark in the gutter to see, compare or restore a change. If you close the tab with unsaved edits, DegenView asks first.
