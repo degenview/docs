@@ -34,7 +34,7 @@ Click **Show as heatmap** in the sidebar header to see the list as a tile for ea
 
 ![A watchlist as a heatmap, with a section of tiles under its heading](/images/markets/watchlist-heatmap.png)
 
-Sections, the filter and the sort order work as in the list: **Sort By ▸ Change %** puts the biggest movers first. Click a tile to open its market, right-click it for the row's menu, or press Delete to remove it. Point at a tile for its price and change.
+Sections, the filter and the sort order work as in the list: **Sort By ▸ Change %** puts the biggest movers first. Click a tile to open its market, right-click it for the row's menu, or press Delete to remove it. Point at a tile for its price and change. Where a name alone would not say which market a tile is, it says more: an option shows its expiry, and a ticker the list holds from two exchanges shows which.
 
 ## List options
 
