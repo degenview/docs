@@ -103,11 +103,11 @@ An intraday chart of a US stock can show trading outside the regular session.
 | Session | New York time | Data from |
 | --- | --- | --- |
 | **Regular** | 09:30 to 16:00 | any stock source |
-| **Extended** | 04:00 to 20:00 | Alpaca, Yahoo |
+| **Extended** | 04:00 to 20:00 | Alpaca, Yahoo, Interactive Brokers |
 | **24 hours** | 20:00 to 20:00 | Alpaca |
 | **23 hours** | 21:00 to 20:00 | Alpaca |
 
-On a Yahoo chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings belong to the data source, so those made on the Yahoo chart stay with it; Undo takes you back.
+On a Yahoo or Interactive Brokers chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings stay with the original data source. Use **Undo** to return to that chart.
 
 The button then reads **ETH**, **24h** or **23h**, and the bars outside the regular session get a tinted background: orange before the open, blue after the close, purple at night.
 

@@ -38,7 +38,8 @@ Open the search, choose the **Options** tab and pick **Interactive Brokers** in 
 
 ## Candles and prices
 
-- **Regular session only.** There is no pre- or post-market.
+- **Trading hours.** On an intraday stock or ETF chart, click **RTH** and choose [**Extended**](/charts/charts#extended-and-overnight-hours) to see candles with volume from 04:00 to 20:00 New York time (17:00 on half days). Options and daily or longer charts use the regular session.
+- **Watchlists.** A [pre-market or post-market price](/markets/watchlists#pre-market-and-post-market-prices) appears alongside the regular close when Interactive Brokers supplies the trade time and closing price. It may take another refresh to appear.
 - **Timeframes:** 1m, 5m, 15m, 30m and 1D. Other lengths are made from these.
 - **History:** older candles load as you scroll back. Interactive Brokers limits how often it answers, so a long scroll takes a moment.
 - **Real-time or delayed:** prices are real-time where your account has the market data subscription, and delayed otherwise.
