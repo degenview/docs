@@ -25,6 +25,7 @@ On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front int
 
 | Action | macOS | Windows and Linux |
 |---|---|---|
+| [Search for a symbol](/markets/symbol-search#just-start-typing) | Start typing | Start typing |
 | [Change the timeframe](/markets/adding-charts#type-it-on-the-chart) | Type a number or a comma | Type a number or a comma |
 | Trend line | ⌥T | Alt+T |
 | Horizontal line (with the pointer on a chart, drawn at once at its price) | ⌥H | Alt+H |
