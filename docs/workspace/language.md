@@ -8,6 +8,7 @@ DegenView's interface is available in these languages:
 - हिन्दी (Hindi)
 - Русский (Russian)
 - 简体中文 (Simplified Chinese)
+- 繁體中文 (Traditional Chinese)
 
 By default the app follows your computer's language. If DegenView does not have it, the app shows English.
 
@@ -32,6 +33,11 @@ If the app is in a language you cannot read, open Settings with the shortcut abo
 | हिन्दी | दिखावट | भाषा | इंटरफ़ेस की भाषा |
 | Русский | Вид | Язык | Язык интерфейса |
 | 简体中文 | 外观 | 语言 | 界面语言 |
+| 繁體中文 | 外觀 | 語言 | 介面語言 |
+
+## Large numbers
+
+Volumes, market caps and other large figures are shortened as the language counts them. In Simplified and Traditional Chinese that is in units of ten thousand and a hundred million, so 5,600,000 reads `560万` (`560萬`), 350,000,000 reads `3.5亿` (`3.5億`) and 1,736,000,000,000 reads `1.736万亿` (`1.736萬億`). Other languages use `K`, `M`, `B` and `T`: `5.6M`, `350M`, `1.736T`. A Pine script's own numbers, such as those formatted with `format.volume`, are not changed.
 
 ## What stays as it is
 
@@ -40,7 +46,6 @@ Symbols and tickers, market data from providers, Pine Script code and its errors
 ## Good to know
 
 - Regional variants use the closest language: a computer set to Mexican Spanish gets Spanish, and one set to Austrian German gets German.
-- Chinese is Simplified only. A computer set to Traditional Chinese gets English.
 - Chinese needs a Chinese font on your system. macOS and Windows have one. On Linux, if you see empty boxes instead of characters, install one such as Noto Sans CJK.
 - Hindi comes with its own font, so it needs nothing installed.
 - The language is saved on this computer only.
