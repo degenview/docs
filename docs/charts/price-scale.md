@@ -38,7 +38,7 @@ Drawings, alerts and orders keep their prices, so they move with the candles. Dr
 
 By default the price axis fits everything the chart draws on it: the candles, compared markets and every indicator or script plotted on the price scale. Right-click the price axis for the two checks that change that, the same as TradingView's:
 
-- **Auto (fits data to screen)** is checked while the axis follows the bars you can see. Uncheck it to pin the range as it is now, so scrolling no longer rescales the chart. Check it again to fit the data once more. Dragging the chart up or down, or stretching the axis, also unchecks it, and double-clicking the axis checks it again.
+- **Auto (fits data to screen)** is checked while the axis follows the bars you can see. Uncheck it to pin the range as it is now, so scrolling no longer rescales the chart. Check it again to fit the data once more. While it is checked, dragging the chart only scrolls through time; uncheck it to move the chart up or down. Stretching the axis also unchecks it, and double-clicking the axis checks it again.
 - **Scale price chart only** makes the range fit the candles and compared markets alone. An indicator far from the price, such as a distant band or a script line at three times the close, is then drawn off the scale instead of squeezing the candles into a thin strip. Indicators in their own pane are not affected.
 
 **Scale price chart only** is set per chart, saved with your layout and carried by chart templates. **Chart settings ▸ Canvas ▸ Scales** has the same switch.
