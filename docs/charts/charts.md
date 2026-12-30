@@ -66,14 +66,14 @@ When you scroll back, the price axis and script panes fit what is on screen.
 
 ## Go to a date
 
-**Go to** takes the chart to any moment in its history without scrolling there. Press ⌥G (Alt+G on Windows and Linux), click the calendar button under the chart, or right-click the plot or the time axis and choose **Go to date…**.
+**Go to** takes the chart to any moment in its history without scrolling there. Press ⌥G (Alt+G on Windows and Linux), click the calendar button under the chart (left out on a very narrow chart), or right-click the plot or the time axis and choose **Go to date…**.
 
 ![The Go to sheet with a date, a time and a calendar](/images/charts/go-to.png)
 
-- **Date**: type a date and time, or pick a day on the calendar, then click **Go to** (or press Enter, or double-click the day). That candle moves to the middle of the chart, marked for a few seconds, at the zoom you already have.
-- **Custom range**: set **From** and **To**. The chart zooms so that the whole range fills the plot. A very short range is centred instead, since a chart shows at least 20 bars.
+- **Date**: type a date and time, or pick a day on the calendar, then click **Go to** (or press Enter, or double-click the day). That candle moves to the middle of the chart, marked for a few seconds, at the zoom you already have. If the market was shut at that time (a night, a weekend, a holiday), you get the next candle.
+- **Custom range**: set **From** and **To**, which start as the first and last candle on screen. The chart zooms so that the whole range fills the plot. A very short range is centred instead, since a chart shows at least 20 bars besides its right margin.
 
-Times are in the chart's time zone. On daily and longer timeframes you pick a date only.
+Times are in the chart's time zone. On daily and longer timeframes you pick a date only. Click outside the sheet or press Esc to close it.
 
 If the date is older than the candles loaded, DegenView loads the history first; **Cancel** stops it. A date further back than the chart can hold on its timeframe is refused: switch to a longer timeframe. Where the source has nothing that old, the chart goes to its oldest candle and says so. [Linked charts](/charts/linked-charts) follow the move.
 
