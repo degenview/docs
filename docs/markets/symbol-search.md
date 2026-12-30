@@ -14,6 +14,12 @@ The symbol button at the top left of the toolbar shows the market of the chart y
 
 With no chart on the tab, the same search adds one.
 
+### Just start typing
+
+You do not have to open the search first. Start typing on a chart and it opens with what you typed: `eth`, then **Return**. A drawing tool you picked stays picked, and Esc closes only the search.
+
+Numbers `1` to `9` and the comma open [Change interval](/markets/adding-charts#type-it-on-the-chart) instead. Space, `/` and `.` do not open the search, and it does not open while a menu or dialog is up or a table cell is selected.
+
 ## Finding the right market
 
 Search for an asset ("btc"), a market ("BTCUSD", "btc/usd" and "BTC-USD" all mean the same thing) or a company ("apple"). You can also type a [formula](/markets/formulas) such as `ETHUSDT/BTCUSDT`.
