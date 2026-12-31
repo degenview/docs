@@ -1,36 +1,31 @@
 # Indicators
 
-Indicators add context to a chart without changing the price data. DegenView has 25 built in: five native ones and 20 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
+Indicators add context to a chart without changing the price data. DegenView has 26 built in: four native ones and 22 that are Pine scripts bundled with the app. You can also add your own with [Pine scripts](/pine/using-scripts).
 
 ## The built-in indicators
 
-Five are native to the chart:
+Four are native to the chart:
 
 | Indicator | What it shows |
 | --- | --- |
 | **Volume** (**Vol** on the chart) | Turnover per candle, as bars along the bottom. Only for markets that report volume. |
-| **RSI** | Momentum from 0 to 100 in its own pane, with guides at 30 and 70. |
 | **EMA** | An exponential moving average of the closes, on the price scale. Periods 9, 20, 50, 100 or 200 (20 by default). |
 | **Bollinger Bands** | A 20-period average with bands two standard deviations either side. |
 | **Trend Flips** | Bullish and bearish markers from a 10-period ATR × 3 trend line. They appear after the candle closes and can whipsaw in sideways markets. |
 
-::: info Newer builds
-Volume colours are not in the latest release yet.
-:::
-
 The volume bars follow the candle colours. Open **Chart settings ▸ Indicators**: while **Volume Bars** is on, two rows under it let you pick a colour for **Rising volume** and for **Falling volume**, and **Reset** returns one to following the candles. **Color based on previous close** below it, which colours a bar by its close against the previous close instead of its own open.
 
-Each native indicator can be added once per chart. RSI needs more than 14 candles, so zoom out or pick a longer timeframe if it looks empty.
+Each native indicator can be added once per chart.
 
-The other 20 are ordinary Pine scripts that ship inside DegenView. They are always available, never appear in your scripts folder, and have inputs and styles like any script:
+The other 22 are ordinary Pine scripts that ship inside DegenView. They are always available, never appear in your scripts folder, and have inputs and styles like any script:
 
 | Family | Indicators |
 | --- | --- |
 | **Trend** | Ichimoku Cloud, Parabolic SAR, Moving Average Ribbon, Linear Regression Bands, ADX / DMI, Aroon |
-| **Momentum** | MACD, Stochastic, Stochastic RSI, CCI, Williams %R, Awesome Oscillator |
+| **Momentum** | RSI, MACD, Stochastic, Stochastic RSI, CCI, Williams %R, Awesome Oscillator |
 | **Volatility** | Donchian Channels, Keltner Channels, ATR |
 | **Volume & Flow** | VWAP, Chaikin Money Flow, Money Flow Index, OBV |
-| **Structure** | Williams Fractals |
+| **Structure** | Williams Fractals, Symbol in a Pane |
 
 Ichimoku, Parabolic SAR, the channels, the ribbon, VWAP, Williams Fractals and Linear Regression Bands draw on the price. The rest get a pane of their own. You can add a bundled indicator more than once, for example two MACDs with different lengths. VWAP needs volume.
 
@@ -51,11 +46,11 @@ The sidebar groups the list:
 
 Each card shows a small preview chart drawn on made-up bars. The detail panel has the description, the author and licence, and whether the indicator draws on the price (**Overlay**) or in its own pane (**Separate pane**). An indicator already on the chart says **On chart**, and its button reads **Remove from chart** (native ones) or **Add another copy** (scripts and bundled ones). The star next to **Add to chart** adds the indicator to your **Favorites**; press F to do the same from the keyboard. Arrow keys move through the list and Esc, or **Done**, closes the picker.
 
-The picker reopens on the sidebar entry you chose last, also after a restart (in builds newer than the last release).
+The picker reopens on the sidebar entry you chose last, also after a restart.
 
-**Recents** lists what you used last, newest first: what you added to a chart or opened in [Pine Studio](/pine/writing-scripts). Pine Studio's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer. Recents is in builds newer than the last release.
+**Recents** lists what you used last, newest first: what you added to a chart or opened in [Pine Studio](/pine/writing-scripts). Pine Studio's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer.
 
-The button is greyed out when no market chart is focused. On a line chart only Volume is offered of the native indicators, and scripts are not.
+The button is greyed out when no market chart is focused, and on CoinMarketCap charts. What a chart's market has too little data for is dimmed in the picker, with the reason in the detail panel: see [Prediction markets](#prediction-markets).
 
 ## Pine scripts
 
@@ -92,7 +87,7 @@ A [Pine script](/pine/using-scripts) can ask to be drawn in front with `behind_c
 
 ## Panes
 
-A Pine script or bundled indicator that does not draw on the price, such as MACD, Stochastic or ATR, gets a pane of its own under the candles. The panes share the chart's time axis and crosshair, and each has its own price scale. On a line chart there are no panes: every script draws over the line.
+A Pine script or bundled indicator that does not draw on the price, such as MACD, Stochastic or ATR, gets a pane of its own under the candles. The panes share the chart's time axis and crosshair, and each has its own price scale.
 
 Hover a pane to show its buttons in its top right corner:
 
@@ -123,12 +118,18 @@ Undo and redo of adding or removing a script leave the panes' heights and folded
 
 ## Use the settings sheet instead
 
-Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the five native indicators with a switch each, and the EMA period picker.
+Open **Chart settings** (click the market name) and choose the **Indicators** tab. It lists the four native indicators with a switch each, and the EMA period picker.
 
 ![Indicators page in chart settings](/images/charts/settings-indicators.png)
 
 The same sheet has a **Scripts** tab for Pine scripts on the chart. To remove several at once, right-click the chart and choose **Remove N indicators**.
 
-## Limits
+## Prediction markets
 
-Prediction-market and CoinMarketCap charts are lines, and have no volume bars. CoinMarketCap charts have no indicators or scripts at all. On other line charts the picker offers no Pine scripts.
+Polymarket and Kalshi charts have one probability per bar, without highs, lows or volume. **EMA** and **Bollinger Bands** work on them and are drawn over the probability line. Volume, Trend Flips, the bundled indicators and Pine scripts do not.
+
+- On a chart with several choices, the indicators follow one of them: the choice the price label on the axis shows.
+- The price scale fits the probabilities, not the bands. After a sharp move close to 0 or 100% a band can leave the chart at the top or bottom.
+- When you show a prediction market on a chart that has other indicators or scripts, those are put aside. They come back with their settings when the chart shows a market they work on.
+
+CoinMarketCap charts take no indicators or scripts at all.

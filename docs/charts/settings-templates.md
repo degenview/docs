@@ -8,7 +8,7 @@ Click a chart's market name, logo or price, or choose **Settings…** from the r
 
 | Tab | What is there |
 | --- | --- |
-| **Indicators** | The five built-in indicators. See [Indicators](/charts/indicators). |
+| **Indicators** | The four native indicators. See [Indicators](/charts/indicators). |
 | **Scripts** | Pine scripts on this chart. See [Using scripts on charts](/pine/using-scripts). |
 | **Status line** | What is written above the chart and in the [indicator legend](/charts/indicators#the-legend): **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. |
 | **Compare** | Other markets drawn on this chart. See [Comparing markets](/charts/compare). |
