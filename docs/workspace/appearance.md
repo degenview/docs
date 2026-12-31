@@ -50,4 +50,4 @@ The **Tabs** setting on the same page chooses what a tab shows: **Symbol, price 
 
 ## The Pine editor has its own themes
 
-Code in Pine Studio uses an editor theme, which you choose in **Settings ▸ Pine Studio**. The default, Automatic, follows whether the app's theme is light or dark, and you can create your own. See [Writing scripts](/pine/writing-scripts).
+Code in Pine Studio and the Pine Editor uses an editor theme, which you choose in **Settings ▸ Pine Studio**. The default, Automatic, follows whether the app's theme is light or dark, and you can create your own. See [Writing scripts](/pine/writing-scripts).
