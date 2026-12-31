@@ -22,7 +22,7 @@ Switch **Sync symbol** on to look at one market in several ways, for example wit
 
 - Turning it on puts every chart on the selected chart's market at once.
 - After that, a market you pick in the [symbol search](/markets/symbol-search), click in a [watchlist](/markets/watchlists) or receive from a linked tab goes to all of them.
-- Each chart keeps its own chart type, indicators and scripts, except on a market that takes none, such as a prediction market. Drawings belong to their market.
+- Each chart keeps its own chart type, indicators and scripts. A [prediction market](/charts/indicators#prediction-markets) shows only its EMA and Bollinger Bands; the others come back on the next market they work on. Drawings belong to their market.
 - One **Undo** takes all charts back.
 - A chart you add keeps the market you added it with, until the next change.
 - Portfolio cards and CoinMarketCap gauges never change.

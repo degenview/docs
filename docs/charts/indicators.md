@@ -55,7 +55,7 @@ The picker reopens on the sidebar entry you chose last, also after a restart (in
 
 **Recents** lists what you used last, newest first: what you added to a chart or opened in [Pine Studio](/pine/writing-scripts). Pine Studio's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer. Recents is in builds newer than the last release.
 
-The button is greyed out when no market chart is focused. On a line chart only Volume is offered of the native indicators, and scripts are not.
+The button is greyed out when no market chart is focused, and on CoinMarketCap charts. What a chart's market has too little data for is dimmed in the picker, with the reason in the detail panel: see [Prediction markets](#prediction-markets).
 
 ## Pine scripts
 
@@ -129,6 +129,12 @@ Open **Chart settings** (click the market name) and choose the **Indicators** ta
 
 The same sheet has a **Scripts** tab for Pine scripts on the chart. To remove several at once, right-click the chart and choose **Remove N indicators**.
 
-## Limits
+## Prediction markets
 
-Prediction-market and CoinMarketCap charts are lines, and have no volume bars. CoinMarketCap charts have no indicators or scripts at all. On other line charts the picker offers no Pine scripts.
+Polymarket and Kalshi charts have one probability per bar, without highs, lows or volume. **EMA** and **Bollinger Bands** work on them and are drawn over the probability line. Volume, Trend Flips, the bundled indicators and Pine scripts do not.
+
+- On a chart with several choices, the indicators follow one of them: the choice the price label on the axis shows.
+- The price scale fits the probabilities, not the bands. After a sharp move close to 0 or 100% a band can leave the chart at the top or bottom.
+- When you show a prediction market on a chart that has other indicators or scripts, those are put aside. They come back with their settings when the chart shows a market they work on.
+
+CoinMarketCap charts take no indicators or scripts at all.
