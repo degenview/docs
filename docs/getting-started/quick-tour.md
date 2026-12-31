@@ -32,7 +32,7 @@ Open the watchlist with the button at the top right, add symbols and click one t
 
 ## 6. Set an alert
 
-Click the bell in a chart's header, choose a price and press **Create Alert**. See [Price alerts](/alerts/price-alerts).
+Click the bell with a plus in the toolbar (**Create price alert**), choose a price and press **Create Alert**. See [Price alerts](/alerts/price-alerts).
 
 ## 7. Save your layout
 

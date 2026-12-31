@@ -4,7 +4,7 @@ A snapshot is a picture of one chart. Save it, copy it, or, if you set up a host
 
 ## Take a snapshot
 
-Click the camera in the chart header (**Take a snapshot**). The **Chart snapshot** menu opens.
+Click the camera in the toolbar (**Take a snapshot**). The **Chart snapshot** menu opens.
 
 | Item | Shortcut (macOS) | Needs a host |
 | --- | --- | --- |

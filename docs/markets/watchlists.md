@@ -15,7 +15,7 @@ Click the sidebar button in the toolbar (**Show Watchlists** or **Hide Watchlist
 1. Click **+** (**Add Symbol**) in the sidebar header. The sheet is titled **Add to** and the list name.
 2. Search, select a result and click **Add**. See [Adding charts](/markets/adding-charts).
 
-Other ways: click the star in a chart header to add it to **Favorites**, or right-click the star to tick any list under **Add to Watchlist**.
+Other ways: point at a chart and click the star in its top right corner to add it to **Favorites**, or right-click the star to tick any list under **Add to Watchlist**.
 
 ## Work with rows
 
