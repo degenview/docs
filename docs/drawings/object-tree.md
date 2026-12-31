@@ -26,6 +26,8 @@ The buttons at the end of a row show or hide, lock and delete. A lock or a struc
 | Select a range | Click the first, then Shift-click the last |
 | Select a whole group | Click the group |
 
+A group moves or copies as a group only when you picked the group itself, by its row or by a Shift range over all of it. Drawings picked one by one are just drawings, even if they are everything in a group: dragging them away takes them out of it.
+
 Right-click the selection for **Create a group of drawings**, **Duplicate**, **Copy**, **Lock**, **Hide** and **Delete**. Delete and Backspace work too. If some of the drawings are locked, DegenView asks about them (see [Deleting locked drawings](#deleting-locked-drawings)).
 
 ![The menu for several selected drawings](/images/drawings/object-tree-menu.png){width=320}
@@ -54,13 +56,13 @@ A group with nothing left in it disappears. ⌘Z (Ctrl+Z) undoes any of these ch
 
 ## Deleting locked drawings
 
-When you delete a group, or several drawings, and some are locked, DegenView asks whether to remove those too:
+When you delete a group, several drawings, or all drawings (**Remove N drawings** in the chart's menu), and some are locked, DegenView asks whether to remove those too:
 
 - **Yes, remove them** deletes everything.
 - **No, keep them** deletes only the unlocked drawings.
 - Closing the question deletes nothing.
 
-**Don't show again** remembers your answer, and DegenView stops asking. A single locked drawing is never deleted on its own: unlock it first. ⌘Z (Ctrl+Z) brings deleted drawings back.
+**Don't show again** remembers your answer, and DegenView stops asking. A locked drawing you select on its own is never deleted: unlock it first. ⌘Z (Ctrl+Z) brings deleted drawings back.
 
 ## Name a drawing
 
@@ -71,3 +73,5 @@ Right-click it and choose **Rename**. Clearing the name goes back to its text or
 **Import from TradingView** (in the layout menu and on a new tab, and as the last step of the [Setup Assistant](/getting-started/setup-assistant)) brings over the groups in TradingView's Object tree, nested as they were, and the names you gave drawings. TradingView must have shown the layout on this computer recently.
 
 ## On other computers
+
+With [iCloud Sync](/settings/icloud-sync), a drawing changed on two computers keeps both changes when they touched different things: say, moved on one and renamed on the other. Where both changed the same thing, the later change wins.
