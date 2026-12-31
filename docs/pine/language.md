@@ -71,6 +71,11 @@ On a perpetual's chart, `syminfo.tickerid + "_OI"` follows the chart's symbol. T
 | Run time | 40 seconds per run |
 | Work per bar | 20 million operations |
 | Function call depth | 64 |
+| Array size | 100,000 elements |
+| Matrix size | 100,000 elements (rows × columns) |
+| Map size | 50,000 key-value pairs |
+
+A script that goes past one of these stops with an error.
 
 Scripts run on the [timeframe](/markets/adding-charts#timeframe) of the chart. Not every data source offers every length.
 
