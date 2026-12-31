@@ -4,7 +4,7 @@ Headlines about the market you are looking at, beside your charts, with a marker
 
 ## Open the panel
 
-Click **Show News**, the newspaper button at the right of the toolbar. The panel opens beside the charts; drag its edge to make it wider. Each tab remembers whether it is open, and so do its saved [layouts](/workspace/layouts).
+Click **Show News**, the newspaper button at the right of the toolbar. The panel opens beside the charts; drag its edge to make it wider. Each tab remembers whether it is open.
 
 At the top of the panel, choose whose news to list:
 
