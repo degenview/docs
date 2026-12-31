@@ -10,6 +10,8 @@ The report opens under the chart when you add a strategy to it. To open it again
 - Right-click the strategy's own pane and choose **Strategy Report**.
 - In the [Pine Editor](/pine/overview#open-the-pine-editor), with the strategy open, choose **… ▸ Strategy Report**.
 
+An indicator that calls `alert()` has no figures, but the same place lists the alerts it raised: with it open in the Pine Editor, choose **… ▸ Alerts**.
+
 It shows a strategy on the focused chart. With several on one chart, pick one at the top of the report. Drag its top edge to resize it, and close it with **×**.
 
 To change the strategy's inputs, open its [settings from the chart's legend](/pine/using-scripts#inputs-and-style). The report follows.
