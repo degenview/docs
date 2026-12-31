@@ -1,31 +1,23 @@
-# Pine Studio
+# Pine Editor
 
-Pine Studio is where you write, test and manage Pine Script indicators and strategies. Scripts run on your own computer, and you can put them on any chart.
+The Pine Editor is where you write, test and manage Pine Script indicators and strategies. It is a panel beside your charts, so you work on a script while you watch it on the chart. Scripts run on your own computer, and you can put them on any chart that takes scripts.
 
 Pine Script is TradingView's scripting language. DegenView runs Pine Script v6 with its own engine and is not affiliated with TradingView.
 
-![Pine Studio with a strategy on the preview chart, its report and the code editor](/images/pine/studio.png)
+![A strategy on a chart, with the Strategy Report under it and the Pine Editor beside it](/images/pine/studio.png)
 
 ## What stays on your computer
 
 Scripts are evaluated locally. Your code is not uploaded anywhere. The one exception is [Doji](/pine/ai-assistant), the AI assistant: if you use it, the open script and your message are sent to the AI provider you chose. If you never send it a message, nothing is sent.
 
-You need no account to use Pine Studio. The preview chart still loads candles from the market's data source, as any chart does.
-
-## Two places to write
-
-- The **Pine Editor** is a panel beside your charts, for working on a script while you watch it on the chart.
-- **Pine Studio** is a tab of its own, with a preview chart, the script's report and its logs.
-
-Both have the [debugger and profiler](/pine/debugger-profiler) and Doji.
-
-Both open the same saved scripts.
+You need no account to use the Pine Editor.
 
 ## Open the Pine Editor
 
 Use any of these:
 
 - Click **Pine Editor** in the toolbar of a chart tab. Click it again to close the panel.
+- On macOS, choose **View ▸ Pine Editor** in the menu bar.
 - Point at a script in the chart's [legend](/charts/indicators#the-legend) and click **Source code**. The editor opens on that script.
 - Right-click a script's own pane on a chart and choose **Open Pine Editor**.
 - Click **Indicators** in the toolbar, then **Open Pine Editor** in the picker's sidebar.
@@ -35,30 +27,32 @@ Use any of these:
 
 The panel belongs to its chart tab. Drag its left edge to make it wider or narrower. It shows the script you had open last. The first time, it starts a new one called **Untitled script**.
 
-The buttons down the right edge of the panel open Doji, the profiler and the debugger, and create an alert for the script. In the Pine Editor, the debugger and the profiler run on the candles of the chart you have selected.
+## What is in the panel
 
-- The script's name at the top opens a menu: **Save**, **Make a Copy**, **Rename…**, **New Script…** and **Open Script…**.
+At the top:
+
+- The script's name opens a menu: **New Script…**, **Open Script…**, **Save**, and what you can do with the open script, such as **Rename…**, **Duplicate** and **Delete…**.
 - **Add to chart** saves the script and puts it on the focused chart. For a script already on that chart, the button reads **Update on chart**.
 - **Save**, or ⌘S (Ctrl+S on Windows and Linux) while you type, saves the script. Charts that run it switch to the new version.
-- Problems in the script are counted at the bottom of the panel. Click the count to list them.
+- **…** has **Edit**, **Theme**, **Strategy Report** and **Editor Settings…**.
 - **×** closes the panel.
 
-## Open Pine Studio
+Below the code, the console button at the bottom left opens the [console](/pine/writing-scripts#the-console), with the script's problems and logs. Problems are counted at the bottom right. Click the count to list them.
 
-In the Pine Editor, open the **…** menu and choose **Open in New Tab** or **Open in New Window**. The script and what you typed move with it. On macOS you can also choose **View ▸ Pine Studio** in the menu bar.
+The buttons down the right edge open [Doji](/pine/ai-assistant), the [profiler and the debugger](/pine/debugger-profiler), and create a [script alert](/alerts/script-alerts). Doji, the profiler and the debugger run your script on the candles of the chart you have selected.
 
-Pine Studio is one tab. If it is already open, DegenView switches to it.
+For a strategy, the [Strategy Report](/pine/strategy-reports) opens under the chart.
 
 ## The bundled examples
 
-The first time you start DegenView, Pine Studio adds nine example scripts so you have something to try:
+The first time you open the Pine Editor, it adds nine example scripts so you have something to try:
 
 | Type | Examples |
 | --- | --- |
 | Indicators | Bollinger Squeeze, EMA Cross, Higher Timeframe Trend, MACD Histogram, Pivot Levels, RSI Zones, Stats Table, Volume Spike Alert |
 | Strategy | EMA Cross Strategy |
 
-Edit them freely. If you delete one, it stays deleted. If you already had scripts, the examples are not added.
+Edit them freely. If you delete one, it stays deleted; **Add Example Scripts** in the script's menu brings back the missing ones. If you already had scripts, the examples are not added.
 
 ## Where your scripts live
 
@@ -76,7 +70,7 @@ You can back these files up or edit them in another editor. DegenView notices ch
 
 Because scripts are plain files, you can also vibe-code them with a coding agent such as Claude Code, Codex or Cursor. Point the agent at the **Scripts** folder (make it the agent's working folder), then describe the script you want.
 
-- New and changed `.pine` files show up in the Pine Studio list within a couple of seconds. Open one to see it on the preview chart.
+- New and changed `.pine` files show up in the Pine Editor's [script picker](/pine/writing-scripts#the-script-picker) within a couple of seconds. Open one and click **Add to chart** to see it on your chart. For a script already on a chart, press ⌘S (Ctrl+S) in the editor to update it there.
 - Errors appear in the **Problems** tab. Paste them back to the agent, or connect it through the [MCP server](/mcp/setup) so it can compile a script and read the diagnostics itself.
 - Start every file with `//@version=6`, and tell the agent which features are not supported. See [What Pine supports](/pine/language).
 - Let the agent edit only the `.pine` files. Leave the **ScriptMetadata** folder next to **Scripts** alone, because it holds each script's saved revisions and settings.
@@ -84,7 +78,7 @@ Because scripts are plain files, you can also vibe-code them with a coding agent
 
 ## Where to go next
 
-- [Writing scripts](/pine/writing-scripts): the editor, the preview chart and the drawer tabs.
+- [Writing scripts](/pine/writing-scripts): the script picker, the editor and the console.
 - [Using scripts on charts](/pine/using-scripts): add a script to a chart and change its settings.
 - [Debugger and profiler](/pine/debugger-profiler): find bugs and slow lines.
 - [Doji](/pine/ai-assistant): ask the AI assistant to explain or change a script.

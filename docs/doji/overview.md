@@ -22,7 +22,7 @@ The window button next to **−** moves Doji to another place. The chat stays th
 | **Sidebar** | A column at the right of the app, beside your chart. |
 | **Separate window** | A window of its own, for example on a second screen. |
 
-In [Pine Studio](/pine/ai-assistant), ⌘J opens Doji's panel under the editor, which works on the open script.
+The [Pine Editor](/pine/ai-assistant) also has its own Doji panel, which works on the open script. Open it with the Doji button at the right edge of the editor.
 
 ## Ask for something
 

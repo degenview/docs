@@ -1,12 +1,12 @@
 # Libraries
 
-A library is a Pine script that holds code other scripts can reuse: functions, types, enums and methods. You write it once in Pine Studio, then `import` it into any indicator, strategy or other library.
+A library is a Pine script that holds code other scripts can reuse: functions, types, enums and methods. You write it once in the [Pine Editor](/pine/overview#open-the-pine-editor), then `import` it into any indicator, strategy or other library.
 
 A library plots nothing and cannot be added to a chart. It only exists to be imported.
 
 ## Write a library
 
-1. In Pine Studio, click **New Script** and give it a name, for example `MathUtils`.
+1. In the Pine Editor, open the script's menu, choose **New Script…** and give it a name, for example `MathUtils`.
 2. Replace the code with a `library()` declaration, then mark what you want to share with `export`:
 
 ```text
@@ -70,7 +70,7 @@ Types, enums and methods work the same way. A library's type is written with the
 - Right-click a library in the [script picker](/pine/writing-scripts#the-script-picker) for **Rename**, **Duplicate**, **Export…** and **Delete**. **Add to Chart** and **Create Alert** are not offered, and libraries do not appear in a chart's indicator picker.
 - The [debugger](/pine/debugger-profiler) steps over library functions instead of into them.
 - A `log.*()` call inside a library is labelled with the library's name in the **Logs** tab. Open it to go to the line in the library.
-- Imports work in the preview, on charts, in alerts and over [MCP](/mcp/setup).
+- Imports work on charts, in alerts and over [MCP](/mcp/setup).
 
 ## Import errors
 
@@ -90,7 +90,7 @@ These show in **Problems** on the line of the `import`.
 
 ## Using libraries from TradingView
 
-A script from TradingView that imports a published library, such as `import TradingView/ta/14 as tvta`, looks for a library of that name among yours. DegenView does not download published libraries. To use one, copy its source into a new script in Pine Studio, make sure it starts with `library("Name")`, and save it under the name in the import line. Check the library's licence before you copy it.
+A script from TradingView that imports a published library, such as `import TradingView/ta/14 as tvta`, looks for a library of that name among yours. DegenView does not download published libraries. To use one, copy its source into a new script in the Pine Editor, make sure it starts with `library("Name")`, and save it under the name in the import line. Check the library's licence before you copy it.
 
 ::: tip
 Name a library after what it does, such as `MathUtils` or `Sessions`, and use a short alias such as `mu`, so calls like `mu.half(close)` stay readable.

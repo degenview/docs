@@ -4,11 +4,11 @@ DegenView keeps your work in tabs. Each tab holds its own set of charts, and you
 
 ## What the tab strip shows
 
-Most tabs are chart tabs. Two special tabs also exist, one of each: the Portfolio Tracker and Pine Studio. Open the Portfolio Tracker with its button at the right of the toolbar, and Pine Studio from the [Pine Editor](/pine/overview#open-pine-studio).
+Most tabs are chart tabs. There is also one special tab, the Portfolio Tracker: open it with its button at the right of the toolbar.
 
 A chart tab shows the market logo, symbol, an up or down arrow, live price, percent change and the layout name after a slash. It follows the tab's focused chart. Prediction markets and CoinMarketCap charts show no price.
 
-![The tab strip with a chart tab and a Pine Studio tab](/images/getting-started/layout-tab.png)
+![The tab strip with a chart tab, above its charts](/images/getting-started/layout-tab.png)
 
 Many tabs shrink to just a logo, and then the strip scrolls. The **+** button stays at the end.
 

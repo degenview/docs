@@ -8,7 +8,7 @@ Pick whichever is nearest:
 
 1. **From the indicator picker.** Click a chart, then **Indicators** in the toolbar. Your saved indicators and strategies are under **My scripts**, or search for one by name. Click it, then **Add to chart**. Libraries are not listed, and line charts offer no scripts. A script already on the chart shows **On chart**, and its button reads **Add another copy**. See [Indicators](/charts/indicators).
 2. **From chart settings.** Open **Chart settings ▸ Scripts**. Switch a script on under **Available** (**Your scripts** while none runs yet). Scripts already running are under **On this chart**.
-3. **From Pine Studio.** Right-click a script in the [script picker](/pine/writing-scripts#the-script-picker) and choose **Add to Chart**. It goes to the chart you have focused.
+3. **From the Pine Editor.** Click **Add to chart** above the script you have open, or right-click a script in the [script picker](/pine/writing-scripts#the-script-picker) and choose **Add to Chart**. It goes to the chart you have focused.
 
 ![The Scripts page of chart settings, before any script is saved](/images/charts/settings-scripts.png)
 
@@ -28,7 +28,9 @@ Each script on a chart gets a row in the [legend](/charts/indicators#the-legend)
 | --- | --- |
 | **Hide** / **Show** | Hides or shows the script on this chart. |
 | **Settings…** | Opens the inputs and style popover. |
+| **Source code** | Opens a script of yours in the [Pine Editor](/pine/overview#open-the-pine-editor). |
 | **Pine logs** | Opens the script's log messages on the chart. |
+| **Strategy Report** | For strategies: opens the [report](/pine/strategy-reports) under the chart. |
 | **Create Alert** | Opens the script alert editor with this chart's market and the script's inputs. |
 | **Reset points…** | For scripts with time or price inputs: click them on the chart again. |
 | **Remove** | Takes the script off this chart. |
@@ -69,13 +71,13 @@ Undo also reverts changing a script's settings, hiding, reordering or removing i
 
 ## Pine logs
 
-If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its menu to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab in [Pine Studio](/pine/writing-scripts). It keeps the last 10,000 historical messages and 50,000 live ones.
+If a script calls `log.info()`, `log.warning()` or `log.error()`, choose **Pine logs** from its menu to read the messages next to the chart. You can search, filter by level and jump to the bar or source line that wrote one. The same view is the **Logs** tab of the [Pine Editor's console](/pine/writing-scripts#the-console). It keeps the last 10,000 historical messages and 50,000 live ones.
 
 ![The Logs view with search and level filters](/images/pine/logs.png)
 
 ## Strategies
 
-A strategy places simulated trades on the chart's bars. Its results appear in **Chart settings ▸ Scripts**, under **Backtest**: figures, an equity curve and the trade list. The numbers come from candles only. Orders are [sized and margined](/pine/strategy-reports#order-sizes-and-margin) as on TradingView. The Report tab in Pine Studio goes further, with a Monte Carlo simulation of the trades. See [Strategy reports](/pine/strategy-reports) and [What Pine supports](/pine/language).
+A strategy places simulated trades on the chart's bars. When you add one, the [Strategy Report](/pine/strategy-reports) opens under the chart. **Chart settings ▸ Scripts** also has a summary under **Backtest**: figures, an equity curve and the trade list. The numbers come from candles only. Orders are [sized and margined](/pine/strategy-reports#order-sizes-and-margin) as on TradingView. The Strategy Report goes further than the summary, with a Monte Carlo simulation of the trades. See [Strategy reports](/pine/strategy-reports) and [What Pine supports](/pine/language).
 
 ## Alerts
 

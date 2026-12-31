@@ -14,7 +14,7 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Previous tab | ⌃⇧Tab | Ctrl+Shift+Tab |
 | Open Settings | ⌘, | Ctrl+, |
 | Open or close [Doji](/doji/overview), the AI assistant | ⌘J | Ctrl+J |
-| Save the layout (or the script, while you type in Pine Studio or the Pine Editor) | ⌘S | Ctrl+S |
+| Save the layout (or the script, while you type in the Pine Editor) | ⌘S | Ctrl+S |
 | Search for a symbol (change the focused chart's market) | ⌘K | Ctrl+K |
 | Undo | ⌘Z | Ctrl+Z |
 | Redo | ⇧⌘Z | Ctrl+Y or Ctrl+Shift+Z |
@@ -73,13 +73,14 @@ See [Charts and navigation](/charts/charts).
 | Step back, step forward | Shift+← and Shift+→ | Shift+← and Shift+→ |
 | Play or pause | Shift+↓ | Shift+↓ |
 
-## Pine Studio editor
+## Pine Editor
+
+These, and the debugger and profiler shortcuts below, work while you type in the [Pine Editor](/pine/overview#open-the-pine-editor).
 
 | Action | macOS | Windows and Linux |
 |---|---|---|
 | New script | ⌘N | Ctrl+N |
 | Open the script picker | ⌃⌘S | Ctrl+B |
-| Show or hide the preview chart | ⌥⌘P | Ctrl+Shift+P |
 | Find | ⌘F | Ctrl+F |
 | Find next, find previous | ⌘G, ⇧⌘G | F3 or Ctrl+G, Shift+F3 |
 | Comment or uncomment | ⌘/ | Ctrl+/ |
@@ -92,7 +93,7 @@ See [Charts and navigation](/charts/charts).
 | Select all matches | ⌥F3 or ⌃⌘G | Alt+F3 |
 | Add cursor above, below | ⌃⇧↑ and ⌃⇧↓ | Ctrl+Alt+↑ and Ctrl+Alt+↓ |
 
-## Pine Studio debugger and profiler
+## Pine debugger and profiler
 
 | Action | macOS | Windows and Linux |
 |---|---|---|

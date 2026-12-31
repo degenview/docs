@@ -1,6 +1,6 @@
 # Debugger and profiler
 
-The debugger lets you stop a script on a line and look at its values. The profiler shows which lines take the most time. Both are in the [Pine Editor](/pine/overview#open-the-pine-editor) beside a chart and in Pine Studio. In the Pine Editor they use the candles of the selected chart. In Pine Studio they use the preview chart's candles.
+The debugger lets you stop a script on a line and look at its values. The profiler shows which lines take the most time. Both are in the [Pine Editor](/pine/overview#open-the-pine-editor), and both use the candles of the selected chart, with the inputs the script has there. A script that is not on that chart, or is on it more than once, runs with its default inputs.
 
 ![The debugger paused on a breakpoint, with variables listed under the editor (example script)](/images/pine/debugger.png)
 
@@ -23,11 +23,11 @@ Right-click a breakpoint and choose **Edit Breakpoint…** to set:
 - **Hit count**: stop on the nth hit, every nth, or after the nth.
 - **Log a message instead of stopping**: write text to the **Logs** tab. Put an expression in braces, like `{close}`.
 
-While a debugging session runs, the Logs tab shows its messages, both from `log.*()` calls and from these. In the Pine Editor, click **Logs** at the bottom right of the panel to open it. **Scroll to bar** and the bar range then work on the selected chart.
+While a debugging session runs, the Logs tab shows its messages, both from `log.*()` calls and from these. To open it, click the console button at the bottom left of the editor and choose **Logs**. **Scroll to bar** and the bar range then work on the selected chart.
 
 ### Stop at a bar
 
-Use **Stop at bar** to pause at the start of a chosen bar. Click **Select bar** and then a candle, type a bar number (0 is the oldest), or enter a date and time in UTC.
+Use **Stop at bar** to pause at the start of a chosen bar. Click **Select bar** and then a candle on the chart, type a bar number (0 is the oldest), or enter a date and time in UTC.
 
 ### Shortcuts
 
@@ -43,7 +43,7 @@ Use **Stop at bar** to pause at the start of a chosen bar. Click **Select bar** 
 | Restart | ⇧⌘R | Ctrl+Shift+F5 |
 | Set or clear breakpoint | F9 | F9 |
 
-On a Mac, the function keys may need Fn held down.
+The shortcuts work while you type in the editor. On a Mac, the function keys may need Fn held down.
 
 ## Profile a script
 
@@ -51,7 +51,7 @@ The profiler is off until you turn it on.
 
 1. Click the stopwatch button at the right edge of the editor, or press ⌥⌘R (Ctrl+Alt+R on Windows and Linux).
 2. DegenView runs the script once on the chart's candles. The status reads **Profiling…** and then **Profile ready**.
-3. A bar and a percentage appear beside the line numbers. The three hottest regions get a flame. Click a row in the **Profile** tab to jump to that code.
+3. A bar and a percentage appear beside the line numbers. The three hottest regions get a flame. The **Profile** tab opens in the console; click a row to jump to that code.
 
 ![The profiler showing time per line and the hottest lines](/images/pine/profiler.png)
 

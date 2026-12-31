@@ -44,7 +44,7 @@ Click the Doji button in the toolbar (or press ⌘J) to ask about your charts, o
 
 ## Next steps
 
-- Write your own indicators in [Pine Studio](/pine/overview).
+- Write your own indicators in the [Pine Editor](/pine/overview).
 - Practise with [paper trading](/trading/paper-trading) or [replay](/trading/replay) a past market.
 - Track what you own in the [portfolio](/portfolio/overview).
 - See all [keyboard shortcuts](/reference/shortcuts).

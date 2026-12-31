@@ -4,7 +4,7 @@ DegenView runs Pine Script **version 6** with its own engine. Most everyday indi
 
 ## What works
 
-- Indicators, strategies and libraries. A script can import your own libraries from Pine Studio. See [Libraries](/pine/libraries).
+- Indicators, strategies and libraries. A script can import your own libraries. See [Libraries](/pine/libraries).
 - Plots, fills, shapes, arrows, background and candle colours, labels, lines, boxes, tables, polylines and line fills.
 - Inputs of every common type: numbers, true/false, colours, text, time, price, source, symbol, session, timeframe and drop-down lists.
 - The `ta`, `math`, `str` and `color` libraries, plus arrays, maps and matrices.
@@ -100,7 +100,7 @@ If a script fails while running, it stops and keeps the bars it already drew. Wa
 ## If a script from TradingView does not work
 
 1. **Check the version line.** It must be `//@version=6`. Scripts written for version 5 or older are rejected. Update them using TradingView's version 6 migration guide, then paste again.
-2. **Read Problems.** Open the **Problems** tab in [Pine Studio](/pine/writing-scripts). Click an item to jump to its line.
+2. **Read Problems.** Click the problems count at the bottom of the [Pine Editor](/pine/writing-scripts#the-console). Click an item to jump to its line.
 3. **Look for warnings about `na`.** They name the feature that is missing.
 4. **Do not name a variable like a built-in.** Writing `open = 1` gives a warning, or an error if the script already used the built-in.
 5. **Try a smaller version.** Remove parts until it runs, or use the [debugger](/pine/debugger-profiler) to see where values go wrong.
