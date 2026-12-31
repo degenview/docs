@@ -39,7 +39,7 @@ Chart type, **Indicators** and **Chart settings** act on the focused chart, the 
 
 | Do this | Result |
 | --- | --- |
-| Drag the plot | Pans. Dragging up or down also moves the price range and turns autoscale off. |
+| Drag the plot | Pans through time. With [**Auto (fits data to screen)**](/charts/price-scale) unticked it also moves the price range up and down; with it ticked the prices stay fitted. |
 | Mouse wheel | Zooms the bars. The newest bar stays where it is, so you zoom in on the latest candles. |
 | ⌘ + wheel (Ctrl + wheel on Windows and Linux) | Zooms the bars around the pointer. The candle under the pointer stays under it. |
 | Pinch on a trackpad | Same as ⌘ + wheel: zooms around the pointer. Spread your fingers to show fewer bars. |
