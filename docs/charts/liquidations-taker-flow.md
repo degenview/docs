@@ -10,7 +10,7 @@ Liquidations and Taker flow read the exchanges' public sockets. They need no key
 
 ## Open the panel
 
-Click the flame in the toolbar, to the right of the watchlist button (**Show Market Flow** or **Hide Market Flow**), or the cross in the panel's header to close it. Each tab remembers whether it is open while DegenView runs, but a tab starts with it closed the next time you launch.
+Click the flame in the [right sidebar](/charts/charts#the-right-sidebar) (**Show Market Flow** or **Hide Market Flow**), or the cross in the panel's header to close it. Each tab remembers whether it is open while DegenView runs, but a tab starts with it closed the next time you launch.
 
 The panel only listens while it is drawn, and only for the mode on show. Close it, or leave the tab, and the sockets close within a few seconds. Nothing is collected in the background, so when you open it again it starts from an empty hour.
 

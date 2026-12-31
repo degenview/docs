@@ -6,7 +6,7 @@ The **Object tree** lists everything on a chart: its symbol, compared markets, i
 
 ## Open it
 
-- Click the layers button at the right end of the toolbar, or press ⌥O (Alt+O on Windows and Linux).
+- Click the layers button in the [right sidebar](/charts/charts#the-right-sidebar), or press ⌥O (Alt+O on Windows and Linux).
 - Or right-click an empty part of the chart and choose **Object tree**.
 
 The tree shows the chart you are working on and follows you to another one.
