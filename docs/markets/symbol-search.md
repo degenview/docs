@@ -210,7 +210,7 @@ Type the symbol, the name or the usual ticker: `gold`, `ES`, `corn`, `EURUSD`. O
 - Intraday candles are counted from the time the session opens. Exchange holidays are not taken into account.
 - Index, metal, energy and Treasury futures and currency pairs have Yahoo's own 1h candles, so their 1h, 2h and 4h charts reach back about two years. Shorter ones reach back about 59 days. Grains build their hours from 30 minutes, so those reach back about 59 days too. On a future, the volume of the hour after the daily break (18:00 New York) is only known for the last 59 days, so older 2h and 4h candles that open then show less volume.
 - Currency pairs have no volume. Grains have it on intraday candles only.
-- A currency pair's daily candle is Yahoo's own, which starts at midnight UTC in winter, not at 17:00 New York.
+- A currency pair's daily candle of the last two years runs from 17:00 to 17:00 New York, like its intraday charts. Older ones are Yahoo's own: they run from midnight to midnight in London, and from August 2010 on their close is an estimate, the price the next day opened at.
 - They have no company events or pre and post market price, and cannot be added to a [portfolio](/portfolio/transactions).
 
 A watchlist imports one as `YAHOO:GC=F`.
