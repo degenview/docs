@@ -37,7 +37,7 @@ At the top:
 - **…** has **Edit**, **Theme**, **Strategy Report** and **Editor Settings…**.
 - **×** closes the panel.
 
-Below the code, the console button at the bottom left opens the [console](/pine/writing-scripts#the-console), with the script's problems and logs. Problems are counted at the bottom right. Click the count to list them.
+Below the code, the console button at the bottom left opens the [console](/pine/writing-scripts#the-console), with the script's problems and logs. A script with errors or warnings puts a dot on that button; click it to list them.
 
 The buttons down the right edge open [Doji](/pine/ai-assistant), the [profiler and the debugger](/pine/debugger-profiler), and create a [script alert](/alerts/script-alerts). Doji, the profiler and the debugger run your script on the candles of the chart you have selected.
 

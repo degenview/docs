@@ -55,7 +55,7 @@ The profiler is off until you turn it on.
 
 ![The profiler showing time per line and the hottest lines](/images/pine/profiler.png)
 
-A profile goes out of date when you edit the script, change an input, or the data changes. The tab then says **Profile out of date**. Run it again to refresh.
+A profile goes out of date when you edit the script, change an input, the symbol, the timeframe or the theme, or load more history. New prices and new candles leave it as it is. The tab then says **Profile out of date**. Run it again to refresh.
 
 ::: tip
 Times include the profiler's own overhead, so a profiled run is slower than a normal one. Use the numbers to compare lines with each other, not as exact timings.

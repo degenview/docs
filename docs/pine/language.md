@@ -100,7 +100,7 @@ If a script fails while running, it stops and keeps the bars it already drew. Wa
 ## If a script from TradingView does not work
 
 1. **Check the version line.** It must be `//@version=6`. Scripts written for version 5 or older are rejected. Update them using TradingView's version 6 migration guide, then paste again.
-2. **Read Problems.** Click the problems count at the bottom of the [Pine Editor](/pine/writing-scripts#the-console). Click an item to jump to its line.
+2. **Read Problems.** Click the console button, marked with a dot, at the bottom of the [Pine Editor](/pine/writing-scripts#the-console). Click an item to jump to its line.
 3. **Look for warnings about `na`.** They name the feature that is missing.
 4. **Do not name a variable like a built-in.** Writing `open = 1` gives a warning, or an error if the script already used the built-in.
 5. **Try a smaller version.** Remove parts until it runs, or use the [debugger](/pine/debugger-profiler) to see where values go wrong.

@@ -26,7 +26,7 @@ Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Sho
 
 ## The editor
 
-The status line under the code shows how many lines changed since the last save (+N −N) and whether the script has problems. **Save** is at the top of the panel. Click a coloured mark in the gutter to see, compare or restore a change. Closing the panel keeps what you typed. If you close the chart tab or quit with unsaved edits, DegenView asks first.
+The status line under the code shows how many lines changed since the last save (+N −N). A dot on the console button says the script has problems. **Save** is at the top of the panel. Click a coloured mark in the gutter to see, compare or restore a change. Closing the panel keeps what you typed. If you close the chart tab or quit with unsaved edits, DegenView asks first.
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
