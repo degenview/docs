@@ -43,7 +43,7 @@ Choose **Rename Tab…**, type a name (up to 60 characters) and press Return. Es
 - **Windows and Linux:** DegenView draws its own title bar and window buttons, with no menu bar. A full screen button and a settings button sit beside them, and closing the last window quits the app. Full screen (F11) covers the taskbar; the button or F11 takes you back.
 - **Linux on Wayland:** you cannot drop a tab onto another window. Use **Move Tab to Window**.
 
-Window sizes and positions are not remembered between launches. More in [Platforms](/reference/platforms).
+DegenView remembers the window's size and whether it was maximized or full screen. On macOS it also remembers its position, as long as your displays are the same. More in [Platforms](/reference/platforms).
 
 ## When you reopen the app
 
