@@ -18,9 +18,13 @@ The **Providers** button hides publishers you do not want. Your choice of list a
 
 Each row shows the markets a story is about, how long ago it appeared, who published it and the headline. A story that arrives while you watch is briefly lit. Scroll to the end to load older stories from Alpaca.
 
+![The news panel beside a TSLA chart, with the popup of the marker open on the newest candle](/images/charts/news-marker.png)
+
 ## Read a story
 
 Click a row. The panel shows the headline and as much of the story as the source provides, with a link to the publisher for the rest. The buttons at the top go back to the list, to the previous or next story, and copy the link.
+
+![A story open in the news panel, with a link to the publisher](/images/charts/news-story.png)
 
 ## The marker on the chart
 
