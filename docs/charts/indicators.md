@@ -44,7 +44,7 @@ Ichimoku, Parabolic SAR, the channels, the ribbon, VWAP, Williams Fractals and L
 
 The sidebar groups the list:
 
-- **Yours**: **Favorites**, **Recents**, **My scripts** (your saved Pine scripts) and **Open Pine Studio**.
+- **Yours**: **Favorites**, **Recents**, **My scripts** (your saved Pine scripts) and **Open Pine Editor**.
 - **Built-in**: **Overlays** and **Separate pane**.
 - **Library**: **Discover**, a popular row followed by the rest in a shuffled order (click **Shuffle** for another), and **All indicators**.
 - **Families**: Trend, Momentum, Volatility, Volume & Flow and Structure.
@@ -69,7 +69,7 @@ Hover a row for its buttons:
 
 - The eye hides or shows the indicator and keeps its settings. A hidden indicator keeps its row, and a script keeps its pane.
 - **Settings** opens the options. Only EMA and Pine scripts have it; for EMA you pick the period.
-- **Source code** opens a script you saved yourself in [Pine Studio](/pine/writing-scripts). Bundled indicators have no such button.
+- **Source code** opens a script you saved yourself in the [Pine Editor](/pine/overview#open-the-pine-editor) beside the chart. Bundled indicators have no such button.
 - **Remove** takes it off the chart.
 - **More** opens a menu: also **Visual order**, **EMA period**, **Reset points…**, **Pine logs** and **Object tree**, where they apply.
 

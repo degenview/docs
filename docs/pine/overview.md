@@ -12,14 +12,36 @@ Scripts are evaluated locally. Your code is not uploaded anywhere. The one excep
 
 You need no account to use Pine Studio. The preview chart still loads candles from the market's data source, as any chart does.
 
-## How to open it
+## Two places to write
+
+- The **Pine Editor** is a panel beside your charts, for working on a script while you watch it on the chart.
+- **Pine Studio** is a tab of its own, with a preview chart, the script's report, the debugger, the profiler and Doji.
+
+Both open the same saved scripts.
+
+## Open the Pine Editor
 
 Use any of these:
 
-- Click the **Pine Studio** icon in the toolbar, next to **Portfolio Tracker**.
-- Right-click a script's own pane on a chart and choose **Open Pine Studio**.
-- Click **Indicators** in the toolbar, then **Open Pine Studio** in the picker's sidebar.
-- In **Chart settings ▸ Scripts**, click **Pine Studio** (**Open Pine Studio** when you have no scripts yet).
+- Click **Pine Editor** in the toolbar of a chart tab. Click it again to close the panel.
+- Point at a script in the chart's [legend](/charts/indicators#the-legend) and click **Source code**. The editor opens on that script.
+- Right-click a script's own pane on a chart and choose **Open Pine Editor**.
+- Click **Indicators** in the toolbar, then **Open Pine Editor** in the picker's sidebar.
+- In **Chart settings ▸ Scripts**, click **Pine Editor** (**Open Pine Editor** when you have no scripts yet).
+
+![The Pine Editor beside a chart, with the script it runs](/images/pine/editor-beside-chart.png)
+
+The panel belongs to its chart tab. Drag its left edge to make it wider or narrower.
+
+- The script's name at the top opens a menu: **Save**, **Make a Copy**, **Rename…**, **New Script…** and **Open Script…**.
+- **Add to chart** saves the script and puts it on the focused chart. For a script already on that chart, the button reads **Update on chart**.
+- **Save**, or ⌘S (Ctrl+S on Windows and Linux) while you type, saves the script. Charts that run it switch to the new version.
+- Problems in the script are counted at the bottom of the panel. Click the count to list them.
+- **×** closes the panel.
+
+## Open Pine Studio
+
+In the Pine Editor, open the **…** menu and choose **Open in New Tab** or **Open in New Window**. The script and what you typed move with it. On macOS you can also choose **View ▸ Pine Studio** in the menu bar.
 
 Pine Studio is one tab. If it is already open, DegenView switches to it.
 
