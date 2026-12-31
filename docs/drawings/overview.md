@@ -113,7 +113,7 @@ Picking and moving work as in TradingView.
 - Click an empty spot to clear the selection.
 - While one drawing is selected, its prices and dates are tagged on the price and time axes in the drawing's colour, and the range between them is tinted. A horizontal line shows only its price, a vertical line only its date, and freehand strokes show none.
 
-A floating toolbar appears next to it with colours, thickness, line style, text, settings, lock, hide, duplicate and delete (red).
+A floating toolbar appears next to it with [templates](#templates-and-defaults), colours, thickness, line style, text, settings, lock, hide, duplicate and delete (red).
 
 ![A selected line with its floating toolbar](/images/drawings/selected-line.png)
 
@@ -127,7 +127,13 @@ Right-click a drawing for its menu: **Settings…**, **Copy**, **Duplicate**, **
 
 ### Templates and defaults
 
-The **Template** button in the dialog saves a tool's style as a template, applies one, makes the current style the default for new drawings of that tool, or resets it. Templates are per tool and carry style only. Saving under a name that is already taken asks whether to replace that template with the current style, so you can correct a template without deleting it first. They are separate from [chart templates](/charts/settings-templates).
+The **Templates** button, first on the floating toolbar of one selected, unlocked drawing, lists the templates saved for that tool: pick one to apply it. **Save as template…** saves the drawing's look under a name, and **Reset to the default style** puts back the tool's built-in look.
+
+![The Templates menu on a selected line's toolbar](/images/drawings/templates-menu.png)
+
+The **Template** button in the properties dialog does the same, and also renames and deletes templates. **Make this the default** and **Forget my default** are there too. A new drawing starts with the look you last gave a drawing of that tool.
+
+Templates are per tool and keep the style and the text. Saving under a name that is already taken asks whether to replace that template, so you can correct a template without deleting it first. They are separate from [chart templates](/charts/settings-templates).
 
 ### Copy, paste and undo
 
