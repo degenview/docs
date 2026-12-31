@@ -39,6 +39,16 @@ For example:
 
 What Doji draws is yours to edit, delete and undo like any other drawing.
 
+## Test a strategy of yours
+
+Describe it in your own words, or click **Turn my trading strategy into a backtest** on a new chat (in Act mode).
+
+1. Doji asks for what you left out, such as the market and timeframe, the exit, the stop, the position size, commission and slippage.
+2. It lists the rules back. Nothing is written until you confirm them, or change them.
+3. It writes a [strategy](/pine/overview), adds it to a chart and reports the result: the dates covered, the number of trades, net profit, the largest drawdown.
+
+A backtest shows what the rules would have done, not what they will do. A few trades prove little, and changing rules until the past looks good fits them to the past.
+
 ## Ask and Act
 
 The switch under the chat decides what Doji may do:
