@@ -40,4 +40,4 @@ To turn it off, open **Chart settings ▸ Events** and switch off **Latest news*
 | **Yahoo Finance** | Stocks, indices, futures, currency pairs, metals and coins | Nothing. |
 | **Cointelegraph**, **The Block**, **Decrypt** | Coins | Nothing. |
 
-Prediction markets, [formula charts](/markets/formulas) and [your own data](/markets/your-own-data) have no news.
+Prediction markets, DEX pools, [formula charts](/markets/formulas) and [your own data](/markets/your-own-data) have no news.
