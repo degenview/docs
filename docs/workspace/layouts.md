@@ -46,13 +46,13 @@ The line across the top of the page moves. Click the pause button in the page's 
 - Missing charts are copies of the selected chart.
 - If the tab has more charts than the grid holds, DegenView names the ones it would close and asks first. There is no Undo for a closed chart.
 
-You can also copy or close single charts: right-click a plot and choose **Duplicate chart** or **Remove chart**, or click the ✕ in a chart's header. A copy keeps the drawings, indicators and scripts, but not the alerts.
+You can also copy or close single charts: right-click a plot and choose **Duplicate chart** or **Remove chart**, or point at a chart and click the ✕ in its top right corner. A copy keeps the drawings, indicators and scripts, but not the alerts.
 
 ## Arrange charts in columns
 
 Charts sit in columns, two by default. Each new chart goes to the shorter column, and every column fills the full height.
 
-1. Drag a chart by the grip at the top left of its header.
+1. Point at a chart and drag it by the grip in its top right corner.
 2. Drop it between charts to reorder, or into another column to move it.
 3. Drop it on the strip at the right edge to start a new column. The strip appears after a moment.
 

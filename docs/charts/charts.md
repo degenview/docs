@@ -6,16 +6,15 @@ Every chart is a card in your tab. This page covers what is on a card and how to
 
 The top of each card is its header, left to right:
 
-- A grip to drag the card to a new place.
 - The source logo and the market name. Click either to open **Chart settings**.
-- Beside the market name or the price, the change in percent across the bars you see.
-- On the right: a star for **Favorites**, a camera for [snapshots](/charts/snapshots) and a bell for [price alerts](/alerts/price-alerts). Prediction-market and CoinMarketCap charts have no bell.
+- After the name, how far the last bar moved.
+- At the right end, while the pointer is on the chart: a star for **Favorites**, a grip to [drag the card to a new place](/workspace/layouts#arrange-charts-in-columns) and, in a tab with several charts, a cross to remove it. On a touch screen they are always there.
 
 The change follows the title, like `+7.60 (+2.94%)`: how far one bar closed from the close before it. It reads the last bar, or the bar under the pointer while you hover, and takes that bar's colour; on line and area charts it is green when the price rose and red when it fell. On a narrow card it moves under the title, beside the price. Prediction-market and CoinMarketCap charts show the percent alone, for the leading outcome where there are several.
 
-The chart type and the indicator picker are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
+The chart type, the indicator picker, [price alerts](/alerts/price-alerts) and [snapshots](/charts/snapshots) are not in the header. They are buttons in the toolbar above the cards, and they act on the focused chart.
 
-Under the header is the plot, with the price axis on the right and the time axis at the bottom ([pick how its dates and times read](/charts/settings-templates#dates-and-times)). Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). A line of open, high, low and close values stands above them, for the bar under the pointer or else the last one. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
+Under the header is the plot, with the price axis on the right and the time axis at the bottom ([pick how its dates and times read](/charts/settings-templates#dates-and-times)). Indicators are listed at the top left of the plot, in a [legend](/charts/indicators#the-legend). A gray line of open, high, low and close values stands above them, for the bar under the pointer or else the last one. A **Replay** badge appears in the header during [replay](/trading/replay). Right-click anywhere for the menus described in [Chart settings & templates](/charts/settings-templates).
 
 ## The toolbar
 

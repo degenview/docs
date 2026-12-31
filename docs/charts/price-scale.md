@@ -13,7 +13,7 @@ The price scale is the axis on the right of a chart. It has four modes, set per 
 
 ## How to change the mode
 
-- Click the small button where the price and time axes meet, and pick a mode from the menu.
+- Point at the chart, click the small button that appears where the price and time axes meet, and pick a mode from the menu.
 - Right-click the price axis and pick a mode.
 - Open **Chart settings ▸ Appearance**, then **Price axis ▸ Scale**.
 - Press ⌥P for Percent or ⌥L for Logarithmic (Alt+P and Alt+L on Windows and Linux). Pressing the active mode's key returns to Regular. They act on the focused chart and are ignored while you are typing in a text field. Indexed to 100 has no shortcut.
