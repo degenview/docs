@@ -13,13 +13,14 @@ Shortcuts that act on a chart use the focused chart, and are ignored while you t
 | Next tab | ⌃Tab | Ctrl+Tab |
 | Previous tab | ⌃⇧Tab | Ctrl+Shift+Tab |
 | Open Settings | ⌘, | Ctrl+, |
+| Full screen | ⌃⌘F | F11 |
 | Open or close [Doji](/doji/overview), the AI assistant | ⌘J | Ctrl+J |
 | Save the layout (or the script in Pine Studio) | ⌘S | Ctrl+S |
 | Search for a symbol (change the focused chart's market) | ⌘K | Ctrl+K |
 | Undo | ⌘Z | Ctrl+Z |
 | Redo | ⇧⌘Z | Ctrl+Y or Ctrl+Shift+Z |
 
-On macOS, ⌃⌘F or **View ▸ Enter Full Screen** puts the window in front into full screen. The same key, or **View ▸ Exit Full Screen**, takes it out again.
+Full screen covers the Dock or taskbar. The same key takes the window out again. On macOS you can also use **View ▸ Enter Full Screen** and **Exit Full Screen**. On Windows and Linux there is a full screen button beside the settings button. In a Pine Studio tab, F11 is the debugger's **Step into**, so use the button there.
 
 ## Charts and drawings
 
