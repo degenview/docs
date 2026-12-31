@@ -31,7 +31,7 @@ Use any of these:
 
 ![The Pine Editor beside a chart, with the script it runs](/images/pine/editor-beside-chart.png)
 
-The panel belongs to its chart tab. Drag its left edge to make it wider or narrower.
+The panel belongs to its chart tab. Drag its left edge to make it wider or narrower. It shows the script you had open last. The first time, it starts a new one called **Untitled script**.
 
 - The script's name at the top opens a menu: **Save**, **Make a Copy**, **Rename…**, **New Script…** and **Open Script…**.
 - **Add to chart** saves the script and puts it on the focused chart. For a script already on that chart, the button reads **Update on chart**.
