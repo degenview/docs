@@ -44,7 +44,7 @@ You see the same box as with the **Ruler**: percent and price change, bars and t
 
 To remove it, click the chart, drag the chart, press Esc or right-click. Shift-click an empty spot to start the next one. It also goes when you pick another tool, change the market or timeframe, or click another chart.
 
-Over a drawing, a Shift-click selects several drawings. A Shift-drag over a drawing that is not selected measures, and a Shift-drag on a selected one [moves it](#shift-while-drawing).
+With nothing selected, Shift over a drawing measures too. With a selection, a Shift-click on a drawing selects it, and a Shift-drag on a selected one [moves it](#shift-while-drawing). Shift does not select several; use ⌘ (or Ctrl), as under [Select and edit](#select-and-edit).
 
 ::: info Newer builds
 Measuring over a drawing is newer than the last release candidate. Older builds move the chart instead.
@@ -106,6 +106,7 @@ Picking and moving work as in TradingView.
 
 - Press a drawing's line, border, handle, label or text to select it. You can drag it in the same motion.
 - ⌘-click (Ctrl+click on Windows and Linux) to select several, which then move, lock, hide, duplicate and delete together.
+- Hold ⌘ (or Ctrl) and drag over empty chart to draw a selection box. Every drawing the box touches is selected; it need not be wholly inside. The box adds to what is selected already, and Esc while dragging takes it back. The inside of a filled shape does not count: the box has to reach its border or a label.
 - Drag with ⌘ (or Ctrl) held to move a copy and leave the original in place.
 - The inside of a filled shape is not part of it until it is selected: dragging there moves the chart. Once a Rectangle, Circle or Ellipse is selected, you can drag it by its inside.
 - A locked drawing can be selected but not moved. Dragging it moves the chart.
@@ -113,7 +114,11 @@ Picking and moving work as in TradingView.
 - Click an empty spot to clear the selection.
 - While one drawing is selected, its prices and dates are tagged on the price and time axes in the drawing's colour, and the range between them is tinted. A horizontal line shows only its price, a vertical line only its date, and freehand strokes show none.
 
-A floating toolbar appears next to it with colours, thickness, line style, text, settings, lock, hide, duplicate and delete (red).
+A floating toolbar appears next to it with [templates](#templates-and-defaults), colours, thickness, line style, text, settings, lock, hide, duplicate and delete (red).
+
+With several drawings selected, the toolbar sets line, fill, border and text colour, line width and line style on all of them at once. Where they differ, a colour shows two of their colours and a list says **Mixed** until you pick one. Locked drawings keep their look.
+
+![The toolbar over two selected rectangles](/images/drawings/group-toolbar.png){width=430}
 
 ![A selected line with its floating toolbar](/images/drawings/selected-line.png)
 
@@ -127,7 +132,13 @@ Right-click a drawing for its menu: **Settings…**, **Copy**, **Duplicate**, **
 
 ### Templates and defaults
 
-The **Template** button in the dialog saves a tool's style as a template, applies one, makes the current style the default for new drawings of that tool, or resets it. Templates are per tool and carry style only. Saving under a name that is already taken asks whether to replace that template with the current style, so you can correct a template without deleting it first. They are separate from [chart templates](/charts/settings-templates).
+The **Templates** button, first on the floating toolbar of one selected, unlocked drawing, lists the templates saved for that tool: pick one to apply it. **Save as template…** saves the drawing's look under a name, and **Reset to the default style** puts back the tool's built-in look.
+
+![The Templates menu on a selected line's toolbar](/images/drawings/templates-menu.png)
+
+The **Template** button in the properties dialog does the same, and also renames and deletes templates. **Make this the default** and **Forget my default** are there too. A new drawing starts with the look you last gave a drawing of that tool.
+
+Templates are per tool and keep the style and the text. Saving under a name that is already taken asks whether to replace that template, so you can correct a template without deleting it first. They are separate from [chart templates](/charts/settings-templates).
 
 ### Copy, paste and undo
 
