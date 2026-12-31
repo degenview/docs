@@ -35,7 +35,7 @@ Content lives in `docs/`, one folder per area. The sidebar is in `docs/.vitepres
 - `markets/` — adding charts, watchlists, data sources and API keys
 - `charts/` — chart types, indicators, price scale, settings and templates, linked charts, snapshots
 - `drawings/` — drawing tools
-- `pine/` — Pine Studio and the Pine engine
+- `pine/` — the Pine Editor and the Pine engine
 - `portfolio/`, `alerts/`, `trading/` — portfolio tracking, alerts and webhooks, paper trading and replay
 - `workspace/` — tabs, windows, layouts, appearance
 - `mcp/`, `settings/`, `reference/` — MCP server, settings, updates, shortcuts, platform differences, troubleshooting

@@ -53,7 +53,7 @@ Each card shows a small preview chart drawn on made-up bars. The detail panel ha
 
 The picker reopens on the sidebar entry you chose last, also after a restart (in builds newer than the last release).
 
-**Recents** lists what you used last, newest first: what you added to a chart or opened in [Pine Studio](/pine/writing-scripts). Pine Studio's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer. Recents is in builds newer than the last release.
+**Recents** lists what you used last, newest first: what you added to a chart or opened in the [Pine Editor](/pine/overview#open-the-pine-editor). The editor's script picker shows the same Favorites and Recents. Favorites [sync with iCloud](/settings/icloud-sync); Recents stay on each computer.
 
 The button is greyed out when no market chart is focused. On a line chart only Volume is offered of the native indicators, and scripts are not.
 
@@ -71,7 +71,7 @@ Hover a row for its buttons:
 - **Settings** opens the options. Only EMA and Pine scripts have it; for EMA you pick the period.
 - **Source code** opens a script you saved yourself in the [Pine Editor](/pine/overview#open-the-pine-editor) beside the chart. Bundled indicators have no such button.
 - **Remove** takes it off the chart.
-- **More** opens a menu: also **Visual order**, **EMA period**, **Reset points…**, **Pine logs** and **Object tree**, where they apply.
+- **More** opens a menu: also **Visual order**, **EMA period**, **Reset points…**, **Pine logs**, **Strategy Report** and **Object tree**, where they apply.
 
 Click a row, or one of the indicator's lines on the chart, to select the indicator, and double-click the row to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
 

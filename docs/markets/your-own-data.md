@@ -107,7 +107,7 @@ sentiment = request.security("CUSTOM:BTC_SENTIMENT", timeframe.period, close)
 plot(sentiment)
 ```
 
-To try or backtest a script on your data in Pine Studio, click the market button above the chart and search for your series.
+To try or backtest a script on your data, open a chart of your series and add the script to it.
 
 Strategies run on price series, not on other numbers. For late-published figures `barmerge.lookahead_on` is ignored.
 

@@ -1,8 +1,28 @@
 # Strategy reports
 
-A strategy places simulated trades on the candles of the chart it runs on. Its results are shown in two places: the **Report** tab of [Pine Studio](/pine/writing-scripts), and **Chart settings ▸ Scripts** under **Backtest**, for a strategy that is on a chart. Both read the same results. The Report tab has the room for everything below; the chart settings keep to a compact summary.
+A strategy places simulated trades on the candles of the chart it runs on. Its results are shown in two places: the **Strategy Report** under the chart, and **Chart settings ▸ Scripts** under **Backtest**. Both read the same results. The Strategy Report has the room for everything below; the chart settings keep to a compact summary.
 
-In Pine Studio the strategy runs over the preview's [history range](/pine/writing-scripts#the-preview-chart): 500 bars unless you pick more. Under the figures the report says which dates and how many bars they are of.
+## Open the report
+
+The report opens under the chart when you add a strategy to it. To open it again, use any of these:
+
+- **More ▸ Strategy Report** on the strategy's row in the chart's legend.
+- Right-click the strategy's own pane and choose **Strategy Report**.
+- In the [Pine Editor](/pine/overview#open-the-pine-editor), with the strategy open, choose **… ▸ Strategy Report**.
+
+An indicator that calls `alert()` has no figures, but the same place lists the alerts it raised: with it open in the Pine Editor, choose **… ▸ Alerts**.
+
+It shows a strategy on the focused chart. With several on one chart, pick one at the top of the report. Drag its top edge to resize it, and close it with **×**.
+
+To change the strategy's inputs, open its [settings from the chart's legend](/pine/using-scripts#inputs-and-style). The report follows.
+
+## How much history it covers
+
+A chart with a script loads up to 5,000 bars. **Load more bars** in the report raises that to 20,000, then 99,000, for the focused chart. Older bars load a few thousand at a time and the strategy runs again as they arrive, so a long range takes a while to fill. Some sources hold less than you ask for (see [Charts & navigation](/charts/charts)). Under the figures the report says which dates and how many bars they are of. A heavy script over a long range can run out of time, which the editor's **Problems** tab says.
+
+The report also lists the alerts the strategy raised.
+
+## Contract sizes and currencies
 
 On a future or an option a point of the price counts at the contract's size, which a script reads as `syminfo.pointvalue`: one `ES=F` contract that gains 10 points makes 500 dollars. A market priced in US cents, such as corn, reports in cents; declare `currency=currency.USD` in `strategy()` to count dollars.
 
@@ -100,7 +120,7 @@ Green is a gain and red a loss. Nothing else on the page is coloured.
 
 ## Risk and return
 
-These figures weigh the result against the risk taken for it. The Report tab shows them together under **Risk and return**; the chart settings show the Sharpe ratio only.
+These figures weigh the result against the risk taken for it. The Strategy Report shows them together under **Risk and return**; the chart settings show the Sharpe ratio only.
 
 ![The Risk and return card: Sharpe, Sortino, Calmar and Omega above CAGR, annual volatility, recovery factor and average win over average loss](/images/pine/strategy-report-risk.png)
 
@@ -122,7 +142,7 @@ The figures are measured in two ways:
 - **Sharpe** and **Sortino** follow TradingView. They use the monthly returns of closed trades, starting at the first entry; the profit of a trade still open, before commission, is added to the last month. While the last bar is less than three months after the first trade, daily returns are used instead. They are not annualised and need at least two trades. The risk-free rate is 2% a year, which `strategy(risk_free_rate = …)` changes.
 - **CAGR**, **Annual volatility** and **Omega** use the account's equity at the end of each day, open positions included, over every bar of the run, those before the first trade too. A bar longer than a day gives one return.
 
-Days and months are UTC ones, not the market's trading days. **CAGR** and **Calmar** need a run of 30 days, **Omega** and **Annual volatility** 30 daily returns; the report says so when a run is too short. A longer [history range](/pine/writing-scripts#the-preview-chart) gives a strategy more to be measured on.
+Days and months are UTC ones, not the market's trading days. **CAGR** and **Calmar** need a run of 30 days, **Omega** and **Annual volatility** 30 daily returns; the report says so when a run is too short. A longer [history](#how-much-history-it-covers) gives a strategy more to be measured on.
 
 ## Equity and trades
 
@@ -134,7 +154,7 @@ On a Heikin Ashi, Renko, Kagi, Line Break, Point & Figure or Range chart, a stra
 
 ## Simulation
 
-A backtest is one history, and the wins and losses in it came out one way. The **Simulation** card on the Report tab asks how far the result could move if they had come out differently. It takes your closed trades and draws them at random, with replacement, as many times as there are trades, so a trade can turn up several times in one run and not at all in another. It repeats this hundreds of times. Each run adds the drawn profits to the initial capital.
+A backtest is one history, and the wins and losses in it came out one way. The **Simulation** card in the Strategy Report asks how far the result could move if they had come out differently. It takes your closed trades and draws them at random, with replacement, as many times as there are trades, so a trade can turn up several times in one run and not at all in another. It repeats this hundreds of times. Each run adds the drawn profits to the initial capital.
 
 Drawing with replacement is what spreads the final equity: a run that happens to draw the big winners more often ends higher. The order of the draws only shapes the path, so it matters for the drawdown and not for where a run ends.
 
@@ -145,9 +165,9 @@ The card shows:
 - **Median drawdown** and **Drawdown, worst 5%**: the typical largest fall from a peak across the runs, and the fall that only one run in twenty was worse than. It can be over 100% when a run takes equity below zero.
 - A **fan chart** of equity along the trades: the shaded band is the middle 90% of runs, the line through it is the median, and the dashed line is the initial capital.
 
-The simulation takes 10 to 20,000 closed trades. With fewer, the card says how many it is waiting for; with more, it says the list is too long, so the tab stays quick to open.
+The simulation takes 10 to 20,000 closed trades. With fewer, the card says how many it is waiting for; with more, it says the list is too long, so the report stays quick to open.
 
-The results are the same every time for the same trades: the random draws use a fixed seed, so reopening the report does not change the figures. The number of runs goes from 1,000 down to 100 as the trade list gets longer. The card is on the Report tab only; the chart settings do not show it.
+The results are the same every time for the same trades: the random draws use a fixed seed, so reopening the report does not change the figures. The number of runs goes from 1,000 down to 100 as the trade list gets longer. The card is in the Strategy Report only; the chart settings do not show it.
 
 ::: warning What the simulation can and cannot tell you
 - It redraws the trades you have. It says nothing about trades the strategy has not made, or about a market that behaves differently from the one tested.

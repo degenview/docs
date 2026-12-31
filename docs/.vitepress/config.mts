@@ -118,7 +118,7 @@ export default defineConfig({
         ],
       },
       {
-        text: 'Pine Studio',
+        text: 'Pine Editor',
         items: [
           { text: 'Overview', link: '/pine/overview' },
           { text: 'Writing scripts', link: '/pine/writing-scripts' },
@@ -126,7 +126,7 @@ export default defineConfig({
           { text: 'Libraries', link: '/pine/libraries' },
           { text: 'Strategy reports', link: '/pine/strategy-reports' },
           { text: 'Debugger & profiler', link: '/pine/debugger-profiler' },
-          { text: 'Doji in Pine Studio', link: '/pine/ai-assistant' },
+          { text: 'Doji in the Pine Editor', link: '/pine/ai-assistant' },
           { text: 'What Pine supports', link: '/pine/language' },
         ],
       },

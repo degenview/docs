@@ -1,13 +1,13 @@
 # Script alerts
 
-A script alert monitors a market for signals from a Pine script. It saves the source, imported libraries, input values, market, timeframe, trading session and bar settings. It keeps monitoring those settings when you close the chart, switch markets or edit the script in Pine Studio.
+A script alert monitors a market for signals from a Pine script. It saves the source, imported libraries, input values, market, timeframe, trading session and bar settings. It keeps monitoring those settings when you close the chart, switch markets or edit the script in the Pine Editor.
 
 ## Create a script alert
 
-You can start from a chart, Pine Studio or the Alerts window.
+You can start from a chart, the Pine Editor or the Alerts window.
 
 - **On a chart.** Open **More** on the script's legend row and choose **Create Alert**. The sheet starts with the chart's market and the applied script's inputs.
-- **In Pine Studio.** Choose **Create Alert** from the script's menu. You can use the current code in the editor, including unsaved edits that compile.
+- **In the Pine Editor.** Click **Create Alert** at the right edge of the editor, or choose it in the script's menu. You can use the current code in the editor, including unsaved edits that compile. The sheet starts with the focused chart's market.
 - **In the Alerts window.** Click **Create Script Alert**, then choose a script from the library. The editor opens in its own window over the Alerts window, which waits until you save or cancel. Editing an alert opens it the same way.
 
 1. Click the symbol to change markets. Pick a **Timeframe** or choose **Custom** and type an interval such as `22m`.
@@ -39,7 +39,7 @@ On macOS, the background agent can keep alerts running after you quit DegenView.
 Find script alerts in the [Alerts window](/alerts/alerts-center), where **Scripts** shows just these alerts and **History** shows their triggers.
 
 - **Edit…** changes the condition, inputs, market or delivery settings.
-- **Update Script…** loads the saved source from Pine Studio. Check the condition and click **Save** to use it. If a selected condition is missing or ambiguous, choose it again before saving.
+- **Update Script…** loads the script's saved source. Check the condition and click **Save** to use it. If a selected condition is missing or ambiguous, choose it again before saving.
 - **Pause**, **Resume** or **Re-enable** control monitoring. To resume an expired alert, set a new expiration or select **No expiration**.
 - **Duplicate** opens a copy of the alert's settings. **Open Chart** opens the alert's market. **Delete…** removes the alert and keeps its history.
 

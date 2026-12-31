@@ -1,6 +1,6 @@
 # Set up Doji
 
-Doji needs an AI to answer it. Pick one of two: your Claude subscription, or an API key from a provider. You can switch at any time, and the choice applies to Doji everywhere, including Pine Studio.
+Doji needs an AI to answer it. Pick one of two: your Claude subscription, or an API key from a provider. You can switch at any time, and the choice applies to Doji everywhere, including the Pine Editor.
 
 ![The AI Assistant settings page](/images/settings/ai.png)
 

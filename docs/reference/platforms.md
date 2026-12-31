@@ -43,7 +43,7 @@ The Flatpak is sandboxed: it has network, display and graphics access, but no ac
 
 - Notifications through Notification Center, and the background agent that keeps price and script alerts running after you quit. See [Delivery](/alerts/delivery).
 - iCloud Sync. See [iCloud Sync](/settings/icloud-sync).
-- **Export…** of a script from Pine Studio.
+- **Export…** of a script from the Pine Editor.
 - The menu bar with **Merge All Windows**.
 
 Window and shortcut details are in [Keyboard shortcuts](/reference/shortcuts).

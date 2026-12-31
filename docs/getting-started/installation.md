@@ -70,7 +70,7 @@ DegenView checks for new versions and can install them from **Settings ▸ About
 
 ## Uninstalling
 
-Removing the app does not remove your charts, watchlists, portfolios, alerts and scripts. They live in DegenView's data folder (see [Pine Studio](/pine/overview#where-your-scripts-live)) and stay there until you delete them. Back up anything you want to keep first.
+Removing the app does not remove your charts, watchlists, portfolios, alerts and scripts. They live in DegenView's data folder (see [Where your scripts live](/pine/overview#where-your-scripts-live)) and stay there until you delete them. Back up anything you want to keep first.
 
 If you use [iCloud Sync](/settings/icloud-sync), open **Delete iCloud Data** in Settings before you uninstall if you want that copy gone too. Your data on the Mac stays.
 

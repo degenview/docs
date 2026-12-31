@@ -1,10 +1,10 @@
-# Doji in Pine Studio
+# Doji in the Pine Editor
 
-[Doji](/doji/overview), the AI assistant, has a panel in Pine Studio. Describe what you want in plain words, and it reads your script, tests its changes and proposes edits. It uses the same Claude subscription or API key as the rest of Doji, so [set that up](/doji/setup) first.
+[Doji](/doji/overview), the AI assistant, has a panel in the [Pine Editor](/pine/overview#open-the-pine-editor). Describe what you want in plain words, and it reads your script, tests its changes and proposes edits. It uses the same Claude subscription or API key as the rest of Doji, so [set that up](/doji/setup) first.
 
 ## Use it
 
-Click the Doji button at the top right of Pine Studio, or press ⌘J (Ctrl+J on Windows and Linux). A panel opens under the editor. Each script has its own conversation, kept on this computer and never synced. Press Enter to send, or Shift+Enter for a new line.
+Click the Doji button at the right edge of the editor. A panel opens under the code. It works on the open script. The Doji button in the toolbar, and ⌘J (Ctrl+J on Windows and Linux), open [the chat about your charts](/doji/overview) instead. Each script has its own conversation, kept on this computer and never synced. Press Enter to send, or Shift+Enter for a new line.
 
 ![Doji's panel with a question, an answer and the Ask, Plan and Edit switch](/images/pine/ai-chat.png)
 

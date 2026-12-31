@@ -1,20 +1,20 @@
 # Writing scripts
 
-Pine Studio has a script picker, a code editor and a preview chart that re-runs your script as you type. A drawer under the preview shows the script's inputs, report, problems and logs.
+You write scripts in the [Pine Editor](/pine/overview#open-the-pine-editor), a panel beside your charts. It has a script picker, a code editor that checks your script as you type, and a console for problems and logs.
 
 Every script needs a `//@version=6` line, normally the first. See [What Pine supports](/pine/language).
 
 ## Create and manage scripts
 
-1. Press ⌘N (Ctrl+N on Windows and Linux), or open the script picker and click **New Script**.
+1. Press ⌘N (Ctrl+N on Windows and Linux) while you type in the editor, choose **New Script…** in the script's menu, or open the script picker and click **New Script**.
 2. Type a name. It cannot be empty, start with a period, contain `/`, `\` or `:`, or match another script.
 3. Write code in the editor, then press ⌘S (Ctrl+S on Windows and Linux) or click **Save**.
 
 ## The script picker
 
-Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the picker. It is the same one charts use for [indicators](/charts/indicators), and it marks the script in the editor with **In editor**. It starts on **My scripts**, then reopens on the sidebar entry you chose last. The large picker is in builds newer than the last release; earlier builds show a drop-down list.
+Click the script's name at the top of the editor and choose **Open Script…**, or press ⌃⌘S (Ctrl+B), to open the picker. It is the same one charts use for [indicators](/charts/indicators), and it marks the script in the editor with **In editor**. It starts on **My scripts**, then reopens on the sidebar entry you chose last.
 
-![The script picker in Pine Studio](/images/pine/script-picker.png)
+![The script picker](/images/pine/script-picker.png)
 
 - The sidebar has **Favorites**, **Recents**, **My scripts**, **Indicators**, **Strategies** and **Libraries**, then **Overlays** and **Separate pane** for the bundled indicators, **Discover**, **All scripts** and the families.
 - Search looks through names and code.
@@ -26,7 +26,7 @@ Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Sho
 
 ## The editor
 
-The editor shows a status line under the code: whether the script compiles, how many lines changed since the last save (+N −N), and **Save**. Click a coloured mark in the gutter to see, compare or restore a change. If you close the tab with unsaved edits, DegenView asks first.
+The status line under the code shows how many lines changed since the last save (+N −N). A dot on the console button says the script has problems. **Save** is at the top of the panel. Click a coloured mark in the gutter to see, compare or restore a change. Closing the panel keeps what you typed. If you close the chart tab or quit with unsaved edits, DegenView asks first.
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
@@ -41,29 +41,23 @@ The editor shows a status line under the code: whether the script compiles, how 
 | Select all occurrences | ⌥F3 | Alt+F3 |
 | Add cursor above / below | ⌃⇧↑ / ⌃⇧↓ | Ctrl+Alt+↑ / ↓ |
 
-Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Open the [script picker](#the-script-picker) with ⌃⌘S (Ctrl+B), and show or hide the preview chart with ⌥⌘P (Ctrl+Shift+P). The **Left of Code**, **Above Code** and **Below Code** menu moves the preview.
+Click a name with ⌘ (Ctrl) held to jump to where it is declared. Option-click (Alt-click) adds a cursor. Find has no replace. Open the [script picker](#the-script-picker) with ⌃⌘S (Ctrl+B). The editor's commands are also under **… ▸ Edit**. These shortcuts work while you type in the editor.
 
 The editor shows a colour swatch next to fixed colours such as `color.red` or `#FF8800`. Click it to open a picker that rewrites the code.
 
-## The preview chart
+## Try it on a chart
 
-The preview starts on Binance BTCUSDT, 1D. Click the market button to choose another in the [symbol picker](/markets/symbol-search): any market a chart takes a script on, including a [formula](/markets/formulas) such as a spread of two markets. Prediction markets and CoinMarketCap charts cannot be picked. The preview refreshes every few seconds and never sends alerts.
+Click **Add to chart** to save the script and run it on the focused chart, with that chart's market and timeframe. Change them on the chart as usual. After more edits, **Update on chart** saves and the chart runs the new version. Set the script's inputs in its [settings on the chart](/pine/using-scripts#inputs-and-style). A strategy also gets a [Strategy Report](/pine/strategy-reports) under the chart.
 
-The preview reads like any other chart: the market's logo, name, timeframe and change at the top, the open, high, low and close of the bar under the pointer, and a legend with your script's inputs and values. Click the market's name to choose another. Move the pointer over the legend row, or double-click it, to hide the script or open its **Inputs** and **Style** settings. The inputs there are the same ones as on the drawer's **Inputs** tab. Style changes last until you open another script.
+## The console
 
-The preview runs your script over the newest 500 bars. The history button beside the timeframe changes that to 5,000, 20,000 or 99,000 bars, and bars that open while it is up are then added to them. Older bars load a few thousand at a time and the script runs again as they arrive, so a long range takes a while to fill. Some sources hold less than you ask for (see [Charts & navigation](/charts/charts)); the [report](/pine/strategy-reports) shows the dates and the number of bars it covered. A heavy script over a long range can run out of time, which the **Problems** tab says.
-
-## The drawer
+Click the console button at the bottom left of the editor. Drag the console's top edge to resize it.
 
 | Tab | What it shows |
 | --- | --- |
-| **Inputs** | A control for each `input.*` in your script. Changes re-run it at once. Values are saved per script. |
-| **Report** | For strategies: figures, equity curve, trade list and a Monte Carlo simulation of how far the result could move. Also alerts. See [Strategy reports](/pine/strategy-reports). |
 | **Problems** | Errors and warnings. Click one to jump to its line. |
-| **Logs** | Output of `log.info()`, `log.warning()` and `log.error()`, with search and filters. |
-| **Profile** | Where the script spends its time. See [Debugger and profiler](/pine/debugger-profiler). |
-
-Use the arrow at the right of the tabs to hide the drawer.
+| **Logs** | Output of `log.info()`, `log.warning()` and `log.error()` from the script on the focused chart, with search and filters. |
+| **Profile** | Where the script spends its time. The tab is there while the [profiler](/pine/debugger-profiler#profile-a-script) is on. |
 
 ## If a file changes outside DegenView
 
@@ -71,7 +65,7 @@ You can edit `.pine` files in another editor. DegenView picks up changes within 
 
 ## Editor appearance
 
-Choose a theme and font in **Settings ▸ Pine Studio**: Automatic, Dark, Light, Dracula or your own. See [Settings](/settings/reference).
+Choose a theme and font in **Settings ▸ Pine Editor**: Automatic, Dark, Light, Dracula or your own. **… ▸ Theme** in the editor switches themes, and **… ▸ Editor Settings…** opens the page. See [Settings](/settings/reference).
 
 ![The editor theme page in Settings](/images/settings/pinestudio.png)
 
