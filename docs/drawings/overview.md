@@ -174,7 +174,7 @@ The market includes the exchange: BTCUSDT on Binance and on Bybit are two market
 
 ### Object tree
 
-Right-click an empty part of the chart and choose **Object tree**. It lists the chart's symbol, indicators and scripts, then its drawings, topmost first. A filter field narrows the list. Click to select, double-click for settings, and use the row buttons to hide, lock or delete. To name drawings, group them and change several at once, see [Organizing drawings](/drawings/object-tree).
+Right-click an empty part of the chart and choose **Object tree**. It lists the chart's symbol, indicators and scripts, then its drawings, topmost first. A filter field narrows the list. Click to select, double-click for settings, and use the row buttons to open settings, hide, lock or delete. To name drawings, group them and change several at once, see [Organizing drawings](/drawings/object-tree).
 
 ## Drawing on indicator panes
 

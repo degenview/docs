@@ -15,7 +15,9 @@ The tree shows the chart you are working on and follows you to another one.
 
 The icon says which tool drew it, so the row says what sets it apart: the name you gave it, else its text, else its prices. A vertical line shows its date and time (UTC, as on its axis). The filter field also finds drawings by tool name, such as "ray".
 
-The buttons at the end of a row show or hide, lock and delete. A lock or a struck-out eye stays visible.
+Point at a row for its buttons: **Settings**, **Hide** or **Show**, **Lock** (drawings and groups) and **Delete**. A lock or a struck-out eye stays visible.
+
+**Settings**, or a double-click, opens what you set up for that row: a drawing's own settings, a script's inputs and style, the built-in indicators, or a compared market. Groups and the chart's symbol have none, and a locked drawing has to be unlocked first.
 
 ## Select several
 
