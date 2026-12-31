@@ -62,6 +62,7 @@ Charts have no keyboard shortcuts for panning or zooming (only the reset, the ju
 | Zoom around the pointer | ⌘ + scroll, or pinch on a trackpad | Ctrl + scroll, or pinch on a trackpad |
 | Zoom toward the newest bars | Scroll | Scroll |
 | [Measure](/drawings/overview#measuring-with-shift) | Shift + drag, or Shift + click | Shift + drag, or Shift + click |
+| [Select drawings with a box](/drawings/overview#select-and-edit) | ⌘ + drag on empty chart | Ctrl + drag on empty chart |
 
 See [Charts and navigation](/charts/charts).
 
