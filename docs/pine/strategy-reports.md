@@ -39,6 +39,19 @@ With `commission_type=strategy.commission.cash_per_order`, each order pays the f
 
 ## Order sizes and margin
 
+A strategy that sets no size of its own puts 100% of its equity into each order, and one that sets no `initial_capital` starts with 100,000. `default_qty_value` alone is a percentage of equity too. To trade one contract, share or coin an order instead, set both arguments:
+
+```pine
+strategy("My strategy", default_qty_type = strategy.fixed, default_qty_value = 1)
+```
+
+The `qty` of a single order is always a number of contracts, whatever the default is.
+
+Two things can keep a strategy that trades all of its equity from opening a position:
+
+- **The next bar opens higher.** The size is worked out at the close, so at a higher open it costs more than the account holds, and the order is dropped. A smaller share, such as 90%, leaves room for that.
+- **One contract costs more than the account.** A contract of a large future, such as `ES=F`, can be worth more than 100,000. The size is then cut to none and nothing trades. Set a higher `initial_capital`.
+
 An order's size is cut down to whole shares, contracts or units of currency, and to hundredths on CFDs such as metals and index CFDs. Coins are not cut. A script reads the step as `syminfo.mincontract`. A close that asks for part of one step closes one: 33% of a single contract closes it.
 
 A default size set as a share of equity or a sum of cash is worked out when the order is placed, at the price the order can fill at: the bar's close, or the order's limit or stop price while the market has not reached it. A stop-limit order is sized at its stop. A share of equity leaves room for the commission; a sum of cash does not.
