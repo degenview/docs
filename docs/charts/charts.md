@@ -104,10 +104,10 @@ An intraday chart of a US stock can show trading outside the regular session.
 | --- | --- | --- |
 | **Regular** | 09:30 to 16:00 | any stock source |
 | **Extended** | 04:00 to 20:00 | Alpaca, Yahoo, Interactive Brokers |
-| **24 hours** | 20:00 to 20:00 | Alpaca |
-| **23 hours** | 21:00 to 20:00 | Alpaca |
+| **24 hours** | 20:00 to 20:00 | Alpaca, Interactive Brokers |
+| **23 hours** | 21:00 to 20:00 | Alpaca, Interactive Brokers |
 
-On a Yahoo or Interactive Brokers chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings stay with the original data source. Use **Undo** to return to that chart.
+On a Yahoo chart, **24 hours** and **23 hours** are marked **Alpaca**: picking one switches the chart to Alpaca, or opens the Alpaca settings if you have not added a key. Drawings stay with the original data source. Use **Undo** to return to that chart.
 
 The button then reads **ETH**, **24h** or **23h**, and the bars outside the regular session get a tinted background: orange before the open, blue after the close, purple at night.
 
@@ -119,7 +119,8 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 - Yahoo reports no volume outside regular hours, and has no night.
 - A compared market follows the chart's hours. One with no night, such as a Yahoo stock on a **24 hours** chart, shows its pre-market and after-hours.
 - On Alpaca's free plan, bars outside regular hours are 15 minutes late. With its paid Algo Trader Plus plan they are real-time, except possibly the night of **24 hours**.
-- The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
+- On [Interactive Brokers](/markets/interactive-brokers), **23 hours** uses SMART. **24 hours** adds the first hour of overnight trading from EARLY, where available. Both choices keep the chart on Interactive Brokers.
+- On Alpaca, the night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
 - A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
 - A [script alert](/alerts/script-alerts) keeps its own session. To monitor different trading hours, edit the alert in the Alerts window.
 - A day starts with the session: with **24 hours** at 20:00 the evening before. Event markers for dividends, splits and earnings sit on the bar they belong to, before the open or after the close included.
