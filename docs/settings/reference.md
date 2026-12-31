@@ -42,6 +42,7 @@ Click a card to unfold it. Each card shows its form, saved as you type, and a ba
 | **Twelve Data** | Your API key. See [Twelve Data](/markets/twelve-data). |
 | **dxFeed** | **Use dxFeed**, then the public demo, your account or your tastytrade account. See [dxFeed](/markets/dxfeed). |
 | **Oanda** | Environment, **Account ID** and **Access Token** for Oanda forex. See [Forex](/markets/forex#oanda). |
+| **FOREX.com** | **Username**, **Password** and **AppKey**. See [Forex](/markets/forex#forex-com). |
 | **Tiingo** | Your token, the background history download, and the size of the saved history with **Delete History…**. See [Forex](/markets/forex). |
 | **Bitpanda** | Your Bitpanda Fusion API key for market data, and **Test Connection**. See [Data sources](/markets/data-sources#bitpanda). |
 | **CoinMarketCap** | An optional key for higher rate limits. Without one, DegenView uses the public API. |

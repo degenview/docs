@@ -1,6 +1,6 @@
 # Data sources
 
-DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. The services that need a key or a switch are cards on one page, **Settings ▸ Market Data**: click a card to unfold it. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token or an Oanda account, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
+DegenView gets candles and quotes straight from public market-data providers. Most need no setup. The [Setup Assistant](/getting-started/setup-assistant) walks you through the optional keys on first launch, and you can reopen it any time. The services that need a key or a switch are cards on one page, **Settings ▸ Market Data**: click a card to unfold it. Stocks work without setup through Yahoo Finance; Alpaca keys are optional, and so are CoinMarketCap keys. Forex charts need a Tiingo token, an Oanda account or a FOREX.com AppKey, or come from [Yahoo Finance](/markets/symbol-search#futures-and-currency-pairs) (the pairs of the eight major currencies) or [biquote](#biquote) with no key. If you reach the internet through a proxy, see [Network and proxy](/settings/network).
 
 To chart data of your own (files, web APIs, live streams, databases, or values your programs send), see [Your own data](/markets/your-own-data).
 
@@ -35,6 +35,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **Twelve Data** | Stocks, ETFs, Forex, Crypto | US stocks and ETFs, currency pairs, metals and coins. Needs an API key; the free plan is enough. Candles are polled within the plan's limits. Volume for stocks only. See [Twelve Data](/markets/twelve-data). |
 | **dxFeed** | Stocks, ETFs, Indices, Forex, Crypto, Futures | Off until turned on. A free public demo about 15 minutes late, or your own account. See [dxFeed](/markets/dxfeed). |
 | **Oanda** | Forex | Currency pairs, metals and index CFDs. Needs an Oanda account from the US, Canada, the UK, Australia, Singapore or Japan; EU and Global Markets accounts don't have the API. See [Forex](/markets/forex#oanda). |
+| **FOREX.com** | Forex, Indices | Currency pairs and CFDs of your FOREX.com account. Needs an AppKey that FOREX.com issues on request. No volume. See [Forex](/markets/forex#forex-com). |
 | **biquote** | Forex, Indices, Stocks, Crypto | Newer builds. Currencies, metals, oil, indices, US shares, crypto and Turkish bazaar gold, no key. Indicative prices with a short history: see [biquote](#biquote). |
 | **Deriv** | Indices | Deriv's synthetic indices (Volatility, Boom, Crash, Jump, Step, Range Break, Bull and Bear, and the baskets), no key or account. Live candles and prices. No volume. About a year of history. See [Deriv synthetic indices](#deriv). |
 | **Polymarket** | Predictions | Drawn as a probability line. Has a **Trending on Polymarket** list. |
@@ -42,7 +43,7 @@ To chart data of your own (files, web APIs, live streams, databases, or values y
 | **CRYPTOCAP** | Indices | The [crypto market caps](/markets/symbol-search#crypto-market-caps) `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D`, `USDT.D`, `OTHERS` and `OTHERS.D`, from CoinMarketCap's website data: no key, not an official feed. Candles from 5m up, no volume, no older history to scroll back to, and a chart refreshes slowly. |
 | **CoinMarketCap** | CoinMarketCap | Altcoin Season Index, Altcoin Season History, Fear & Greed Index and Fear & Greed History. |
 
-Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Interactive Brokers, the Moscow Exchange, dxFeed, Oanda and biquote. CoinGecko, Tiingo and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
+Volume exists for the exchanges (Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, BingX, Gate.io, MEXC, Bitvavo, Bitstamp, Bitpanda and Hyperliquid), DEXScreener, Alpaca, Yahoo Finance, Interactive Brokers, the Moscow Exchange, dxFeed, Oanda and biquote. CoinGecko, Tiingo, FOREX.com and Deriv have none, and neither have Yahoo's currency pairs. Prediction markets and CoinMarketCap charts are drawn as lines: they have no chart-type choice and no volume bars, and the indicator picker offers no Pine scripts on them. CoinMarketCap charts also have no indicators or scripts, so their chart settings offer only **Appearance** and **Canvas**.
 
 ## Perpetual futures
 
@@ -177,7 +178,7 @@ Without keys, Alpaca's results in the **Stocks** section say **Set up Alpaca bef
 
 ## Set up forex
 
-Tiingo needs a free token, and Oanda needs an account; [biquote](#biquote) needs neither. See [Forex, metals & index CFDs](/markets/forex).
+Tiingo needs a free token, Oanda an account and FOREX.com an AppKey; [biquote](#biquote) needs neither. See [Forex, metals & index CFDs](/markets/forex).
 
 ## SEC EDGAR for company data
 
