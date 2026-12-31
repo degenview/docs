@@ -99,6 +99,7 @@ export default defineConfig({
           { text: 'Price scale', link: '/charts/price-scale' },
           { text: 'Comparing markets', link: '/charts/compare' },
           { text: 'Economic events', link: '/charts/economic-events' },
+          { text: 'News', link: '/charts/news' },
           { text: 'Chart settings & templates', link: '/charts/settings-templates' },
           { text: 'Linked charts', link: '/charts/linked-charts' },
           { text: 'Snapshots', link: '/charts/snapshots' },
