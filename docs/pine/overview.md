@@ -15,7 +15,9 @@ You need no account to use Pine Studio. The preview chart still loads candles fr
 ## Two places to write
 
 - The **Pine Editor** is a panel beside your charts, for working on a script while you watch it on the chart.
-- **Pine Studio** is a tab of its own, with a preview chart, the script's report, the debugger, the profiler and Doji.
+- **Pine Studio** is a tab of its own, with a preview chart, the script's report and its logs.
+
+Both have the [debugger and profiler](/pine/debugger-profiler) and Doji.
 
 Both open the same saved scripts.
 
@@ -32,6 +34,8 @@ Use any of these:
 ![The Pine Editor beside a chart, with the script it runs](/images/pine/editor-beside-chart.png)
 
 The panel belongs to its chart tab. Drag its left edge to make it wider or narrower. It shows the script you had open last. The first time, it starts a new one called **Untitled script**.
+
+The buttons down the right edge of the panel open Doji, the profiler and the debugger, and create an alert for the script. In the Pine Editor, the debugger and the profiler run on the candles of the chart you have selected.
 
 - The script's name at the top opens a menu: **Save**, **Make a Copy**, **Rename…**, **New Script…** and **Open Script…**.
 - **Add to chart** saves the script and puts it on the focused chart. For a script already on that chart, the button reads **Update on chart**.
