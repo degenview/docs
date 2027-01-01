@@ -23,6 +23,8 @@ The same works for **Compare**, **Add Chart** and a watchlist's plus.
 - Without an exchange, a [crypto market cap](/markets/symbol-search#crypto-market-caps) such as `TOTAL2` is the index, a well-known US stock or fund such as `AAPL` or `SPY` is the share, and anything else is a Binance market (`SOL` is `SOLUSDT`). Write other stocks with their exchange, such as `NYSE:KO`.
 - Two coin or currency names on their own, such as `BTC/USDT`, `BTC/ETH` or `SOL/BNB`, are searched as a trading pair. To divide one coin's price by another's, write full symbols: `ETHUSDT/BTCUSDT`.
 - Where a symbol itself holds `-` or `/`, put a space before the minus or divide sign if you mean the sign.
+- Write a symbol in single quotes, exchange included, to have all of it read as one symbol, as on TradingView: `'MT5:EURUSD+'*2`, `'MT5:BRENT-27'-'MT5:BRENT-28'`.
+- A [MetaTrader 5](/markets/metatrader) symbol with a hyphen or slash in its name needs no quotes when your terminal lists it, such as `MT5:BRENT-FEB27 - MT5:BRENT-MAR27`. It does need them when the name ends in a hyphen or slash and a number (`BRENT-27` is read as `BRENT` minus 27), or when the name holds a space or another sign such as `+` or `#`.
 
 Prediction markets and CoinMarketCap charts cannot be part of a formula.
 

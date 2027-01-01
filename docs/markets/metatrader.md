@@ -16,7 +16,7 @@ There is nothing to install, no token and no list of symbols to set up. If more 
 
 ![Settings ▸ MetaTrader 5, connected to a terminal](/images/markets/mt5-page.png)
 
-Symbols keep your broker's names, such as `MT5:EURUSD.r`.
+Symbols keep your broker's names, such as `MT5:EURUSD.r`. In a [formula](/markets/formulas#what-you-can-write), a name with a space or a sign such as `+` in it goes in single quotes: `'MT5:EURUSD+'*2`.
 
 ## What is loaded, and when
 
