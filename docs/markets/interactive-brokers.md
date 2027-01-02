@@ -38,11 +38,15 @@ Open the search, choose the **Options** tab and pick **Interactive Brokers** in 
 
 ## Candles and prices
 
-- **Regular session only.** There is no pre- or post-market.
-- **Timeframes:** 1m, 5m, 15m, 30m and 1D. Other lengths are made from these.
+For a one-second chart, open a US stock or ETF such as `IBKR:AAPL`, type `1s` and press Return. You can also choose **5s**, **10s**, **15s** or **30s**. Options start at **1m**.
+
+**Second charts update in batches.** Each candle covers the interval you chose. DegenView checks for completed candles about every 30 seconds. Interactive Brokers keeps up to six months of second bars. Opening several charts or scrolling back quickly can delay updates because the charts share a request limit.
+
+- **Sessions** for stocks and ETFs include **Regular**, **Extended**, **23 hours** and **24 hours**. Options use regular hours.
+- **Longer timeframes** use 1m, 5m, 15m, 30m and daily candles.
 - **History:** older candles load as you scroll back. Interactive Brokers limits how often it answers, so a long scroll takes a moment.
 - **Real-time or delayed:** prices are real-time where your account has the market data subscription, and delayed otherwise.
-- A chart's newest candle refreshes every few seconds, and a watchlist's prices about every 15 seconds.
+- On charts of one minute or longer, the newest candle normally refreshes every few seconds. Watchlist prices refresh about every 15 seconds.
 
 TWS or IB Gateway has to be running and signed in for new prices to arrive.
 
